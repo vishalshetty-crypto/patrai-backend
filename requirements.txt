@@ -1,0 +1,9 @@
+openai>=1.30.0
+supabase>=2.4.0
+fastapi>=0.111.0
+uvicorn>=0.29.0
+pydantic>=2.7.0
+python-dotenv>=1.0.0
+numpy>=1.26.0
+slowapi>=0.1.9
+tenacity>=8.3.0
