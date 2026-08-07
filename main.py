@@ -565,7 +565,7 @@ def match_schemes(profile: UserProfile, top_n: int = DEFAULT_TOP_N) -> tuple[lis
         # Fallback: fetch all schemes and do similarity in Python
         candidates = _fallback_fetch_and_score(supabase, embedding)
 
-    log.info*"pgvector returned %d candidates", len(candidates))
+    log.info("pgvector returned %d candidates", len(candidates))
 
     # Step 3 — Python hard filters
     eligible = _apply_hard_filters(candidates, profile)
@@ -694,7 +694,7 @@ def embed_all_schemes(batch_size: int = 20) -> None:
 # FASTAPI APPLICATION
 # =============================================================================
 
-limiter = Limiter(key_func=get_remoteAddress)
+limiter = Limiter(key_func=get_remote_address)
 
 app = FastAPI(
     title="PatrAI Scheme Matching API",
@@ -703,10 +703,11 @@ app = FastAPI(
         "Submit a user profile, receive ranked scheme recommendations in real-time."
     ),
     version="2.0.0",
-    docs_url="/docs",
+    docs_url="/docs",         # Swagger UI — disable in production if desired
     redoc_url="/redoc",
 )
 
+# --- CORS (allow patrai.in browser calls) ---
 app.add_middleware(
     CORSMiddleware,
     allow_origins=ALLOWED_ORIGINS,
@@ -715,11 +716,9 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+# --- Rate limiting ---
 app.state.limiter = limiter
 app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
-
-
-async def verify_api_key(x_api_key: str = Header(..., alias="X-API-key"))ndler(RateLimitExceeded, _rate_limit_exceeded_handler)
 
 
 # --- API Key auth dependency ---
