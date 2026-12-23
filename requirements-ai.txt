@@ -1,0 +1,3 @@
+# Only needed if you switch on AI ranking (USE_OPENAI=true)
+-r requirements.txt
+openai>=1.30

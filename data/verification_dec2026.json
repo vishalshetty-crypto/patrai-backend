@@ -1,0 +1,2931 @@
+{
+ "checked": "Dec 2026",
+ "note": "Checked against official government pages, notifications, PIB releases and parliamentary replies in Dec 2026. Where a fact rests only on news or could not be confirmed, it is listed under 'unverified'.",
+ "schemes": {
+  "clcss": {
+   "status": "closed",
+   "why": "Closed: CLCSS ran only until 31 Mar 2020 (Lok Sabha reply, 18 Dec 2025). A separate Special CLCSS for SC/ST-owned units is listed on clcss.dcmsme.gov.in and could be added as its own record after checking.",
+   "sources": [
+    "https://eparlib.sansad.in/bitstream/123456789/3018483/1/AU3060_QizkHa.pdf",
+    "https://clcss.dcmsme.gov.in"
+   ],
+   "unverified": []
+  },
+  "tread-scheme": {
+   "status": "unconfirmed",
+   "why": "Could not confirm it still runs: latest guidelines cover 2012-17 and the MSME Ministry's 2025 list of women's schemes leaves it out.",
+   "sources": [
+    "https://www.dcmsme.gov.in/schemes/tread-guidlines-scheme.pdf",
+    "https://eparlib.sansad.in/bitstream/123456789/2994120/1/AU2374_ZPG3Zb.pdf"
+   ],
+   "unverified": []
+  },
+  "eclgs": {
+   "status": "closed",
+   "why": "ECLGS 1.0-4.0 closed 31 Mar 2023. ECLGS 5.0 (approved 5 May 2026) had used about 99.6% of its Rs 2.55 lakh crore cap by 30 Sep 2026, so it is not shown.",
+   "sources": [
+    "https://financialservices.gov.in/eclgs",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2306876",
+    "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-emergency-credit-line-guarantee-scheme-5-0/",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1906553"
+   ],
+   "unverified": []
+  },
+  "msme-tax": {
+   "status": "closed",
+   "why": "Closed to new units: Section 115BAB needed manufacturing to start by 31 Mar 2024, and no extension was proposed.",
+   "sources": [
+    "https://incometaxindia.gov.in/tutorials/74.special-regimes-for-taxation.pdf",
+    "https://www.indiabudget.gov.in/budget2023-24/doc/memo.pdf",
+    "https://www.indiabudget.gov.in/doc/memo.pdf"
+   ],
+   "unverified": []
+  },
+  "tuf-textile": {
+   "status": "closed",
+   "why": "Closed: ATUFS was valid until 31 Mar 2022 and now pays only past commitments (PIB, 6 Feb 2026). No central replacement named.",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224406&reg=3&lang=2",
+    "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1782689&reg=48&lang=2",
+    "https://eparlib.nic.in/bitstream/123456789/1466388/1/AU1274.pdf"
+   ],
+   "unverified": []
+  },
+  "msme-samridhi": {
+   "status": "unconfirmed",
+   "why": "No SIDBI loan scheme by this name exists; 'Samridhi' is SIDBI's virtual assistant. Remove unless a source turns up.",
+   "sources": [
+    "https://www.sidbi.in/en/working-capital",
+    "https://apmsmeone.ap.gov.in/Public/Schemes.aspx?ID=SIDBI4",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1527195&reg=3&lang=2"
+   ],
+   "unverified": []
+  },
+  "mp-swarozgar": {
+   "status": "closed",
+   "why": "Replaced by Mukhyamantri Udyam Kranti Yojana (MP, Nov 2021). This rests on news and secondary sources; MP's own portal still lists the old scheme. Add Udyam Kranti as a new record after checking the MP portal.",
+   "sources": [
+    "https://merayuva.mp.gov.in/scheme/mukhya-mantri-swarojgar-yojana",
+    "https://www.myscheme.gov.in/schemes/msy",
+    "https://centralbank.bank.in/en/mmuky"
+   ],
+   "unverified": []
+  },
+  "pm-daksh": {
+   "status": "closed",
+   "why": "Merged into PMKVY from 2024-25 (PIB, 22 Oct 2026). PMKVY is already in the dataset.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2326836",
+    "https://socialjustice.gov.in/schemes/100",
+    "https://myscheme.gov.in/schemes/pm-daksh"
+   ],
+   "unverified": []
+  },
+  "nulm-sep": {
+   "status": "closed",
+   "why": "DAY-NULM ended on 30 Sep 2024 (Lok Sabha reply Q.5477, 3 Apr 2025). No official successor yet.",
+   "sources": [
+    "https://eparlib.sansad.in/bitstream/123456789/3010632/1/AU5477_BWNEzg.pdf"
+   ],
+   "unverified": []
+  },
+  "nulm-skill": {
+   "status": "closed",
+   "why": "DAY-NULM ended on 30 Sep 2024 (Lok Sabha reply Q.5477, 3 Apr 2025). No official successor yet.",
+   "sources": [
+    "https://eparlib.sansad.in/bitstream/123456789/3010632/1/AU5477_BWNEzg.pdf"
+   ],
+   "unverified": []
+  },
+  "pmvvy": {
+   "status": "closed",
+   "why": "Closed: subscriptions were open only up to 31 Mar 2023 (Department of Financial Services).",
+   "sources": [
+    "https://financialservices.gov.in/beta/en/page/insurance-overview"
+   ],
+   "unverified": []
+  },
+  "digidhan": {
+   "status": "closed",
+   "why": "Closed: Lucky Grahak and Digi-Dhan Vyapar ran 25 Dec 2016 to 14 Apr 2017 (NITI Aayog). Today's UPI P2M incentive is paid to banks, not to users.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1486712",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2112874",
+    "https://financialservices.gov.in/node/4185"
+   ],
+   "unverified": []
+  },
+  "vivad-se-vishwas": {
+   "status": "closed",
+   "why": "Closed: the last date for Vivad se Vishwas 2024 declarations was 30 Apr 2025 (CBDT Notification 32/2025).",
+   "sources": [
+    "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-32-2025-pdf",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2057271",
+    "https://www.incometaxindia.gov.in/direct-tax-vivad-se-vishwas-scheme-2024"
+   ],
+   "unverified": []
+  },
+  "mgnregs": {
+   "status": "active",
+   "set": {
+    "name": "VB-G RAM G Rural Employment Guarantee (replaced MGNREGS from 1 Jul 2026)",
+    "description": "Guaranteed paid work for rural adults. From 1 July 2026 the VB-G RAM G Act, 2025 replaced MGNREGA and raised the guarantee to 125 days a year.",
+    "max_benefit": "125 days/yr guaranteed wage employment; notified wage Rs 300-409/day by state (Rs 450 in three Sikkim high-altitude panchayats), from 1 Jul 2026",
+    "benefits": [
+     "Legal right to 125 days of paid work a year",
+     "Unemployment allowance if work is not given in time",
+     "Wages paid to a bank or post office account, with compensation for delay"
+    ],
+    "eligibility_text": "Any adult member of a rural household willing to do unskilled manual work. States may pause work for up to 60 days at sowing and harvest time.",
+    "app_mode": "Gram Panchayat: register and ask for work orally, in writing or digitally. Existing job cards stay valid until new cards are issued.",
+    "ministry": "Ministry of Rural Development"
+   },
+   "rules": {},
+   "unverified": [
+    "official_portal"
+   ],
+   "note": "MGNREGA was repealed from 1 Jul 2026 and replaced by the VB-G RAM G Act, 2025 (PIB, May 2026; Gazette S.O. 3518(E)). Record updated to the new scheme; slug kept as mgnregs so links don't break.",
+   "sources": [
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867601.pdf",
+    "https://www.newsonair.gov.in/centre-notifies-implementation-of-viksit-bharat-g-ram-g-act-from-1st-of-july/",
+    "https://egazette.gov.in/WriteReadData/2026/273958.pdf",
+    "https://newsonair.gov.in/centre-notifies-revised-wage-rates-under-vb-g-ram-g-act-2025/"
+   ]
+  },
+  "aspire": {
+   "status": "active",
+   "set": {
+    "description": "Want to start a business in a village based on farm produce or local skills? ASPIRE incubators near you give training, mentoring and help turning agro-based ideas into real businesses.",
+    "max_benefit": "Training and incubation at a Livelihood Business Incubator. The grants (up to Rs 1 crore) go to the host institution, not to the entrepreneur.",
+    "eligibility_text": "Anyone over 18 who wants to start a rural or agro-based business can train at an ASPIRE incubator. Institutions apply to set up incubators.",
+    "benefits": [
+     "Training and incubation for rural and agro-based business ideas",
+     "109 incubators approved across 27 States/UTs (June 2026)",
+     "Mentoring and links to credit and markets through the incubator"
+    ],
+    "app_mode": "Through an ASPIRE Livelihood Business Incubator near you",
+    "official_portal": "https://aspire.msme.gov.in",
+    "ministry": "Ministry of MSME"
+   },
+   "rules": {
+    "age": [
+     18,
+     null
+    ],
+    "goal": [
+     "training"
+    ]
+   },
+   "unverified": [
+    "official_portal",
+    "application_window"
+   ],
+   "note": "Corrected: entrepreneurs get training and incubation, not cash; no age cap of 45 in any official source.",
+   "sources": [
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026626903601.pdf",
+    "https://msme.goa.gov.in/home/Scheme-Details/A-Scheme-for-Promotion-of-Innovation,-Rural-Industries-and-Entrepreneurship-(ASPIRE)"
+   ]
+  },
+  "udyogini": {
+   "status": "active",
+   "set": {
+    "description": "Women in Karnataka starting a small business can get a bank loan of up to Rs 3 lakh with a subsidy from the Karnataka State Women's Development Corporation (50% for SC/ST women).",
+    "name": "Udyogini Scheme (Karnataka State Women's Development Corporation)",
+    "level": "State",
+    "states_active": "Karnataka",
+    "ministry": "Karnataka State Women's Development Corporation",
+    "max_benefit": "Bank loan up to Rs 3 lakh with a KSWDC subsidy (50% for SC/ST women, less for others)",
+    "eligibility_text": "Women in Karnataka, about 18-55, family income up to Rs 2 lakh/yr (SC/ST); lower limit for general category",
+    "benefits": [
+     "Subsidy on a bank loan of up to Rs 3 lakh (not a zero-interest loan)",
+     "SC/ST women get a 50% subsidy",
+     "Entrepreneurship training after the loan is sanctioned"
+    ],
+    "official_portal": "https://www.myscheme.gov.in/schemes/us"
+   },
+   "rules": {
+    "inc": 200000
+   },
+   "unverified": [
+    "max_age",
+    "max_annual_income",
+    "max_benefit"
+   ],
+   "note": "Corrected: a Karnataka state scheme, not central; subsidy on a bank loan, not zero-interest. Income: highest limit found is Rs 2 lakh (SC/ST); age upper limit is 45 on a district page and 55 in news, so 55 is kept.",
+   "sources": [
+    "https://myscheme.gov.in/schemes/us",
+    "https://bangalorerural.nic.in/en/karnataka-state-women-development-corporation/"
+   ]
+  },
+  "stpi-it-export": {
+   "status": "active",
+   "set": {
+    "description": "Software and IT export units registered with STPI get duty-free imports of hardware and software, GST refunds on capital goods and single-window approvals. No income-tax holiday.",
+    "max_benefit": "No income-tax holiday. Duty-free import of hardware and software, GST refund on capital goods, 100% depreciation on computers over 5 years.",
+    "benefits": [
+     "Duty-free import of hardware and software",
+     "GST refund on capital goods bought in India",
+     "Single-window approvals; 100% foreign equity allowed"
+    ],
+    "eligibility_text": "100% export-oriented software or IT-enabled services unit registered under the STP scheme, anywhere in India, with positive net foreign exchange earnings",
+    "official_portal": "https://stpionline.stpi.in/"
+   },
+   "rules": {
+    "loc": ""
+   },
+   "unverified": [],
+   "note": "Corrected: the Section 10A tax holiday ended long ago and 10AA is for SEZ units only, so no tax exemption is claimed.",
+   "sources": [
+    "https://stpi.in/stp-scheme",
+    "https://stpi.in/en/statutory-services",
+    "https://www.incometaxindia.gov.in/w/section-10a-8"
+   ]
+  },
+  "nssh": {
+   "status": "active",
+   "set": {
+    "description": "SC entrepreneurs and families earning up to Rs 5 lakh a year can get low-interest loans for business and education through their state's SC development corporation.",
+    "name": "NSFDC Concessional Loans for Scheduled Castes",
+    "max_benefit": "Term loan up to Rs 45 lakh (project up to Rs 50 lakh); micro finance up to Rs 1.25 lakh; education loan up to Rs 40 lakh",
+    "eligibility_text": "Scheduled Caste person, annual family income up to Rs 5 lakh (same rural and urban). Apply through the State Channelising Agency or a partner bank.",
+    "benefits": [
+     "Concessional loans at about 6-9% interest to the borrower",
+     "Micro finance, education loans and skill training as well",
+     "Applied for through your state's SC development corporation or a partner bank"
+    ]
+   },
+   "rules": {
+    "inc": 500000
+   },
+   "unverified": [
+    "max_annual_income",
+    "scheme_id",
+    "official_portal"
+   ],
+   "note": "Income limit raised to Rs 5 lakh per Ministry of Social Justice annexures (Feb/Apr 2026); the older ministry page and myScheme still say Rs 3 lakh. The '2-5% interest' was the rate to state agencies, not borrowers. nsfdc.nic.in could not be read.",
+   "sources": [
+    "https://socialjustice.gov.in/writereaddata/UploadFile/32111779260900.pdf",
+    "https://socialjustice.gov.in/writereaddata/UploadFile/82961773811933.pdf",
+    "https://socialjustice.gov.in/schemes/34",
+    "https://myscheme.gov.in/schemes/cbssc-tl"
+   ]
+  },
+  "nstfdc": {
+   "status": "active",
+   "set": {
+    "description": "Safai karamcharis, manual scavengers, waste pickers and their children can get loans at 4-6% interest for education and for starting their own business.",
+    "name": "NSKFDC Loans for Safai Karamcharis, Manual Scavengers and Waste Pickers",
+    "max_benefit": "General term loan up to Rs 15 lakh at 6%; women's schemes up to Rs 1-2 lakh at 4-5%; education loans up to Rs 10 lakh (India) / Rs 20 lakh (abroad) at 4%",
+    "eligibility_text": "Safai karamcharis, manual scavengers, waste pickers and their dependants (occupation certificate needed). No general income limit.",
+    "benefits": [
+     "Loans at 4-6% interest",
+     "Education, livelihood and green-business loans",
+     "Rebates for women on some schemes"
+    ]
+   },
+   "rules": {
+    "inc": null,
+    "req": [
+     "Safai karamchari, manual scavenger or waste picker, or a dependant of one (certificate needed)"
+    ]
+   },
+   "unverified": [
+    "scheme_id",
+    "official_portal"
+   ],
+   "note": "Corrected: no general income limit (the Rs 3 lakh rule was wrongly excluding people); waste pickers and manual scavengers are eligible. Rate table is from 2022, the newest found.",
+   "sources": [
+    "https://socialjustice.gov.in/public/ckeditor/upload/72721669977840.pdf",
+    "https://www.myscheme.gov.in/schemes/lbssk-sms",
+    "https://www.myscheme.gov.in/schemes/tlnskfdch",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2255011"
+   ]
+  },
+  "tribal-entrepreneur": {
+   "status": "active",
+   "set": {
+    "max_benefit": "Term loan up to 90% of project cost for units up to Rs 50 lakh; micro credit and education loans also available",
+    "benefits": [
+     "Loans at 6% (up to Rs 5 lakh), 8% (up to Rs 10 lakh), 10% above that",
+     "Special scheme for ST women (Adivasi Mahila Sashaktikaran Yojana)",
+     "Applied for through your state's ST development corporation"
+    ]
+   },
+   "rules": {
+    "inc": null,
+    "req": [
+     "Family income within your state ST corporation's limit"
+    ]
+   },
+   "unverified": [
+    "max_annual_income",
+    "official_portal"
+   ],
+   "note": "Maximum corrected to Rs 50 lakh per unit (PIB Feb 2026). No central income limit found; state agencies set their own (Himachal uses Rs 3 lakh), so the Rs 2 lakh rule was removed and turned into a condition.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2223698",
+    "https://eparlib.sansad.in/bitstream/123456789/3010577/1/AU5422_7gIxqd.pdf",
+    "https://tahdco.com/nstfdc-term-loan.php",
+    "https://hpscstdc.hp.gov.in/schemes/adiwasi-mahila-sashaktikaran-yojna"
+   ]
+  },
+  "tn-sc-corp": {
+   "status": "active",
+   "set": {
+    "name": "TAHDCO Self-Employment Schemes for SC/ST (Tamil Nadu)",
+    "max_benefit": "Subsidy of 35% of project cost (max Rs 3.5 lakh) plus 6% interest subsidy; 50% or Rs 50,000 under PM-AJAY for SC",
+    "eligibility_text": "SC or ST from Tamil Nadu, age 18-55, family income up to Rs 3 lakh/yr, experience in the trade, no earlier subsidy for the family",
+    "benefits": [
+     "35% capital subsidy (up to Rs 3.5 lakh) on a bank loan",
+     "6% interest subsidy",
+     "Apply online; district TAHDCO office helps"
+    ],
+    "app_mode": "Online at newscheme.tahdco.com (district TAHDCO office helps)",
+    "official_portal": "https://www.tahdco.com"
+   },
+   "rules": {
+    "inc": 300000,
+    "req": [
+     "Experience in the chosen trade",
+     "You and your family have not had a subsidy from this scheme before"
+    ]
+   },
+   "unverified": [],
+   "note": "Income limit corrected to Rs 3 lakh; no Rs 10 lakh loan cap found.",
+   "sources": [
+    "https://tahdco.com/cmarise-scheme.php",
+    "https://kanniyakumari.nic.in/tahdco/",
+    "https://cms.tn.gov.in/cms_migrated/document/docfiles/adtw_e_pn_2019_20.pdf"
+   ]
+  },
+  "ambedkar-hastshilp": {
+   "status": "active",
+   "set": {
+    "description": "Handicraft artisans in a recognised craft cluster can get design help, exhibitions and market links through the government's handicrafts programme.",
+    "eligibility_text": "Handicraft artisans in a recognised craft cluster who hold a PAHCHAN artisan card. Open to all castes.",
+    "benefits": [
+     "Cluster support for up to 3 years: design workshops and mentoring",
+     "Exhibitions and market links",
+     "Help forming an artisan producer company"
+    ],
+    "app_mode": "Through your craft cluster's implementing agency (no individual application)",
+    "official_portal": "https://handicrafts.nic.in",
+    "ministry": "Office of the Development Commissioner (Handicrafts), Ministry of Textiles"
+   },
+   "rules": {
+    "castes": null,
+    "req": [
+     "Hold a PAHCHAN handicraft artisan card",
+     "Part of a recognised handicraft cluster (group scheme)"
+    ]
+   },
+   "unverified": [],
+   "note": "Corrected: not SC/ST-only; now runs inside the National Handicrafts Development Programme (Lok Sabha reply, Aug 2025).",
+   "sources": [
+    "https://handicrafts.gov.in/images/schemes/NHDP_Guidlines.pdf",
+    "https://eparlib.sansad.in/bitstream/123456789/2996058/1/AU4312_nXxWzf.pdf"
+   ]
+  },
+  "pm-yasasvi": {
+   "status": "active",
+   "set": {
+    "description": "OBC, EBC or DNT students in Class 9 or 11 at a listed top school can get Rs 75,000 to Rs 1.25 lakh a year for fees. Chosen on marks; there is no exam.",
+    "max_benefit": "Up to Rs 75,000/yr (Classes 9-10) and Rs 1.25 lakh/yr (Classes 11-12), covering school and hostel fees",
+    "eligibility_text": "OBC/EBC/DNT student in Class 9 or 11 at a listed Top Class School, 60%+ in Class 8 or 10, parental income under Rs 2.5 lakh. Selected on merit; no entrance exam.",
+    "application_window": "Annual, on the National Scholarship Portal (2026-27 dates not confirmed)"
+   },
+   "rules": {
+    "req": [
+     "Studying in Class 9 or 11 at a listed Top Class School",
+     "60% or more in Class 8 or 10"
+    ]
+   },
+   "unverified": [
+    "min_age",
+    "max_age",
+    "application_window"
+   ],
+   "note": "Corrected: there is no entrance exam any more; selection is on merit at listed schools. Also open to EBC and DNT students (grouped under OBC in the form).",
+   "sources": [
+    "https://myscheme.gov.in/schemes/pm-yasasvitcseobcebcdnts",
+    "https://socialjustice.gov.in/writereaddata/UploadFile/90711699348458.pdf"
+   ]
+  },
+  "nsp-st": {
+   "status": "active",
+   "set": {
+    "description": "ST (Scheduled Tribe) students studying after Class 10 get their fees paid and a monthly allowance. Family income must be up to Rs 2.5 lakh. Apply on the National Scholarship Portal.",
+    "max_benefit": "Compulsory fees reimbursed, plus Rs 230-1,200 a month maintenance and Rs 1,200/yr for books",
+    "eligibility_text": "ST student who has passed Class 10 and is in a post-matric course (Class 11 up to PG, ITI, diploma), parental income up to Rs 2.5 lakh/yr"
+   },
+   "rules": {
+    "inc": 250000
+   },
+   "unverified": [
+    "application_window"
+   ],
+   "note": "Income limit corrected to Rs 2.5 lakh (PIB, Jul 2025). Allowance rates are from 2013 guidelines, the newest found.",
+   "sources": [
+    "https://Scholarships.Gov.In/public/schemeGuidelines/EDUPostMatricScholarshipPMSforSTstudents.pdf",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2147824",
+    "https://myscheme.gov.in/schemes/post-st"
+   ]
+  },
+  "apy": {
+   "status": "active",
+   "set": {
+    "eligibility_text": "Age 18-40 with a savings bank or post office account. Anyone who is or has been an income-tax payer cannot join (since 1 Oct 2022).",
+    "benefits": [
+     "Guaranteed pension of Rs 1,000-5,000 a month from age 60",
+     "Contribution Rs 42-210 a month if you join at 18 (more if you join later, up to Rs 291-1,454 at 40)",
+     "Spouse gets the pension, then the nominee gets the corpus"
+    ],
+    "official_portal": "https://www.myscheme.gov.in/schemes/apy"
+   },
+   "rules": {
+    "req": [
+     "Have never been an income-tax payer"
+    ]
+   },
+   "unverified": [],
+   "note": "Confirmed: income-tax payers (current or past) cannot join from 1 Oct 2022 (gazette notification, 10 Aug 2022). The source file's 'now all eligible' was wrong.",
+   "sources": [
+    "https://utilities.cept.gov.in/dop/pdfbind.ashx?id=7217",
+    "https://www.myscheme.gov.in/schemes/apy",
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202558551701.pdf"
+   ]
+  },
+  "ssy": {
+   "status": "active",
+   "set": {
+    "description": "Open a savings account for your daughter before she turns 10. Earns 8.2% interest a year (Oct-Dec 2026), and deposits qualify for tax deduction. The money is for her education or marriage, by age 21.",
+    "max_benefit": "8.2% a year (Oct-Dec 2026); deposit Rs 250 to Rs 1.5 lakh a year for 15 years; matures at 21 years",
+    "benefits": [
+     "8.2% interest, tied with SCSS as the highest small-savings rate",
+     "Deposits qualify for the Section 80C deduction",
+     "Account matures when the girl turns 21"
+    ]
+   },
+   "rules": {},
+   "unverified": [
+    "benefits (fully tax-free claim)",
+    "official_portal"
+   ],
+   "note": "Rate and limits confirmed (PIB, Jan 2026; Oct-Dec 2026 rates unchanged). Applicant is the parent or guardian, so the child's age is a condition.",
+   "sources": [
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026121762801.pdf"
+   ]
+  },
+  "pmay-u": {
+   "status": "active",
+   "set": {
+    "description": "Living in a city without a pucca house? PMAY-U 2.0 gives a home-loan interest subsidy of up to Rs 1.80 lakh, or a grant to build your own house, for households earning up to Rs 9 lakh a year.",
+    "name": "PM Awas Yojana - Urban 2.0 (PMAY-U 2.0)",
+    "max_benefit": "Interest subsidy 4% on the first Rs 8 lakh of a home loan (up to Rs 1.80 lakh); construction grant of Rs 1.5-2.5 lakh per house depending on the state",
+    "eligibility_text": "Urban household income: EWS up to Rs 3 lakh, LIG Rs 3-6 lakh, MIG Rs 6-9 lakh a year. No pucca house in the family's name, and no government housing benefit in the last 20 years.",
+    "benefits": [
+     "Interest subsidy up to Rs 1.80 lakh on a home loan (loan up to Rs 25 lakh, house up to Rs 35 lakh)",
+     "Central grant of Rs 1.5-2.5 lakh to build your own house (EWS)",
+     "Affordable rental housing for urban migrants and workers"
+    ],
+    "application_window": "Open: mission runs 2024 to 2029",
+    "app_mode": "Online on the PMAY-U 2.0 portal, or through your city's urban local body",
+    "official_portal": "https://pmaymis.gov.in/PMAYMIS2_2024/"
+   },
+   "rules": {
+    "inc": 900000,
+    "req": [
+     "No pucca house anywhere in India in the family's name",
+     "No government housing benefit in the last 20 years"
+    ]
+   },
+   "unverified": [],
+   "note": "Corrected to PMAY-U 2.0 (2024-29): top income band is now MIG Rs 9 lakh; the old Rs 12 lakh and Rs 18 lakh bands are gone.",
+   "sources": [
+    "https://pmaymis.gov.in/PMAYMIS2_2024/faq.html",
+    "https://pmaymis.gov.in/PMAYMIS2_2024/interest-subsidy-scheme-ISS.html"
+   ]
+  },
+  "esic-msme": {
+   "status": "active",
+   "set": {},
+   "rules": {},
+   "unverified": [
+    "benefits (26-week maternity benefit)",
+    "max_benefit"
+   ],
+   "note": "Wage ceiling of Rs 21,000 a month confirmed (Labour Ministry FAQ, Oct 2026).",
+   "sources": [
+    "https://www.labour.gov.in/static/uploads/2026/11/da640b1558a315e81e22ce5ac12f463f.pdf"
+   ]
+  },
+  "np-ncd": {
+   "status": "active",
+   "set": {
+    "description": "Adults 30 and above can get screened for diabetes, blood pressure and common cancers at government health centres. If diagnosed, medicines for diabetes and blood pressure are free.",
+    "name": "National Programme for Prevention and Control of Non-Communicable Diseases (NP-NCD)",
+    "max_benefit": "Screening for diabetes, high blood pressure and common cancers; free medicines for diagnosed diabetes and high blood pressure at government health centres",
+    "eligibility_text": "Adults aged 30 and above; screening and treatment at government health facilities",
+    "official_portal": "https://ncd.mohfw.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "benefits (whether screening itself is free)"
+   ],
+   "note": "Free screening programme, not an application. Renamed NP-NCD; for adults 30+ (PIB, Mar 2026).",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243768&reg=3&lang=1",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155451&reg=48&lang=2",
+    "https://ncd.mohfw.gov.in/ncdlandingassets/aboutus.html"
+   ]
+  },
+  "rbsk": {
+   "status": "active",
+   "set": {},
+   "rules": {},
+   "unverified": [
+    "benefits (free corrective surgery)",
+    "official_portal"
+   ],
+   "note": "Basics confirmed (children 0-18 in anganwadis and government schools; PIB Lok Sabha reply, Dec 2023, the newest official source found).",
+   "sources": [
+    "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1986705&reg=3&lang=2"
+   ]
+  },
+  "pm-kisan-cc": {
+   "status": "active",
+   "set": {
+    "max_benefit": "Short-term loans up to Rs 3 lakh at 7%; effectively 4% if repaid on time (Rs 2 lakh for allied-only farmers)",
+    "eligibility_text": "Owner farmers, tenant farmers, oral lessees, sharecroppers and farmer groups; also fishers and livestock farmers",
+    "benefits": [
+     "Loans up to Rs 3 lakh at an effective 4% if repaid on time",
+     "Revolving limit: repay after harvest, draw again next season",
+     "Covers crops, post-harvest needs and allied work like dairy and fisheries"
+    ],
+    "app_mode": "Bank, cooperative or regional rural bank branch, or online on Jan Samarth",
+    "official_portal": "https://www.jansamarth.in"
+   },
+   "rules": {},
+   "unverified": [
+    "max_benefit (a PIB backgrounder of Mar 2026 says the limit was raised to Rs 5 lakh; the RBI circular of Jan 2026 still says Rs 3 lakh)"
+   ],
+   "note": "Rural-only filter removed: farmers living in towns can apply. Tenant farmers and sharecroppers are eligible.",
+   "sources": [
+    "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13270",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2131989",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2246855",
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026311819801.pdf",
+    "https://myscheme.gov.in/schemes/kcc",
+    "https://www.pib.gov.in/FactsheetDetails.aspx?Id=148600"
+   ]
+  },
+  "fas-tag": {
+   "status": "active",
+   "set": {
+    "max_benefit": "Cashless toll payment; optional Annual Pass for private cars at Rs 3,000 for 1 year or 200 trips on national highways",
+    "benefits": [
+     "Cashless payment at all national highway toll plazas",
+     "Annual Pass for private cars: Rs 3,000 for 200 trips or 1 year",
+     "Buy at toll plazas, banks, bank apps or online"
+    ],
+    "eligibility_text": "Mandatory for four-wheelers and above; the Annual Pass is only for private non-commercial cars, jeeps and vans",
+    "official_portal": "https://ihmcl.co.in"
+   },
+   "rules": {},
+   "unverified": [],
+   "note": "A service, not a benefit; low priority. Portal corrected to ihmcl.co.in.",
+   "sources": [
+    "https://ihmcl.co.in/wp-content/uploads/2025/08/FAQ-Annual-Pass_12.08.25.pdf",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2156992",
+    "https://ihmcl.co.in/wp-content/uploads/2022/01/FAQ-FASTag-1-24-Jan-2022-2.pdf"
+   ]
+  },
+  "jan-samarth": {
+   "status": "active",
+   "set": {
+    "description": "One government website to apply for 16 loan schemes, from farm and business loans to housing. Check eligibility online and send your application to the bank you choose.",
+    "benefits": [
+     "One portal for 16 government loan schemes in 8 categories",
+     "Check eligibility and get in-principle approval online",
+     "Application goes to the bank branch you choose; track its status online"
+    ]
+   },
+   "rules": {
+    "occ": [
+     "biz_planning",
+     "biz_new",
+     "biz_existing",
+     "street_vendor",
+     "artisan",
+     "farmer"
+    ]
+   },
+   "unverified": [
+    "max_benefit",
+    "eligibility_text"
+   ],
+   "note": "A portal for 16 loan schemes (PIB, June 2026), not 13. No education-loan scheme is listed now, so students were removed.",
+   "sources": [
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202665884401.pdf",
+    "https://financialservices.gov.in/node/4300"
+   ]
+  },
+  "pm-kisan": {
+   "status": "active",
+   "set": {
+    "description": "If your family owns farmland, receive Rs 6,000 every year directly in your bank account, in three instalments of Rs 2,000. Income-tax payers, government employees and some others are excluded.",
+    "eligibility_text": "Farmer families with cultivable land in their name. Not eligible: income-tax payers, serving or retired government employees (except Group D/MTS), pensioners getting Rs 10,000+ a month, practising professionals, and holders of constitutional or elected posts.",
+    "benefits": [
+     "Rs 6,000 a year in three Rs 2,000 instalments to your bank account",
+     "Open to landholding farmer families of any farm size",
+     "Continued to 2030-31"
+    ],
+    "app_mode": "Online on the PM-KISAN portal or app, or at a Common Service Centre; e-KYC and an Aadhaar-linked bank account needed; the state verifies",
+    "priority": "HIGH"
+   },
+   "rules": {
+    "req": [
+     "owns_farmland",
+     "Not an income-tax payer, government employee, pensioner on Rs 10,000+ a month or practising professional",
+     "e-KYC done and bank account linked to Aadhaar"
+    ]
+   },
+   "unverified": [],
+   "note": "Confirmed: Rs 6,000 a year, continued to 2030-31 (cabinet, 31 Jul 2026). Exclusions from PIB releases; the pmkisan.gov.in guideline PDFs could not be read. Priority raised to HIGH so it ranks near the top for farmers.",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292437&lang=2&reg=48",
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026620898101.pdf",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1575610",
+    "https://pmkisan.gov.in/"
+   ]
+  },
+  "pmegp": {
+   "status": "active",
+   "set": {
+    "description": "Start a new small business with a bank loan and a government subsidy. The project can cost up to Rs 50 lakh for manufacturing or Rs 20 lakh for a service or business unit. The government pays 15% to 35% of the project cost as margin money subsidy, depending on your category and whether you are in a village or town.",
+    "max_benefit": "Subsidy of 15% to 35% on projects up to Rs 50 lakh (manufacturing) or Rs 20 lakh (service). Most a single new unit can get: Rs 17.5 lakh.",
+    "eligibility_text": "Age 18 or above. Class 8 pass needed for manufacturing projects above Rs 10 lakh and service projects above Rs 5 lakh. New units only. Only one person per family (you and your spouse count as one). Units that already got a government subsidy are not eligible.",
+    "benefits": [
+     "Margin money subsidy of 15% (urban) or 25% (rural) for general category; 25% (urban) or 35% (rural) for special categories such as SC, ST, OBC, minorities, women, ex-servicemen, transgender persons, persons with disabilities and NER, hill and border areas.",
+     "Your own contribution is 10% of project cost (5% for special categories). The bank lends the rest.",
+     "Covers manufacturing and service/business projects, except activities on the negative list."
+    ],
+    "official_portal": "https://www.kviconline.gov.in"
+   },
+   "rules": {
+    "req": [
+     "New project only",
+     "One beneficiary per family (you and your spouse count as one)",
+     "Project not already funded by another government subsidy",
+     "Class 8 pass for manufacturing projects above Rs 10 lakh or service projects above Rs 5 lakh"
+    ]
+   },
+   "unverified": [],
+   "note": "Project caps corrected to Rs 50 lakh (manufacturing) / Rs 20 lakh (service). Approved period ended 31 Mar 2026, but PIB (28 Oct 2026) shows it running in 2026-27; no formal continuation order found.",
+   "sources": [
+    "https://myscheme.gov.in/schemes/pmegp",
+    "https://eparlib.sansad.in/bitstream/123456789/3017346/1/AU1906_fmh5VJ.pdf",
+    "https://eparlib.sansad.in/bitstream/123456789/3017398/1/AU1958_JGEeAa.pdf",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2329819"
+   ]
+  },
+  "mudra-shishu": {
+   "status": "active",
+   "set": {
+    "description": "Get a loan of up to Rs 50,000 without collateral to start or run a small business. Banks, small finance banks, NBFCs and microfinance institutions give these loans. For small shops, tailoring, repair work, street vending and similar trades, plus activities linked to farming such as dairy, poultry and beekeeping.",
+    "eligibility_text": "Small and micro entrepreneurs in non-corporate, non-farm income-generating work in manufacturing, trading or services, or in activities allied to farming such as dairy, poultry or beekeeping.",
+    "benefits": [
+     "No collateral needed.",
+     "Offered by banks, RRBs, small finance banks, NBFCs and microfinance institutions.",
+     "Interest and repayment terms are set by the lender under RBI rules."
+    ],
+    "official_portal": "https://www.mudra.org.in"
+   },
+   "rules": {
+    "occ": [
+     "biz_planning",
+     "biz_new",
+     "biz_existing",
+     "street_vendor",
+     "artisan",
+     "farmer"
+    ],
+    "req": [
+     "Non-farm business, or activity allied to farming (dairy, poultry, beekeeping)"
+    ]
+   },
+   "unverified": [
+    "min_age",
+    "app_mode"
+   ],
+   "note": "MUDRA has four tiers: Shishu, Kishor, Tarun and Tarun Plus. The Cabinet extended the CGFMU guarantee behind MUDRA loans to 31 Mar 2031 on 11 Nov 2026, with the guarantee fee cut from 1% to 0.75%. An age of 18+ and 'Online/Bank' applications are lender practice, not in the official pages I read.",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2069170",
+    "https://financialservices.gov.in/index.php/pradhan-mantri-mudra-yojana-pmmy",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2249915",
+    "https://www.pmindia.gov.in/?p=16975851"
+   ]
+  },
+  "mudra-kishor": {
+   "status": "active",
+   "set": {
+    "description": "Get a loan above Rs 50,000 and up to Rs 5 lakh, with no collateral, to start or grow a small business. Banks, NBFCs and microfinance institutions give these loans.",
+    "eligibility_text": "Small and micro entrepreneurs in non-corporate, non-farm income-generating work in manufacturing, trading or services, or in activities allied to farming such as dairy, poultry or beekeeping.",
+    "benefits": [
+     "No collateral needed.",
+     "Interest is set by the lender under RBI rules.",
+     "Can cover a term loan, working capital or both."
+    ],
+    "official_portal": "https://www.mudra.org.in"
+   },
+   "rules": {
+    "occ": [
+     "biz_planning",
+     "biz_new",
+     "biz_existing",
+     "street_vendor",
+     "artisan",
+     "farmer"
+    ],
+    "req": [
+     "Non-farm business, or activity allied to farming (dairy, poultry, beekeeping)"
+    ]
+   },
+   "unverified": [
+    "min_age",
+    "app_mode"
+   ],
+   "note": "The record spells it Kishor; DFS spells it Kishore. The 8-12% interest claim has no official source, so remove it.",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2069170",
+    "https://financialservices.gov.in/index.php/pradhan-mantri-mudra-yojana-pmmy",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2249915",
+    "https://www.pmindia.gov.in/?p=16975851"
+   ]
+  },
+  "mudra-tarun": {
+   "status": "active",
+   "set": {
+    "description": "Get a loan above Rs 5 lakh and up to Rs 10 lakh, with no collateral, for a small business. If you took a Tarun loan before and repaid it, you can get a Tarun Plus loan of Rs 10 lakh to Rs 20 lakh.",
+    "max_benefit": "Tarun: above Rs 5 lakh up to Rs 10 lakh. Tarun Plus: Rs 10 lakh to Rs 20 lakh (only after repaying a Tarun loan).",
+    "eligibility_text": "Small and micro entrepreneurs in non-corporate, non-farm income-generating work, or in activities allied to farming. For Tarun Plus, you must have taken and repaid an earlier Tarun loan.",
+    "benefits": [
+     "Rs 5-10 lakh (Tarun) or Rs 10-20 lakh (Tarun Plus) with no collateral.",
+     "Lenders' risk is covered by the government's Credit Guarantee Fund for Micro Units (CGFMU).",
+     "Can cover a term loan, working capital or both."
+    ],
+    "official_portal": "https://www.mudra.org.in"
+   },
+   "rules": {
+    "occ": [
+     "biz_new",
+     "biz_existing",
+     "street_vendor",
+     "artisan",
+     "farmer"
+    ],
+    "req": [
+     "Non-farm business, or activity allied to farming",
+     "For Tarun Plus: an earlier Tarun loan taken and fully repaid"
+    ]
+   },
+   "unverified": [
+    "min_age",
+    "app_mode"
+   ],
+   "note": "Tarun Plus has no record of its own, so it is folded into this one. Per PIB, only 0.004% of MUDRA loans by count were Tarun Plus in FY 2025-26. The 'Existing Only' business stage is not in official sources.",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2069170",
+    "https://financialservices.gov.in/index.php/pradhan-mantri-mudra-yojana-pmmy",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2249915",
+    "https://www.pmindia.gov.in/?p=16975851"
+   ]
+  },
+  "cgtmse": {
+   "status": "active",
+   "set": {
+    "description": "A government trust guarantees your bank loan, so the bank can lend up to Rs 10 crore without collateral or a third-party guarantee. It covers Udyam-registered micro and small enterprises in manufacturing, services and trade. You do not apply to CGTMSE yourself: your bank or lender applies for the cover.",
+    "max_benefit": "Guarantee cover on loans up to Rs 10 crore per borrower",
+    "eligibility_text": "New or existing micro or small enterprise with Udyam registration, in manufacturing, services or trade (retail and wholesale), borrowing from a CGTMSE member lender. Medium enterprises and borrowers already in default are not covered.",
+    "benefits": [
+     "No collateral or third-party guarantee needed on loans up to Rs 10 crore.",
+     "The trust covers 75% to 90% of the lender's loss, depending on loan size and borrower type (85% for micro loans up to Rs 5 lakh; 90% for women entrepreneurs; 85% for SC/ST and disabled entrepreneurs).",
+     "Covers term loans and working capital. The lender pays a yearly guarantee fee, which it may pass on to you."
+    ],
+    "official_portal": "https://www.cgtmse.in"
+   },
+   "rules": {},
+   "unverified": [
+    "min_age"
+   ],
+   "note": "The coverage percentages come from SIDBI's own explainer blog; the cgtmse.in home page confirms only the Rs 10 crore ceiling. Loans in RBI-identified credit-deficient districts get 5 percentage points more cover. Businessworld (news) confirms 1 Apr 2025 as the date of the Rs 10 crore ceiling.",
+   "sources": [
+    "https://www.cgtmse.in",
+    "https://www.sidbi.in/blog/cgtmse-scheme-explained"
+   ]
+  },
+  "standup": {
+   "status": "active",
+   "set": {
+    "description": "Bank loans above Rs 10 lakh and up to Rs 1 crore for women and SC/ST entrepreneurs starting a new (greenfield) business in manufacturing, services, trading or activities allied to farming. Each bank branch is expected to lend to at least one SC or ST borrower and one woman borrower.",
+    "max_benefit": "Loan above Rs 10 lakh and up to Rs 1 crore, covering up to 85% of project cost",
+    "eligibility_text": "Women of any caste, or SC/ST men, aged 18 or above, starting a first-time (greenfield) enterprise. In a company or firm, SC/ST or women owners must hold at least 51% and control it. You must not be in default with any bank.",
+    "benefits": [
+     "Composite loan (term loan and working capital) above Rs 10 lakh up to Rs 1 crore, at the bank's lowest rate for your risk category.",
+     "Repay over up to 7 years, with up to 18 months before repayments start.",
+     "Loans are backed by a credit guarantee to the bank (85% cover), and the Stand-Up India portal offers hand-holding support."
+    ],
+    "application_window": "Open. Approved to continue until 31 March 2031.",
+    "app_mode": "Online on the Stand-Up India portal, at a bank branch, or through the district Lead District Manager",
+    "official_portal": "https://www.standupmitra.in"
+   },
+   "rules": {
+    "req": [
+     "First-time (greenfield) enterprise",
+     "In a company or firm, SC/ST or women owners hold at least 51%",
+     "Not in default with any bank"
+    ]
+   },
+   "unverified": [],
+   "note": "Lapsed 31 Mar 2025 and was approved again on 11 Nov 2026 until 31 Mar 2031. Loan range corrected to above Rs 10 lakh up to Rs 1 crore.",
+   "sources": [
+    "https://www.pmindia.gov.in/en/newsupdates/cabinet-approves-continuation-of-stand-up-india-scheme/",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2146820",
+    "https://myscheme.gov.in/schemes/sui"
+   ]
+  },
+  "startup-india": {
+   "status": "active",
+   "set": {
+    "description": "If your company, LLP, partnership or cooperative is building a new or improved product, service or process, you can get free DPIIT startup recognition. Recognised startups get faster patent examination with lower fees and self-certification under some labour and environment laws. Eligible companies and LLPs can also apply separately for a 3-year income tax holiday.",
+    "max_benefit": "Income tax holiday for 3 consecutive years (companies and LLPs, on approval), 80% rebate on patent filing fees and fast-track examination, self-certification under labour and environment laws",
+    "eligibility_text": "Private limited company, LLP, registered partnership firm or cooperative society. Under 10 years old (20 years for deep tech). Turnover below Rs 200 crore in every year so far (Rs 300 crore for deep tech). Must be innovating or improving products, services or processes. Not formed by splitting up or restructuring an existing business.",
+    "benefits": [
+     "Income tax holiday for 3 consecutive years within the first 10 years. Only for private limited companies and LLPs incorporated after 1 April 2016, and only after a separate Section 80-IAC approval.",
+     "Self-certify compliance under several labour laws and 3 environmental laws, with fewer inspections for 3-5 years.",
+     "Patent applications fast-tracked, with an 80% rebate on filing fees."
+    ],
+    "official_portal": "https://www.startupindia.gov.in"
+   },
+   "rules": {
+    "req": [
+     "Company, LLP, partnership firm or cooperative under 10 years old (20 for deep tech)",
+     "Turnover below Rs 200 crore (Rs 300 crore for deep tech)"
+    ]
+   },
+   "unverified": [
+    "min_age"
+   ],
+   "note": "Startup India's own pages disagree on the number of labour laws (6 on the scheme page, 9 on the self-certification page; both say 3 environmental laws), so the corrected text gives no number. The '₹10,000 crore fund' is not on the pages I read; I kept it out of the corrected description, so recheck it before reusing. An age limit of 18 applies to people, not to entities, so it does not fit this scheme.",
+   "sources": [
+    "https://www.startupindia.gov.in/content/sih/en/startupgov/startup_recognition_page.html",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2224069",
+    "https://www.startupindia.gov.in/content/sih/en/startup-scheme.html",
+    "https://www.startupindia.gov.in/content/sih/en/startupgov/self-certification.html"
+   ]
+  },
+  "gem-seller": {
+   "status": "active",
+   "set": {
+    "description": "Sell your products or services directly to central and state government departments and public sector bodies through GeM, the government's online marketplace. Registration is free. Micro and small enterprises and startups get special provisions, such as purchase preference where the buyer allows it.",
+    "max_benefit": "Access to a government buying market that crossed Rs 5 lakh crore in orders in 2024-25",
+    "benefits": [
+     "Direct access to government buyers; over Rs 5 lakh crore was bought on GeM in 2024-25.",
+     "Special provisions for MSEs and startups, including purchase preference where the buyer allows it.",
+     "Free registration and no caution money. No transaction charge on orders up to Rs 10 lakh; 0.30% above that, capped at Rs 3 lakh for orders above Rs 10 crore."
+    ],
+    "official_portal": "https://gem.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "eligibility_text",
+    "min_age"
+   ],
+   "note": "GeM's seller prerequisites PDF would not load, so the PAN/GST/Udyam requirements are unverified. GeM is under the Ministry of Commerce & Industry (per PIB), not MeitY. I found no official source for 'payment within 10 days' or '25% mandatory purchase', so remove both.",
+   "sources": [
+    "https://gem.gov.in/gem-advantages",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2057276",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2329780",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2111862"
+   ]
+  },
+  "udyam-reg": {
+   "status": "active",
+   "set": {
+    "eligibility_text": "Any micro, small or medium enterprise (investment up to Rs 125 crore and turnover up to Rs 500 crore). You need the Aadhaar number of the owner, partner or authorised signatory, plus PAN and GSTIN where required. No documents need to be uploaded. Informal micro units without GST can register through the Udyam Assist Platform with the help of a bank, NBFC or microfinance institution.",
+    "benefits": [
+     "Free, online, paperless and self-declared. No fee is payable to anyone.",
+     "Needed to apply for many central and state MSME schemes and for government buying preferences.",
+     "Registered micro and small units count for bank priority sector lending."
+    ],
+    "official_portal": "https://udyamregistration.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "max_benefit",
+    "min_age"
+   ],
+   "note": "The portal warns that no private agency is authorised to register MSMEs, so the site should link only to udyamregistration.gov.in, or udyamassist.gov.in for informal units. The new MSME limits apply from 1 Apr 2025 (micro: Rs 2.5 crore investment and Rs 10 crore turnover). About 6.63 crore units had registered by July 2025 (PIB).",
+   "sources": [
+    "https://udyamregistration.gov.in/",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2157443",
+    "https://www.sidbi.in/en/udyam-assist-platform"
+   ]
+  },
+  "pmkvy": {
+   "status": "active",
+   "set": {
+    "description": "Learn a job skill for free at a PMKVY training centre. Short courses run about 300 to 600 hours. Pass the assessment to get a government-recognised certificate. Help with jobs and apprenticeships is given after certification.",
+    "max_benefit": "Free training, certificate, induction kit, accident insurance, and placement support",
+    "benefits": [
+     "Free training in job roles across 38 sectors",
+     "Government-recognised certificate after passing the assessment",
+     "Free induction kit and accident insurance during training",
+     "Help with boarding, lodging and travel for some groups such as women and persons with disabilities"
+    ],
+    "eligibility_text": "Age 15 to 45 for short-term training (18 to 59 for recognition of prior learning). Indian citizen with Aadhaar and an Aadhaar-linked bank account. Must meet the job role's entry criteria.",
+    "app_mode": "Register online on Skill India Digital (website or app), then join a batch at a training centre",
+    "official_portal": "https://www.skillindiadigital.gov.in"
+   },
+   "rules": {
+    "age": [
+     15,
+     59
+    ],
+    "req": [
+     "Aadhaar and an Aadhaar-linked bank account"
+    ]
+   },
+   "unverified": [
+    "occupations (STT targets unemployed youth and dropouts; 'salaried' fits only RPL)",
+    "number of job roles",
+    "max_family_income"
+   ],
+   "note": "PMKVY 4.0 still running (PIB, July 2026). Ages 15-45 for short courses, 18-59 for recognition of prior learning. The Rs 8,000 reward is not in 4.0 and was removed.",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291102",
+    "https://nsdcindia.org/products/pradhan-mantri-kaushal-vikas-yojana",
+    "https://myscheme.gov.in/schemes/pmkvy-stt",
+    "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Jul/1st/English/files/basic-html/page29.html"
+   ]
+  },
+  "pm-svnidhi": {
+   "status": "active",
+   "set": {
+    "description": "Street vendors can get a collateral-free loan of up to Rs 15,000. Repay on time and the next loan is up to Rs 25,000, then up to Rs 50,000. The government gives a 7% interest subsidy and cashback on digital payments. Vendors who repay the second loan can get a UPI-linked RuPay credit card.",
+    "max_benefit": "Loans of Rs 15,000, then Rs 25,000, then Rs 50,000; 7% interest subsidy; up to Rs 1,600 cashback a year; RuPay credit card with limit Rs 10,000 rising to Rs 30,000",
+    "benefits": [
+     "First loan up to Rs 15,000 with no collateral",
+     "7% interest subsidy credited to your account every quarter",
+     "Bigger loans on timely repayment: Rs 25,000, then Rs 50,000",
+     "Cashback of up to Rs 1,600 a year on digital payments",
+     "UPI-linked RuPay credit card after repaying the second loan"
+    ],
+    "eligibility_text": "Street vendor aged 18 or above with a Certificate of Vending, ID card or Letter of Recommendation from the urban local body or Town Vending Committee. In census towns and peri-urban areas, a Letter of Recommendation from the Block Development Officer.",
+    "application_window": "Open; loans can be given until 31 March 2030",
+    "official_portal": "https://pmsvanidhi.mohua.gov.in"
+   },
+   "rules": {
+    "loc": "",
+    "req": [
+     "Street vendor with a vending certificate, ID or recommendation letter from the town or block office"
+    ]
+   },
+   "unverified": [
+    "official_portal (pmsvanidhi.mohua.gov.in could not be fetched)",
+    "app_mode"
+   ],
+   "note": "Restructured 27 Aug 2025: loans Rs 15,000 / 25,000 / 50,000, lending to 31 Mar 2030, now also census towns and peri-urban areas.",
+   "sources": [
+    "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-restructuring-extension-of-lending-period-beyond-31-12-2024-of-pm-street-vendors-atmanirbhar-nidhi-pm-svanidhi-scheme/",
+    "https://newsonair.gov.in/union-cabinet-approves-restructuring-of-pm-svanidhi-scheme",
+    "https://nmcnagpur.gov.in/assets/300/2025/09/Public-Notices/Letter_dated_100925-Revised_Guidelines_PM_SVANid_250916_155223.pdf",
+    "https://nmcnagpur.gov.in/assets/300/2025/09/Public-Notices/Scheme_Guidelines_-_6925_(1)_250916_155553.pdf"
+   ]
+  },
+  "sc-st-hub": {
+   "status": "active",
+   "set": {
+    "description": "SC/ST-owned micro and small enterprises get help to sell to the government and grow. Support covers training, credit, market linkage, trade fairs, Udyam registration and GeM onboarding. A capital subsidy of 25% (up to Rs 25 lakh) on plant and machinery is available. Run through NSIC.",
+    "max_benefit": "25% capital subsidy on plant and machinery (up to Rs 25 lakh), plus training, credit, market and tender support",
+    "eligibility_text": "Micro or small enterprise at least 51% owned by SC/ST persons, in manufacturing or services (not trading only), with Udyam registration. New and existing units can apply.",
+    "official_portal": "https://www.scsthub.in"
+   },
+   "rules": {
+    "req": [
+     "At least 51% SC/ST ownership",
+     "udyam",
+     "Manufacturing or services, not trading only"
+    ]
+   },
+   "unverified": [
+    "benefits (patent and export claims not found in sources)",
+    "occupations (street vendors who only trade are excluded)",
+    "app_mode"
+   ],
+   "note": "PIB (9 Jun 2026) describes NSSH as active since Oct 2016. Goa page gives outlay for 2021-22 to 2025-26, so the current-period approval was not seen. scsthub.in could not be fetched.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2270639",
+    "https://msme.goa.gov.in/home/Scheme-Details/National-Scheduled-Caste-and-Scheduled-Tribe-Hub-(NSSH)"
+   ]
+  },
+  "wep": {
+   "status": "active",
+   "set": {
+    "description": "A free NITI Aayog online platform for women entrepreneurs at any stage. It links you to partner programmes for funding information, incubation, skilling and mentoring, compliance and tax help, marketing, and a community network. It does not give money directly.",
+    "max_benefit": "Free access to partner services: funding information, incubation, mentoring, compliance help, marketing and networking (no direct grant or loan)",
+    "benefits": [
+     "Mentoring and skilling through partner organisations",
+     "Information on funding sources; some investor connect through partner programmes",
+     "Help with compliance, tax and marketing",
+     "Community, events and knowledge resources"
+    ],
+    "eligibility_text": "Women-owned enterprises of any size, sector or type, and aspiring women entrepreneurs.",
+    "official_portal": "https://wep.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "min_age"
+   ],
+   "note": "WEP is an information and partner-linkage portal, not a funding scheme. News (The Statesman) reports a revamped 'WEP Nxt' portal; not checked on an official page.",
+   "sources": [
+    "https://www.niti.gov.in/index.php/node/327"
+   ]
+  },
+  "tide-20": {
+   "status": "unconfirmed",
+   "why": "Could not confirm new calls: TIDE 2.0 started in 2019 and was extended to January 2025 (Lok Sabha reply); no later call found.",
+   "sources": [
+    "https://indiascienceandtechnology.gov.in/funding-opportunities/startups/technology-incubation-and-development-entrepreneurs-tide-20",
+    "https://eparlib.sansad.in/bitstream/123456789/2974693/1/AU711.pdf",
+    "https://negd.gov.in/wp-content/uploads/2025/12/Press-Release_Press-Information-Bureau1-7.pdf",
+    "https://www.startupindia.gov.in/content/sih/en/incubator-schemes.html"
+   ],
+   "unverified": []
+  },
+  "bhim-upi": {
+   "status": "not_matchable",
+   "why": "No incentive is paid to merchants: the UPI P2M incentive goes to banks. Zero-fee UPI is a service, not a scheme to apply for.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2112874",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2114335"
+   ],
+   "unverified": []
+  },
+  "gem-startup": {
+   "status": "active",
+   "set": {
+    "description": "Startups can list innovative products and services for government buyers in a special Startup Runway category on GeM. DPIIT-recognised startups are exempt from prior experience, prior turnover and earnest money deposit rules. Products must still meet quality and technical specifications.",
+    "eligibility_text": "Any startup can list on Startup Runway 2.0. DPIIT recognition is needed for the turnover, experience and EMD exemptions.",
+    "benefits": [
+     "No prior turnover, experience or EMD needed for DPIIT-recognised startups",
+     "Dedicated Startup Runway category with minimal specifications",
+     "Free online registration and listing on GeM"
+    ],
+    "official_portal": "https://gem.gov.in"
+   },
+   "rules": {
+    "req": [
+     "Startup with an innovative product or service (DPIIT recognition needed for the exemptions)"
+    ]
+   },
+   "unverified": [
+    "max_family_income (Rs 100 crore turnover cap not stated by GeM)",
+    "conditions (dpiit_startup is needed only for exemptions)"
+   ],
+   "note": "Now called Startup Runway 2.0 on GeM (about 15,665 startups registered per GeM page). Rule-engine condition dpiit_startup is too strict for listing but right for the exemptions.",
+   "sources": [
+    "https://gem.gov.in/gem-exclusive",
+    "https://www.startupindia.gov.in/content/sih/en/public_procurement.html",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2119462"
+   ]
+  },
+  "pm-surya-ghar": {
+   "status": "active",
+   "set": {
+    "description": "Install rooftop solar at home and get a government subsidy: Rs 30,000 per kW for the first 2 kW and Rs 18,000 for the third kW, up to Rs 78,000. The scheme aims to give households up to 300 units of free electricity a month. Low-interest loans without collateral are available.",
+    "max_benefit": "Subsidy up to Rs 78,000 (Rs 30,000 per kW for 2 kW, Rs 18,000 for the 3rd kW)",
+    "benefits": [
+     "Subsidy of Rs 30,000 for 1 kW, Rs 60,000 for 2 kW and Rs 78,000 for 3 kW or more",
+     "Collateral-free loans at about 7% interest for systems up to 3 kW",
+     "Aims to give up to 300 units of free electricity a month",
+     "Choose your own registered vendor on the national portal"
+    ],
+    "eligibility_text": "Household with its own roof and a home electricity connection. Group housing societies get Rs 18,000 per kW for common facilities.",
+    "official_portal": "https://pmsuryaghar.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "states",
+    "conditions (no prior solar subsidy rule not checked)",
+    "scheme end date"
+   ],
+   "note": "The record's claim that a 3 kW system costs only Rs 30,000 after subsidy is wrong; max subsidy is Rs 78,000. 300 free units is the scheme's aim, not a guaranteed amount.",
+   "sources": [
+    "https://www.pmindia.gov.in/?p=16395970",
+    "https://solar.delhi.gov.in/page/central-subsidy"
+   ]
+  },
+  "startup-tax": {
+   "status": "active",
+   "set": {
+    "name": "Startup India Tax Exemption (Section 80-IAC, now Section 140 of Income-tax Act 2025)",
+    "description": "Eligible startups can claim 100% income tax deduction on profits for 3 years in a row, chosen within their first 10 years. The startup must be a company or LLP incorporated before 1 April 2030 and hold a certificate from the Inter-Ministerial Board.",
+    "eligibility_text": "DPIIT-recognised company or LLP incorporated on or after 1 April 2016 and before 1 April 2030, less than 10 years old, with a certificate from the Inter-Ministerial Board. Turnover limit: Rs 300 crore under the current Act (Startup India page still says Rs 100 crore).",
+    "benefits": [
+     "100% tax deduction on business profits for 3 consecutive years",
+     "You choose the 3-year block within the first 10 years",
+     "Can be used alongside other Startup India benefits"
+    ],
+    "application_window": "Open for startups incorporated before 1 April 2030; apply after DPIIT recognition",
+    "official_portal": "https://www.startupindia.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "max_family_income (turnover limit: Income-tax Act shows Rs 300 crore; Startup India page shows Rs 100 crore)"
+   ],
+   "note": "Incorporation deadline confirmed as before 1 April 2030 (extended in Budget 2025). From 1 April 2026 the benefit sits in Section 140 of the Income-tax Act 2025; the Act's turnover cap reads Rs 300 crore (amended) while the Startup India 80-IAC page still says Rs 100 crore. The 2026 DPIIT startup definition change (Rs 200 crore; Rs 300 crore for deep tech) is from law-firm/news sources only.",
+   "sources": [
+    "https://www.incometaxindia.gov.in/w/section-140-91",
+    "https://www.startupindia.gov.in/content/sih/en/form80iac.html"
+   ]
+  },
+  "gst-comp": {
+   "status": "active",
+   "set": {
+    "description": "Small businesses can pay GST at a low flat rate on turnover instead of regular GST. The turnover limit is Rs 1.5 crore for goods (Rs 75 lakh in Uttarakhand and the North Eastern states) and Rs 50 lakh for services. Rates are 1% for manufacturers and traders, 5% for restaurants and 6% for service providers. You file fewer returns.",
+    "eligibility_text": "GST-registered business with last year's turnover up to Rs 1.5 crore for goods (Rs 75 lakh in Uttarakhand and the North Eastern states) or Rs 50 lakh for services. You cannot opt in if you make inter-state supplies, sell goods through e-commerce operators who collect tax at source, supply non-taxable goods, are a casual or non-resident taxable person, or make certain notified goods.",
+    "benefits": [
+     "File one quarterly statement (CMP-08) and one annual return (GSTR-4) instead of monthly returns",
+     "Flat tax: 1% for manufacturers and traders, 5% for restaurants, 6% for service providers",
+     "No input tax credit to track, so simpler accounts"
+    ],
+    "official_portal": "https://www.gst.gov.in"
+   },
+   "rules": {
+    "req": [
+     "GST registered",
+     "Turnover under the composition limit for your state and sector",
+     "No inter-state sales and no sales through e-commerce sites that collect tax at source"
+    ]
+   },
+   "unverified": [
+    "application_window",
+    "min_age",
+    "max_age",
+    "max_family_income"
+   ],
+   "note": "Limits and rates confirmed from the GST Council flyer. The limit is business turnover, not family income; age 18 is not a GST rule. Ministry should read Ministry of Finance / CBIC (not CBDT). Opt-in timing (CMP-02 before the financial year) not confirmed from an official page read.",
+   "sources": [
+    "https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/composition-levy-scheme.pdf"
+   ]
+  },
+  "sidbi-msme": {
+   "status": "active",
+   "set": {
+    "description": "SIDBI gives direct loans to Udyam-registered MSMEs for machinery, new projects, expansion, working capital and green investments. Loan size, interest rate and terms depend on the product and SIDBI's assessment.",
+    "max_benefit": "Depends on the product. Examples: term loan (STEP) up to Rs 2 crore for new customers and Rs 3 crore for existing; cash credit (DIGICash) up to Rs 5 crore; new units (STHAPAN) up to Rs 20 crore or 75% of project cost.",
+    "eligibility_text": "Valid Udyam registration, good credit history and no defaults. Some products need 2 to 3 years in operation (e.g. DIGICash 2 years, STEP 3 years for new customers); STHAPAN is for new units. Project loans generally need about 25% promoter contribution.",
+    "benefits": [
+     "Direct loans from SIDBI for machinery, projects, working capital and green finance",
+     "Apply online on SIDBI's portal, at a branch or through a referral partner",
+     "Special products such as SEHAT for healthcare equipment and CASH DEFENCE for defence orders"
+    ],
+    "app_mode": "Online (SIDBI online loan application portal), SIDBI branch, or SIDBI referral partner",
+    "official_portal": "https://www.sidbi.in"
+   },
+   "rules": {},
+   "unverified": [
+    "min_age",
+    "max_age",
+    "max_family_income",
+    "application_window"
+   ],
+   "note": "SIDBI's own pages do not publish interest rates, turnaround times or collateral rules, so the 9-11%, 7-10 day and no-collateral claims should be removed. Not all products need 2+ years vintage (STHAPAN is for new units).",
+   "sources": [
+    "https://www.sidbi.in/blog/sidbirsquos-direct-loan",
+    "https://www.sidbi.in/blog/sidbi-machinery-project-working-capital-loans",
+    "https://www.sidbi.in/blog/how-to-apply-sidbi-loan-online"
+   ]
+  },
+  "pm-fme": {
+   "status": "unconfirmed",
+   "why": "Approved period ran to 30 Sep 2026 and no official extension was found (an extension to Mar 2027 appears only on a coaching site). Re-check the PMFME portal.",
+   "sources": [
+    "https://newsonair.gov.in/pmfme-scheme-sanctions-loans-to-over-two-lakh-micro-food-processing-enterprises-says-union-minister-chirag-paswan/",
+    "https://pmfme.mofpi.gov.in"
+   ],
+   "unverified": []
+  },
+  "pm-vishwakarma": {
+   "status": "active",
+   "set": {
+    "description": "For artisans in 18 traditional trades such as carpenter, blacksmith, potter, tailor, cobbler and barber. You get a certificate and ID card, skill training with Rs 500 a day stipend, a toolkit incentive up to Rs 15,000, and collateral-free loans of Rs 1 lakh and then Rs 2 lakh at 5% interest.",
+    "eligibility_text": "Age 18 or above. Self-employed artisan working with hands and tools in one of the 18 listed trades. No loan under a similar government credit scheme (PMEGP, PM SVANidhi, Mudra) in the past 5 years. Only one member per family (husband, wife and unmarried children). Government employees and their families are not eligible.",
+    "benefits": [
+     "Basic skill training (about 5-7 days) and optional advanced training (15 days), with Rs 500 a day stipend",
+     "Toolkit incentive up to Rs 15,000 as an e-voucher",
+     "Collateral-free loan of Rs 1 lakh (18 months), then Rs 2 lakh (30 months), at 5% interest"
+    ],
+    "application_window": "Scheme runs FY 2023-24 to 2027-28. The target of 30 lakh registered and verified artisans has been met; whether new registrations are still accepted is not confirmed.",
+    "official_portal": "https://pmvishwakarma.gov.in"
+   },
+   "rules": {
+    "req": [
+     "Work in one of the 18 listed traditional trades",
+     "Only one member per family",
+     "No PMEGP, PM SVANidhi or Mudra loan in the last 5 years",
+     "Not a government employee or family of one"
+    ]
+   },
+   "unverified": [
+    "application_window (whether new registrations are still accepted)",
+    "max_age",
+    "max_family_income"
+   ],
+   "note": "Benefits confirmed on myScheme. Weaver is not one of the 18 trades. The 30 lakh registration target is met (Lok Sabha, Dec 2025); new registrations may be closed.",
+   "sources": [
+    "https://myscheme.gov.in/schemes/pmv",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2291931",
+    "https://eparlib.sansad.in/bitstream/123456789/3017449/1/AU2009_IFMgGC.pdf",
+    "https://newsonair.gov.in/pm-vishwakarma-scheme-completes-three-years-with-30-lakh-beneficiaries-registered/"
+   ]
+  },
+  "mahila-udyam-nidhi": {
+   "status": "unconfirmed",
+   "why": "No official source lists Mahila Udyam Nidhi as a current SIDBI scheme; only lender blogs do.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2236871",
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/aug/doc202487367901.pdf",
+    "https://www.startupindia.gov.in/sindhi/content/sih/en/women_entrepreneurs.html",
+    "https://www.sidbi.in/blog/how-to-apply-sidbi-loan-online"
+   ],
+   "unverified": []
+  },
+  "fpo-support": {
+   "status": "active",
+   "set": {
+    "description": "Central scheme to form and support 10,000 new Farmer Producer Organisations. Each new FPO gets up to Rs 18 lakh over 3 years for management costs, a matching equity grant of up to Rs 2,000 per farmer member (max Rs 15 lakh), and credit guarantee on loans up to Rs 2 crore. FPOs are formed through implementing agencies (SFAC, NABARD, NCDC) and their cluster organisations.",
+    "max_benefit": "Up to Rs 18 lakh management cost support over 3 years + equity grant up to Rs 15 lakh per FPO + credit guarantee up to Rs 2 crore",
+    "benefits": [
+     "Up to Rs 18 lakh per FPO over 3 years towards management costs",
+     "Matching equity grant of Rs 2,000 per member, up to Rs 15 lakh per FPO, and credit guarantee on loans up to Rs 2 crore",
+     "Support towards CEO salary (up to Rs 25,000 a month) and accountant salary (up to Rs 10,000 a month) for 3 years; 5 years of handholding"
+    ],
+    "app_mode": "Through implementing agencies (SFAC, NABARD, NCDC) and their Cluster-Based Business Organisations; farmers join or form an FPO, no individual online application",
+    "application_window": "The target of 10,000 FPOs was reached in Feb 2025. Scheme budget runs to 2027-28 for support to formed FPOs; new FPO formation under the scheme is not confirmed."
+   },
+   "rules": {},
+   "unverified": [
+    "application_window (whether new FPOs are still being formed)",
+    "official_portal"
+   ],
+   "note": "Support amounts corrected (Rs 18 lakh is management cost over 3 years). 10,000 FPO target reached Feb 2025; support runs to 2027-28.",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2106913",
+    "https://www.pib.gov.in/FactsheetDetails.aspx?Id=148588",
+    "https://static.pib.gov.in/WriteReadData/userfiles/FPO Scheme Guidelines.pdf"
+   ]
+  },
+  "pm-matsya": {
+   "status": "unconfirmed",
+   "why": "2025-26 was PMMSY's last approved year (parliamentary committee, Mar 2026); approval of PMMSY-II (2026-31) was not found.",
+   "sources": [
+    "https://myscheme.gov.in/schemes/pmmsy",
+    "https://nfdb.gov.in/welcome/GAIS",
+    "https://eparlib.sansad.in/bitstream/123456789/3019283/1/18_Agriculture_Animal_Husbandry_and_Food_Processing_29.pdf",
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202646840201.pdf",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2298101"
+   ],
+   "unverified": []
+  },
+  "pmksy-drip": {
+   "status": "active",
+   "set": {
+    "name": "Per Drop More Crop (Micro Irrigation) - now under PM-RKVY",
+    "description": "Farmers can get government assistance to install drip or sprinkler irrigation. Small and marginal farmers get 55% of the cost and other farmers get 45%. Some states add their own top-up subsidy.",
+    "max_benefit": "55% of cost for small and marginal farmers, 45% for other farmers, for up to 5 hectares per farmer (plus any state top-up)",
+    "benefits": [
+     "55% assistance for small and marginal farmers, 45% for other farmers",
+     "Covers up to 5 hectares per farmer; the same land can get help again after 7 years",
+     "Paid by direct benefit transfer to your bank account"
+    ],
+    "eligibility_text": "Any farmer with agricultural land documents, Aadhaar and a bank account. Up to 5 hectares per farmer.",
+    "official_portal": "https://pdmc.da.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "application_window",
+    "min_age",
+    "max_age",
+    "max_family_income",
+    "location",
+    "conditions"
+   ],
+   "note": "Central assistance is 55%/45%, not 55-90%; higher totals come only from state top-ups. Apply through the block/district agriculture or horticulture office (Kisan Call Centre 1800-180-1551). Ministry is Agriculture (PM-RKVY), not MIDH.",
+   "sources": [
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9732_20260829_12330401.pdf",
+    "https://www.myscheme.gov.in/schemes/pmksypdmc"
+   ]
+  },
+  "mah-cmegp": {
+   "status": "active",
+   "set": {
+    "description": "Maharashtra's own scheme for new businesses. Projects up to Rs 50 lakh (manufacturing) or Rs 20 lakh (service and other) get a bank loan with a state subsidy of 15% to 35% of project cost. Rural and special-category applicants get higher subsidy.",
+    "max_benefit": "Subsidy of 15% (urban) or 25% (rural) for general category, and 25% (urban) or 35% (rural) for special categories, on projects up to Rs 50 lakh (manufacturing) or Rs 20 lakh (service)",
+    "eligibility_text": "Maharashtra resident aged 18 to 45 (up to 50 for special categories). New project only. One person per family (self and spouse). 7th pass for projects of Rs 10-25 lakh and 10th pass above Rs 25 lakh. Own contribution 10% (general) or 5% (special categories). Individuals, partnerships and registered SHGs can apply.",
+    "benefits": [
+     "Subsidy of 15-35% of project cost, credited after a 3-year lock-in",
+     "Higher subsidy for SC/ST, women, ex-servicemen, differently abled, VJNT, OBC and minority applicants",
+     "Bank term loan for the rest after a 5-10% own contribution"
+    ],
+    "official_portal": "https://maha-cmegp.gov.in"
+   },
+   "rules": {
+    "age": [
+     18,
+     50
+    ],
+    "req": [
+     "New unit only",
+     "One person per family",
+     "7th pass for projects above Rs 10 lakh, 10th pass above Rs 25 lakh"
+    ]
+   },
+   "unverified": [
+    "application_window",
+    "max_family_income",
+    "genders",
+    "castes"
+   ],
+   "note": "A standalone Maharashtra scheme, not a PMEGP top-up. Age 18-45 (50 for special categories). Portal corrected to maha-cmegp.gov.in.",
+   "sources": [
+    "https://myscheme.gov.in/schemes/cmegp"
+   ]
+  },
+  "kar-elevate": {
+   "status": "active",
+   "set": {
+    "description": "Early-stage startups in Karnataka can win a one-time grant of up to Rs 50 lakh through ELEVATE calls run by the state IT/BT department. The grant is for prototypes, proof of concept and scaling. There are separate tracks for women-led startups (Shakti), SC/ST founders (Unnati) and startups outside Bengaluru (Aspire).",
+    "benefits": [
+     "One-time grant of up to Rs 50 lakh",
+     "Mentoring and startup support resources"
+    ],
+    "application_window": "Periodic calls. The 2026 call opened 25 May 2026; selection ran July-October and 196 winners across 4 tracks were named. Wait for the next call."
+   },
+   "rules": {
+    "occ": [
+     "biz_planning",
+     "biz_new",
+     "biz_existing"
+    ]
+   },
+   "unverified": [
+    "eligibility_text",
+    "min_age",
+    "official_portal",
+    "conditions",
+    "all facts (only news sources found)"
+   ],
+   "note": "Call-based: the 2026 call closed with 196 winners named; wait for the next call. Facts rest on news; the official site could not be read.",
+   "sources": [
+    "https://www.ciol.com/startups/karnataka-scales-elevate-to-back-more-early-stage-startups-11870143",
+    "https://www.newsbytesapp.com/news/business/karnatakas-elevate-opens-25th-round-may-25-offering-50l-grants/tldr",
+    "https://www.theweek.in/wire-updates/national/2025/08/11/mes14-ka-elevate-minister.html",
+    "https://yourstory.com/2026/11/karnataka-names-47-startup-winners-under-elevate-2026",
+    "https://news.fundsforngos.org/2026/05/21/karnataka-elevate-startup-scheme-relaunches-fresh-applications-open-for-inclusive-startup-funding/"
+   ]
+  },
+  "kar-sc-st-corp": {
+   "status": "active",
+   "set": {
+    "name": "Karnataka SC/ST self-employment schemes (Dr. B.R. Ambedkar Development Corporation for SC; Maharshi Valmiki ST Development Corporation for ST)",
+    "description": "SC people in Karnataka can get a subsidy plus bank loan for self-employment from the Dr. B.R. Ambedkar Development Corporation. ST people get similar help from the Maharshi Valmiki ST Development Corporation. Schemes include self-employment (Udyamashilata), micro-credit for women SHGs (Prerana) and Ganga Kalyana borewells.",
+    "max_benefit": "Subsidy varies by scheme. Recent self-employment calls gave Rs 50,000 subsidy plus bank loan; SHG members get Rs 15,000 subsidy plus Rs 10,000 loan. Older rules: 33% subsidy up to Rs 2 lakh for units of Rs 1 lakh and above.",
+    "eligibility_text": "Karnataka resident from SC (Ambedkar Corp) or ST (Valmiki Corp) community. Family income up to Rs 1.5 lakh a year in rural areas or Rs 2 lakh in urban areas. No family member in a government job. Must not have taken benefit from the corporation before. Age limit 50 for the entrepreneurship scheme and 60 for others.",
+    "benefits": [
+     "Subsidy plus bank loan for a self-employment unit",
+     "Micro-credit subsidy and loan for women SHG members",
+     "Borewell (Ganga Kalyana) and other schemes"
+    ],
+    "app_mode": "Online during notified calls, via the Karnataka Seva Sindhu / Suvidha portal, with documents to the district office",
+    "official_portal": "https://adcl.karnataka.gov.in",
+    "application_window": "Only during calls notified each year (usually a few weeks)"
+   },
+   "rules": {
+    "inc": 200000,
+    "age": [
+     18,
+     60
+    ],
+    "req": [
+     "No family member in a government job",
+     "Not helped by the corporation before"
+    ]
+   },
+   "unverified": [
+    "application_window (no 2025-26 call confirmed)",
+    "max_benefit"
+   ],
+   "note": "Two corporations (Ambedkar for SC, Valmiki for ST) run notified calls via Seva Sindhu, not 'always open'. Income limit Rs 1.5 lakh rural / Rs 2 lakh urban.",
+   "sources": [
+    "https://tumkur.nic.in/en/dr-b-r-ambedkar-development-corporation-limited/",
+    "https://adcl.karnataka.gov.in"
+   ]
+  },
+  "guj-msme-assistance": {
+   "status": "active",
+   "set": {
+    "name": "Aatmanirbhar Gujarat Scheme for Assistance to MSMEs",
+    "description": "New MSMEs in Gujarat, and existing ones expanding or diversifying, can get capital investment subsidy (micro enterprises), interest subsidy on term loans, and net SGST reimbursement under the Aatmanirbhar Gujarat Scheme. The scheme runs from 5 Oct 2022 to 4 Oct 2027.",
+    "max_benefit": "Depends on taluka category and enterprise size. Net SGST reimbursement of 80-100% for 10 years (capped at 5-7.5% of eligible fixed capital a year). Capital and interest subsidy rates not confirmed here.",
+    "benefits": [
+     "Capital investment subsidy for micro enterprises",
+     "Interest subsidy on term loans for MSMEs",
+     "Net SGST reimbursement for 10 years for manufacturing MSMEs",
+     "Electricity duty exemption"
+    ],
+    "app_mode": "Online through the Gujarat MSME Commissionerate / Investor Facilitation Portal, with District Industries Centre scrutiny",
+    "official_portal": "https://msmec.gujarat.gov.in",
+    "application_window": "Production must start between 5 Oct 2022 and 4 Oct 2027; apply within one year of starting production",
+    "eligibility_text": "Micro, small or medium enterprise in Gujarat with Udyam registration. New units, or existing units expanding or diversifying, that start production during the scheme period. Some service enterprises also qualify for some components."
+   },
+   "rules": {},
+   "unverified": [
+    "max_benefit (capital and interest subsidy rates)",
+    "min_age"
+   ],
+   "note": "The current scheme is the Aatmanirbhar Gujarat Scheme for MSMEs (GR 05-10-2022), valid until 4 Oct 2027. The '12% capital assistance' figure could not be confirmed and capital subsidy applies only to micro enterprises; the Gujarat guidelines PDF could not be fetched. Period dates come from an ICAI summary (authoritative but secondary).",
+   "sources": [
+    "https://myscheme.gov.in/schemes/agmsmecis",
+    "https://myscheme.gov.in/schemes/agmsmecisms",
+    "https://www.myscheme.gov.in/schemes/agmsmecsgst",
+    "https://myscheme.gov.in/hi/schemes/agmsmecis"
+   ]
+  },
+  "tn-msme-policy": {
+   "status": "active",
+   "set": {
+    "name": "Tamil Nadu MSME Policy 2021 - Capital Subsidy and incentives",
+    "ministry": "Tamil Nadu MSME Department / District Industries Centres",
+    "description": "New manufacturing MSMEs in Tamil Nadu (micro units in any sector, small and medium units in thrust sectors) can get 25% capital subsidy on plant and machinery, up to Rs 1.5 crore. Extra subsidy is given to women, SC/ST, differently abled and transgender entrepreneurs, micro units, and units in backward blocks. Other incentives include LT power tariff subsidy, generator subsidy, back-ended interest subsidy and stamp duty exemption.",
+    "benefits": [
+     "25% capital subsidy on plant and machinery, up to Rs 1.5 crore",
+     "Extra 5% (up to Rs 5 lakh) for women, SC/ST, differently abled and transgender entrepreneurs; extra 10% (up to Rs 5 lakh) for micro units; extra 5% (up to Rs 25 lakh) in backward blocks",
+     "Other incentives: LT power tariff subsidy, generator subsidy, payroll subsidy, back-ended interest subsidy, stamp duty exemption"
+    ],
+    "app_mode": "Online on the TN MSME Department portal",
+    "official_portal": "https://www.msmetamilnadu.tn.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "application_window",
+    "min_age",
+    "eligibility_text"
+   ],
+   "note": "TIDCO handles large projects, not MSMEs; the MSME Department (with FaMe TN for facilitation) runs these incentives. '5-year GST reimbursement' and '100% stamp duty exemption' were not found as stated; exact stamp duty and power subsidy terms not confirmed. Policy dated 2021; no end date confirmed.",
+   "sources": [
+    "https://myscheme.gov.in/schemes/cs-tn",
+    "https://www.msmetamilnadu.tn.gov.in/how-we-help.php"
+   ]
+  },
+  "tn-women-shg": {
+   "status": "active",
+   "set": {
+    "description": "Women aged 18-60 in Tamil Nadu can join self-help groups of 12-20 members under Mahalir Thittam. Graded SHGs get a one-time revolving fund of Rs 15,000, community investment fund loans up to Rs 1.5 lakh, and bank loans (cash credit of at least Rs 6 lakh). It is run by TNCDW through TNSRLM (rural) and TNULM (urban).",
+    "max_benefit": "Rs 15,000 revolving fund grant per SHG; community investment fund up to Rs 1.5 lakh per SHG; bank cash credit of Rs 6 lakh or more; larger loans up to Rs 20 lakh for mature SHGs",
+    "eligibility_text": "Women aged 18 to 60 in Tamil Nadu who are members of a self-help group of 12-20 members. Revolving fund is given after the group is graded.",
+    "benefits": [
+     "One-time revolving fund grant of Rs 15,000 per SHG after grading",
+     "Community investment fund up to Rs 1.5 lakh per SHG at 9% interest",
+     "Bank loans: cash credit of at least Rs 6 lakh; up to Rs 20 lakh for mature SHGs",
+     "Skill training (DDU-GKY for youth 18-35)"
+    ],
+    "app_mode": "Offline: join or form an SHG through the TNSRLM / Mahalir Thittam district office or block staff"
+   },
+   "rules": {
+    "age": [
+     18,
+     60
+    ]
+   },
+   "unverified": [
+    "official_portal",
+    "location"
+   ],
+   "note": "Revolving fund is Rs 15,000 per group, not Rs 10,000 per member, and bank loans are larger than Rs 5 lakh. 'Grading minimum B' not confirmed. Portal URL not checked.",
+   "sources": [
+    "https://ariyalur.nic.in/departments/mahalir-thittam/"
+   ]
+  },
+  "up-odop": {
+   "status": "active",
+   "set": {
+    "max_benefit": "Margin money subsidy up to Rs 20 lakh, depending on project cost",
+    "benefits": [
+     "Margin money subsidy on bank loans: 25% (up to Rs 6.25 lakh) for projects up to Rs 25 lakh; Rs 6.25 lakh or 20% for Rs 25-50 lakh; Rs 10 lakh or 10% for Rs 50-150 lakh; 10% up to Rs 20 lakh above Rs 150 lakh. Converts to subsidy after 2 years of running.",
+     "Free training (10 days for unskilled artisans, Rs 200/day) and a free advanced toolkit",
+     "Common Facility Centres for groups (SPV of 20+ members)",
+     "Marketing help for fairs and exhibitions"
+    ],
+    "eligibility_text": "Age 18 or above, UP resident, making the ODOP product listed for your own district. Only one member per family. Not if you already got a similar government benefit.",
+    "application_window": "Year-round through the ODOP portal or District Industries Centre",
+    "official_portal": "https://odopup.in"
+   },
+   "rules": {
+    "req": [
+     "Make your district's ODOP product",
+     "Only one person per family"
+    ]
+   },
+   "unverified": [
+    "app_mode",
+    "application_window"
+   ],
+   "note": "Top margin money subsidy is Rs 20 lakh, not Rs 25 lakh, and it is tied to a bank loan. Helpline 1800-1800-888 or the district DIC.",
+   "sources": [
+    "https://odopup.in/en/page/frequently-asked-questions-(faqs)"
+   ]
+  },
+  "up-vishwakarma-shram": {
+   "status": "active",
+   "set": {
+    "name": "UP Vishwakarma Shram Samman Yojana 2.0",
+    "description": "Artisans and skilled workers in Uttar Pradesh in 25 trades (16 traditional like carpenter, tailor, potter, blacksmith, cobbler, and 9 modern like mobile repair, plumber, solar installer) get free training of up to 10 days, a toolkit worth up to Rs 15,000, and a collateral-free, interest-free loan of up to Rs 10 lakh with 15% margin money subsidy.",
+    "max_benefit": "Toolkit up to Rs 15,000 + interest-free loan up to Rs 10 lakh with 15% margin money subsidy",
+    "eligibility_text": "UP resident, age 18+, working in one of the 25 listed trades. No toolkit received from any government scheme in the last 2 years. Certificate of the trade from Gram Pradhan or ward member.",
+    "benefits": [
+     "Free skill training of up to 10 days",
+     "Advanced toolkit worth up to Rs 15,000 after training",
+     "Loan up to Rs 10 lakh: no collateral, no interest, 15% margin money subsidy; own share 10% (5% for women, Divyang, ex-servicemen and others)"
+    ],
+    "official_portal": "https://diupmsme.upsdc.gov.in"
+   },
+   "rules": {
+    "req": [
+     "Work in one of the 25 listed trades",
+     "No toolkit from this scheme in the last 2 years"
+    ]
+   },
+   "unverified": [
+    "application_window"
+   ],
+   "note": "The older scheme PDF says 6-day training; the current 2.0 listing says up to 10 days, Rs 15,000 toolkit and loan with 15% margin money. Stipend amount not confirmed. Record's occupations should include the modern trades.",
+   "sources": [
+    "https://msme1connect.up.gov.in/Home/SchemesList/1",
+    "https://msme1connect.up.gov.in/GovernmentScheme/GovernmentScheme638927397130517915.pdf"
+   ]
+  },
+  "mp-tribal-enterprise": {
+   "status": "unconfirmed",
+   "why": "No MP scheme named Janjati Udyog Yojana was found. MP's ST schemes are Bhagwan Birsa Munda Swarozgar Yojana and Tantya Mama Arthik Kalyan Yojana (non-official sources); add them after checking the MP portal.",
+   "sources": [
+    "https://www.merayuva.mp.gov.in/scheme/sant-ravi-das-swarojgaar-yojana"
+   ],
+   "unverified": []
+  },
+  "svamitva-scheme": {
+   "status": "active",
+   "set": {
+    "description": "Villagers who own homes in the inhabited (abadi) area get a property card (record of rights) after a drone survey of their village. You do not apply: Survey of India maps the village and the state revenue department checks ownership on the ground and issues the cards. The card can be used to get a bank loan.",
+    "app_mode": "No application. The state surveys the village, verifies ownership and gives out cards. Ask your Gram Panchayat or tehsil office when your village is covered.",
+    "eligibility_text": "Owner of a house in the abadi (inhabited) area of a village covered by the SVAMITVA survey in a participating state or UT."
+   },
+   "rules": {},
+   "unverified": [
+    "states",
+    "min_age",
+    "official_portal"
+   ],
+   "note": "Ongoing: by July 2026, drone survey was done in about 3.31 lakh villages and 3.24 crore cards were prepared (of 3.44 lakh villages targeted). Not every state or village is covered, so 'ALL' states may be too broad; there is no age rule for owners. Individuals do not apply.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2244931",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2287265",
+    "https://svamitva.nic.in"
+   ]
+  },
+  "zed": {
+   "status": "active",
+   "set": {
+    "max_benefit": "Government pays 80% of certification cost for micro, 60% for small and 50% for medium units. Women, SC/ST owned units and units in NER, hilly, LWE, island or aspirational districts get 10% more. Women-owned MSMEs get 100% (free) certification. Bronze becomes free with the Rs 10,000 joining reward.",
+    "benefits": [
+     "Government pays 50% to 80% of certification cost (Bronze Rs 10,000, Silver Rs 40,000, Gold Rs 90,000). Women-owned MSMEs pay nothing.",
+     "Rs 10,000 joining reward, which makes Bronze free.",
+     "Help with testing or certification costs up to 75% (max Rs 50,000), handholding up to Rs 2 lakh, and support for cleaner technology up to Rs 3 lakh."
+    ],
+    "description": "Get your manufacturing unit certified Bronze, Silver or Gold for quality and low pollution. Government pays 50% to 80% of the cost, and women-owned units pay nothing. Bronze is free with the joining reward.",
+    "official_portal": "https://zed.msme.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "application_window",
+    "min_age",
+    "max_age"
+   ],
+   "note": "PIB (4 Aug 2026) reports 6.67 lakh Bronze certifications, so the scheme is running. Eligibility is Udyam-registered manufacturing MSMEs; the portal says services MSMEs come in a later phase. The record's occupation tags (street_vendor) do not fit a manufacturing-only scheme.",
+   "sources": [
+    "https://dcmsme.gov.in/CLCS_TUS_Scheme/ZED_Scheme/Scheme_Guidelines.aspx",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294133",
+    "https://zed.msme.gov.in/"
+   ]
+  },
+  "sfurti": {
+   "status": "unconfirmed",
+   "why": "Scheme exists (513 clusters approved, PIB Mar 2026) but no official source says new cluster proposals are taken after the 2021-26 cycle.",
+   "sources": [
+    "https://msme.goa.gov.in/home/Scheme-Details/Scheme-of-Fund-for-Regeneration-of-Traditional-Industries-(SFURTI)",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2244000",
+    "https://www.pib.gov.in/FactsheetDetails.aspx?Id=149117",
+    "https://www.tribuneindia.com/news/business/over-3-lakh-artisans-set-to-benefit-from-sfurti-cluster-development-initiatives/"
+   ],
+   "unverified": []
+  },
+  "msme-samadhan": {
+   "status": "active",
+   "set": {
+    "eligibility_text": "Any micro or small enterprise with Udyam registration can file against any buyer that has not paid on time. Medium enterprises cannot file.",
+    "benefits": [
+     "File the case online on the Samadhaan portal.",
+     "The state Micro and Small Enterprises Facilitation Council (MSEFC) must decide the case within 90 days.",
+     "Buyer owes compound interest (monthly rests) at 3 times the RBI bank rate on late dues.",
+     "A buyer who challenges the award in court must first deposit 75% of the amount."
+    ],
+    "official_portal": "https://samadhaan.msme.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "application_window",
+    "min_age",
+    "max_age"
+   ],
+   "note": "Payment is due within the agreed period, which cannot exceed 45 days from acceptance (MSMED Act s.15-16). This is a legal remedy, not a subsidy; the 'no lawyer needed' claim was not found in official text.",
+   "sources": [
+    "https://samadhaan.msme.gov.in",
+    "https://www.dcmsme.gov.in/publications/LegalFramework.pdf"
+   ]
+  },
+  "treds": {
+   "status": "active",
+   "set": {
+    "official_portal": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=132",
+    "eligibility_text": "Only MSMEs can sell invoices on TReDS. Buyers can be companies, government departments, PSUs or others, and must be registered on the same platform.",
+    "benefits": [
+     "Sell your approved invoices to banks or factoring companies that bid for them online.",
+     "Financing is without recourse: if the buyer does not pay, the MSME does not repay the financier.",
+     "Insurance premiums cannot be charged to MSME sellers."
+    ]
+   },
+   "rules": {},
+   "unverified": [
+    "description",
+    "max_benefit",
+    "application_window",
+    "min_age",
+    "max_age"
+   ],
+   "note": "RBI issued new TReDS Directions on 23 Jun 2026. There is no turnover limit for MSME sellers; the Rs 250 crore turnover rule applies to buyer companies, which must register on TReDS (MSME Ministry notification Nov 2024, per Outlook Business news report). RBI's text does not mention Udyam, only MSME status verified by the platform.",
+   "sources": [
+    "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13526",
+    "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=132"
+   ]
+  },
+  "nsic-credit": {
+   "status": "active",
+   "set": {
+    "name": "NSIC Raw Material Assistance Scheme",
+    "description": "NSIC buys raw material for your unit and gives you up to 180 days to pay, against a bank guarantee. You pay interest of about 8.75% to 10.25% a year depending on your size and rating.",
+    "max_benefit": "Raw material credit up to 180 days, up to 95% of the bank guarantee value. Limit per unit up to Rs 10 crore (manufacturing) or Rs 6 crore (services).",
+    "eligibility_text": "Manufacturing or service MSMEs with Udyam registration. Trading units are not eligible. A bank guarantee is needed as security.",
+    "benefits": [
+     "NSIC pays your supplier directly and gives you up to 180 days to repay.",
+     "Bulk purchase rates and discounts are passed on to you.",
+     "Interest about 8.75% to 10.25% a year; 1% processing fee on new limits."
+    ],
+    "app_mode": "Submit the form at the nearest NSIC branch, or apply online through myScheme (Jan Samarth)",
+    "official_portal": "https://www.nsic.co.in"
+   },
+   "rules": {},
+   "unverified": [
+    "application_window",
+    "min_age",
+    "max_age"
+   ],
+   "note": "NSIC RMA page updated 06.01.2026 with current interest rates. This is a credit facility against a bank guarantee, not a grant. Street vendors and traders do not qualify.",
+   "sources": [
+    "https://nsic.co.in/Schemes/RawMaterialAgainstBG",
+    "https://nsic.co.in/documents/pdfs/RMA/FAQ-RMA-SCHEME-18082025.pdf",
+    "https://myscheme.gov.in/schemes/rmas"
+   ]
+  },
+  "rcmc": {
+   "status": "active",
+   "set": {
+    "official_portal": "https://www.dgft.gov.in/CP/?opt=e-rcmc",
+    "eligibility_text": "Exporters with an active Import Export Code (IEC), registering with the export promotion council or commodity board for their product.",
+    "benefits": [
+     "Needed for most Foreign Trade Policy benefits. Not needed for duty drawback, RoDTEP or RoSCTL.",
+     "Valid for five financial years.",
+     "Issued by 26 export promotion councils and 9 commodity boards, among others."
+    ]
+   },
+   "rules": {},
+   "unverified": [
+    "description",
+    "max_benefit",
+    "application_window",
+    "min_age",
+    "max_age"
+   ],
+   "note": "RCMC is a registration, not a subsidy. Trade fair subsidy and buyer-connect claims were not checked against an official source. The RoDTEP/drawback exemption comes from a Business Standard news report of a DGFT trade notice.",
+   "sources": [
+    "https://dgft.gov.in/CP/?opt=e-rcmc",
+    "https://apeda.gov.in/RCMC",
+    "https://business-standard.com/industry/news/registration-certificate-not-mandatory-for-exporters-seeking-benefits-dgft-124100801238_1.html"
+   ]
+  },
+  "epcg": {
+   "status": "active",
+   "set": {
+    "max_benefit": "Zero customs duty on imported capital goods. IGST and compensation cess are also waived when exports are physical.",
+    "eligibility_text": "Manufacturer exporters, merchant exporters tied to a supporting manufacturer, and service providers. You must export 6 times the duty saved within 6 years, with half done in the first 4 years.",
+    "benefits": [
+     "Import machinery with zero customs duty (and no IGST for physical exports).",
+     "Lower export target for North East and J&K/Ladakh units (25% of normal), green technology (75%) and locally sourced machines (25% less).",
+     "Most sectors covered, but items on the negative list (Appendix 5F) are excluded. An average export level must also be kept each year."
+    ],
+    "official_portal": "https://dgft.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "app_mode",
+    "application_window",
+    "min_age",
+    "max_age"
+   ],
+   "note": "The 6 times duty saved in 6 years rule is confirmed. The authorisation is valid 24 months. The handbook extract names form ANF 5A but did not state online filing, so app_mode is left unverified.",
+   "sources": [
+    "https://content.dgft.gov.in/Website/Chapter_5_Revised_FTP_v1.2.2.pdf",
+    "https://content.dgft.gov.in/Website/HBP_07_2026_Chapter_05.pdf"
+   ]
+  },
+  "pmjdy": {
+   "status": "active",
+   "set": {
+    "description": "Open a zero-balance bank account at any bank branch or Bank Mitra. You get a free RuPay debit card with Rs 2 lakh accident insurance and can get an overdraft of up to Rs 10,000.",
+    "benefits": [
+     "Zero-balance account with free RuPay debit card.",
+     "Rs 2 lakh accident insurance (Rs 1 lakh for accounts opened before 28 Aug 2018). The card must be used at least once in the 90 days before the accident.",
+     "Overdraft up to Rs 10,000 for ages 18 to 65; up to Rs 2,000 without conditions."
+    ],
+    "eligibility_text": "Indian citizens who do not already have a bank account. Overdraft is for account holders aged 18 to 65.",
+    "official_portal": "https://pmjdy.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "min_age",
+    "application_window"
+   ],
+   "note": "Cabinet continued PMJDY in 2018 with no end date; PIB reported 53 crore accounts in Aug 2024. Official sources say any citizen eligible for a regular account can open one, so min_age 18 is not confirmed (18 is the overdraft minimum).",
+   "sources": [
+    "https://www.pmjdy.gov.in/scheme",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1545089",
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/aug/doc2024827380501.pdf",
+    "https://eparlib.sansad.in/bitstream/123456789/2989013/1/AU31_5M9CHd.pdf"
+   ]
+  },
+  "pmjjby": {
+   "status": "active",
+   "set": {
+    "application_window": "Enrol any time. Cover runs 1 June to 31 May. If you join mid-year you pay less: Rs 342 (Sep-Nov), Rs 228 (Dec-Feb), Rs 114 (Mar-May). Deaths from illness in the first 30 days are not covered.",
+    "official_portal": "https://financialservices.gov.in/pmjjby"
+   },
+   "rules": {},
+   "unverified": [],
+   "note": "Premium Rs 436, join at 18-50, cover continues to age 55 with yearly renewal, Rs 2 lakh on death from any cause: all confirmed by DFS. Bank or post office savings account holders can join; max_age 50 is the joining limit.",
+   "sources": [
+    "https://financialservices.gov.in/pmjjby",
+    "https://jansuraksha.gov.in"
+   ]
+  },
+  "pmsby": {
+   "status": "active",
+   "set": {
+    "description": "Accident insurance for Rs 20 a year. If you die or become fully and permanently disabled in an accident, you or your family get Rs 2 lakh. For partial permanent disability you get Rs 1 lakh. The premium is auto-debited from your bank account each year.",
+    "benefits": [
+     "Premium is only Rs 20 a year",
+     "Rs 2 lakh for accidental death or full permanent disability, Rs 1 lakh for partial permanent disability",
+     "Renews every year by auto-debit from your bank account once you give consent"
+    ],
+    "eligibility_text": "Age 18 to 70, with a savings bank account and consent to auto-debit."
+   },
+   "rules": {},
+   "unverified": [
+    "official_portal"
+   ],
+   "note": "DFS page (read 22 Dec 2026) confirms Rs 20 premium, age 18-70, cover year 1 June-31 May, enrolment through bank account. jansuraksha.gov.in is a DFS site but the text read did not mention PMSBY or online enrolment.",
+   "sources": [
+    "https://financialservices.gov.in/index.php/pradhan-mantri-suraksha-bima-yojana-pmsby",
+    "https://jansuraksha.gov.in/"
+   ]
+  },
+  "pmfby": {
+   "status": "active",
+   "set": {
+    "description": "Crop insurance against natural risks such as drought, flood, pests and disease. Farmers pay at most 2% of the sum insured for Kharif crops, 1.5% for Rabi food and oilseed crops, and 5% for commercial and horticultural crops. Centre and State pay the rest. Claims are paid up to the sum insured, based on assessed loss.",
+    "max_benefit": "Claim up to the sum insured for crop loss. Farmer premium: up to 2% (Kharif), 1.5% (Rabi), 5% (commercial and horticultural crops).",
+    "benefits": [
+     "Low farmer premium: up to 2% Kharif, 1.5% Rabi, 5% commercial and horticultural crops; Centre and State pay the rest",
+     "Protects against drought, flood, hailstorm, pests and disease",
+     "Uses technology such as remote sensing (YES-TECH) for yield estimates"
+    ],
+    "eligibility_text": "Farmers growing notified crops in notified areas, including loanee farmers (enrolled through their bank), non-loanee farmers (voluntary), and tenant farmers and sharecroppers with valid documents."
+   },
+   "rules": {},
+   "unverified": [
+    "min_age",
+    "max_age",
+    "location",
+    "official_portal",
+    "application_window",
+    "conditions"
+   ],
+   "note": "Cabinet (Jan 2025) approved PMFBY to 2025-26; PIB doc of Aug 2026 shows it continuing in 2026-27 (Rs 12,200 crore budget, 25 states in Kharif 2026, Bihar back from Rabi 2026-27). Enrolment is via the National Crop Insurance Portal; pmfby.gov.in could not be fetched. Cut-off dates are set by each state per season; no age rule found in official sources.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2089249",
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9735_20260829_18493301.pdf"
+   ]
+  },
+  "pm-kusum": {
+   "status": "unconfirmed",
+   "why": "Ran to March 2026; news says only already-awarded projects may finish by Mar 2027 and PM-KUSUM 2.0 is only proposed. New farmer applications not confirmed.",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244667&reg=48&lang=2",
+    "https://www.pib.gov.in/FactsheetDetails.aspx?Id=148576&reg=3&lang=2",
+    "https://mnre.gov.in/en/pradhan-mantri-kisan-urja-suraksha-evam-utthaan-mahabhiyaan-pm-kusum/",
+    "https://solarquarter.com/2026/04/06/pm-kusum-project-deadlines-extended-amid-financing-challenges-transition-to-kusum-2-0-planned/",
+    "https://solarquarter.com/2026/11/28/mnre-extends-pm-kusum-financial-closure-deadline-to-december-31-2026-sets-final-project-completion-date-for-march-2027/"
+   ],
+   "unverified": []
+  },
+  "pm-jay": {
+   "status": "active",
+   "set": {
+    "description": "Free health cover of up to Rs 5 lakh per family per year for hospital treatment, for about 12 crore poor and vulnerable families (about 55 crore people). Treatment is cashless at government and empanelled private hospitals anywhere in India. All citizens aged 70 and above are also covered.",
+    "eligibility_text": "Families that meet SECC 2011 deprivation or occupation criteria, old RSBY families, families of ASHA and Anganwadi workers and helpers, families added by your state, and all people aged 70 and above. Check at beneficiary.nha.gov.in, the Ayushman app, a CSC or helpline 14555.",
+    "benefits": [
+     "Rs 5 lakh cover per family per year, with no limit on family size",
+     "Cashless treatment at empanelled public and private hospitals across India, including 3 days before and 15 days after admission",
+     "Pre-existing conditions covered from day one"
+    ],
+    "app_mode": "Check eligibility and get Ayushman card online (beneficiary.nha.gov.in / Ayushman app), at a CSC, or at an empanelled hospital; treatment is cashless",
+    "official_portal": "https://pmjay.gov.in"
+   },
+   "rules": {
+    "req": [
+     "Family is in the PM-JAY list (SECC 2011, RSBY, ASHA/Anganwadi worker or state-added families), or you are 70 or older"
+    ]
+   },
+   "unverified": [
+    "max_family_income"
+   ],
+   "note": "states_active note is out of date: Delhi joined Apr 2025 (35th) and West Bengal signed its MoU on 8 Jun 2026 to become the 36th State/UT, so neither Telangana nor WB is outside the scheme now. No income figure applies; eligibility is by SECC deprivation/occupation lists, not an income ceiling. '25,000+ hospitals' not confirmed from an official page.",
+   "sources": [
+    "https://nha.gov.in/PM-JAY",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2290627",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2119281",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2270056"
+   ]
+  },
+  "pm-jay-senior": {
+   "status": "active",
+   "set": {
+    "description": "Every Indian aged 70 or above, whatever their income, can get free hospital cover of up to Rs 5 lakh a year under Ayushman Bharat. Enrol once for the Ayushman Vay Vandana card with Aadhaar e-KYC on the Ayushman app or beneficiary.nha.gov.in.",
+    "max_benefit": "Rs 5 lakh a year, shared among the 70+ members of a newly covered family. In families already in PM-JAY, each senior gets an extra Rs 5 lakh top-up for their own use.",
+    "eligibility_text": "Any Indian citizen aged 70 or above as per Aadhaar, with no income limit. People with private insurance or ESIC can also join. CGHS members must choose either CGHS or PM-JAY.",
+    "benefits": [
+     "No income test for anyone aged 70 or above; you need to enrol once with Aadhaar",
+     "Extra Rs 5 lakh top-up for seniors in families already covered by PM-JAY",
+     "No waiting period: treatment can start from the day you enrol"
+    ],
+    "app_mode": "Online via Ayushman app or beneficiary.nha.gov.in with Aadhaar e-KYC",
+    "application_window": "Always open — enrol on the Ayushman app or beneficiary.nha.gov.in",
+    "official_portal": "https://beneficiary.nha.gov.in"
+   },
+   "rules": {
+    "req": [
+     "Enrol once with Aadhaar e-KYC (Ayushman app or beneficiary portal)",
+     "CGHS members must choose CGHS or PM-JAY"
+    ]
+   },
+   "unverified": [],
+   "note": "PIB of 29 Oct 2026 confirms cover is running. ECHS/CAPF rules were not in the sources read. CSC or hospital help desks may assist, but the official FAQ lists only the app and portal.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2330009",
+    "https://www.nha.gov.in/img/resources/English_FAQs_related_to_the_benefits_for_senior_citizens.pdf",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2290627"
+   ]
+  },
+  "pmay-g": {
+   "status": "active",
+   "set": {
+    "description": "Rural households with no house or a kutcha house get Rs 1.20 lakh (plains) or Rs 1.30 lakh (North East, hill states, J&K, Ladakh) to build a pucca house, plus MGNREGS wages and Rs 12,000 for a toilet. Names come from the Awaas+ 2024 survey and the SECC 2011 wait list, verified by the Gram Sabha.",
+    "eligibility_text": "Rural households that are houseless or live in a kutcha house, found in the Awaas+ 2024 survey or SECC 2011 wait list. Excluded if any of 10 criteria apply, such as monthly income above Rs 15,000, paying income tax, a government job, KCC limit of Rs 50,000 or more, or more than 2.5 acres irrigated land.",
+    "benefits": [
+     "Grant of Rs 1.20 lakh (plains) or Rs 1.30 lakh (hilly and NE areas), not a loan",
+     "90 or 95 days of MGNREGS wages for building your house",
+     "Rs 12,000 for a toilet through SBM-G or MGNREGS"
+    ],
+    "application_window": "Phase runs to March 2029; new names added through the Awaas+ 2024 survey (assisted or self-survey) and Gram Sabha verification"
+   },
+   "rules": {
+    "inc": 180000,
+    "req": [
+     "Houseless or living in a kutcha house; listed in the Awaas+ 2024 survey or SECC 2011 list",
+     "None of the 10 exclusion criteria (e.g. no member earning over Rs 15,000 a month)"
+    ]
+   },
+   "unverified": [
+    "min_age",
+    "castes",
+    "official_portal",
+    "app_mode"
+   ],
+   "note": "Amounts confirmed (Rs 1.2 lakh plains, Rs 1.3 lakh hill/NE). Phase runs to Mar 2029. Income cap of Rs 1.8 lakh comes from the exclusion rule of Rs 15,000 a month.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2043919",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2117394",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2170447",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2074713",
+    "https://eparlib.sansad.in/bitstream/123456789/3006401/1/AU1336_CA4fLm.pdf"
+   ]
+  },
+  "ddu-gky": {
+   "status": "active",
+   "set": {
+    "description": "Free skill training for youth from poor rural families, run by approved training partners. Courses may be residential or non-residential; boarding, food and travel are paid by the scheme. Training partners must place at least 70% of trainees in jobs lasting 6 months or more. You get help and a small monthly support after placement.",
+    "max_benefit": "Free training with boarding/lodging or food and travel support, placement help, and Rs 1,270 a month post-placement support for 2 to 6 months.",
+    "eligibility_text": "Rural youth aged 15 to 35 (up to 45 for women, persons with disabilities and other vulnerable groups) from poor households: BPL card, MGNREGA worker household (15+ days in last year), or NRLM self-help group household.",
+    "benefits": [
+     "No fees for training, exams, certification or placement",
+     "Training partners must place at least 70% of trainees in jobs of 6 months or more",
+     "Support for one year after placement, including Rs 1,270 a month for 2 to 6 months depending on where you are placed"
+    ]
+   },
+   "rules": {
+    "age": [
+     15,
+     45
+    ],
+    "req": [
+     "Poor rural family: BPL card, MGNREGS worker household or NRLM self-help group household",
+     "Age 15-35 (up to 45 for women, persons with disabilities and some other groups)"
+    ]
+   },
+   "unverified": [
+    "official_portal",
+    "castes",
+    "occupations"
+   ],
+   "note": "Now DDU-GKY 2.0. There is no '100% placement guarantee': at least 70% of trainees must be placed. Age band from a state FAQ.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2297790",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2085248",
+    "https://ddugky.nagaland.gov.in/faq",
+    "https://myscheme.gov.in/schemes/ddugku",
+    "https://kaushalbharat.gov.in/",
+    "https://services.india.gov.in/service/detail/kaushal-panjee-ddu-gky--skill-register-portal"
+   ]
+  },
+  "naps": {
+   "status": "active",
+   "set": {
+    "name": "National Apprenticeship Promotion Scheme (NAPS-2)",
+    "description": "Train on the job as an apprentice in a company and get a monthly stipend. The government pays 25% of the stipend, up to Rs 1,500 a month, straight into your bank account. The company pays the rest.",
+    "max_benefit": "Government pays 25% of the stipend, up to Rs 1,500 a month, directly to the apprentice by DBT.",
+    "eligibility_text": "Apprentices aged 14 or above (18 for hazardous trades), from Class 5 pass to graduates, registered with Aadhaar e-KYC. Stipend support is for those aged up to 35 at registration. Government departments, PSUs and public sector banks get no stipend support.",
+    "app_mode": "Online at apprenticeshipindia.gov.in",
+    "official_portal": "https://www.apprenticeshipindia.gov.in"
+   },
+   "rules": {
+    "age": [
+     14,
+     35
+    ],
+    "req": [
+     "Register on apprenticeshipindia.gov.in with Aadhaar e-KYC"
+    ]
+   },
+   "unverified": [
+    "benefits"
+   ],
+   "note": "Now NAPS-2. The government's 25% stipend share (up to Rs 1,500 a month) goes straight to the apprentice. No order extending it past Mar 2026 found, though PIB (Jul 2026) shows it running.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2149336",
+    "https://www.myscheme.gov.in/schemes/naps",
+    "https://msde.gov.in/schemes-initiatives/apprenticeship-training/naps",
+    "https://eparlib.sansad.in/bitstream/123456789/3017983/1/AU2422_5UUOjf.pdf",
+    "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Jul/1st/English/files/basic-html/page29.html",
+    "https://forumias.com/blog/prime-ministers-national-apprenticeship-promotion-scheme-pm-naps/"
+   ]
+  },
+  "pmuy": {
+   "status": "unconfirmed",
+   "why": "The 10.58 crore connection target was reached by 1 Jul 2026 (Lok Sabha reply) and no 2026-27 batch was found, so new connections are not confirmed.",
+   "sources": [
+    "https://www.pmuy.gov.in/about.html",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2169676",
+    "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU734_YoIA4C.pdf",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2270144&reg=3&lang=1"
+   ],
+   "unverified": []
+  },
+  "80c-tax": {
+   "status": "active",
+   "set": {
+    "name": "Section 123 Tax Deduction (formerly Section 80C)",
+    "description": "Cut up to Rs 1.5 lakh from your taxable income each year by paying into PPF, ELSS mutual funds, life insurance, children's school fees or home loan principal. From tax year 2026-27 this is Section 123 of the new Income-tax Act 2025 (it was Section 80C before). It works only if you choose the old tax regime.",
+    "eligibility_text": "Any individual or Hindu Undivided Family (HUF) that pays tax under the old tax regime.",
+    "benefits": [
+     "Deduct up to Rs 1.5 lakh a year from taxable income",
+     "At the 30% slab plus 4% cess this saves up to Rs 46,800 in tax",
+     "Many eligible payments count, listed in Schedule XV of the Act: PPF, EPF, ELSS, life insurance, school fees, home loan principal"
+    ],
+    "official_portal": "https://www.incometax.gov.in"
+   },
+   "rules": {},
+   "unverified": [],
+   "note": "Section 80C still applies to FY 2025-26 returns; Section 123 applies from tax year 2026-27. The old-regime-only point comes from s.202 barring Chapter VIII deductions, and cleartax/Business Today (news/blog) say the same. The s.123 text read in full gives Rs 1,50,000 for individuals and HUFs.",
+   "sources": [
+    "https://www.incometaxindia.gov.in/w/section-123-96",
+    "https://www.incometaxindia.gov.in/w/section-202-76",
+    "https://www.incometaxindia.gov.in/w/section-124-98",
+    "https://cleartax.in/s/section-123-income-tax-act-2025"
+   ]
+  },
+  "nia": {
+   "status": "unconfirmed",
+   "why": "No official source shows a DPIIT 'National Innovation Awards' with these prizes. Closest real ones: DPIIT National Startup Awards and NIF Grassroots Innovation Awards (could be added as new records).",
+   "sources": [
+    "https://www.startupindia.gov.in/content/sih/en/nsa2026.html",
+    "https://myscheme.gov.in/schemes/ngiaotk"
+   ],
+   "unverified": []
+  },
+  "nsh": {
+   "status": "active",
+   "set": {
+    "description": "Handloom weavers and allied workers can get life and accident insurance of up to Rs 2 lakh through PMJJBY and PMSBY, a 15% subsidy on yarn under the Raw Material Supply Scheme, Weaver MUDRA loans with margin money of up to Rs 25,000, and stalls at handloom expos.",
+    "max_benefit": "Insurance up to Rs 2 lakh; 15% yarn price subsidy; margin money up to Rs 25,000 on a Weaver MUDRA loan",
+    "benefits": [
+     "Life and accident insurance up to Rs 2 lakh through PMJJBY/PMSBY, with the government paying part of the premium",
+     "15% price subsidy on cotton hank, silk, wool, linen and blended yarn, paid to your bank account, plus freight on yarn",
+     "Weaver MUDRA loan with margin money of 20% (up to Rs 25,000) and a credit guarantee",
+     "Stalls reserved for weavers at handloom expos and craft melas"
+    ],
+    "eligibility_text": "Handloom weavers, allied workers, weaver entrepreneurs, SHGs and weaver cooperatives. The insurance cover depends on the weaver's age.",
+    "official_portal": "https://handlooms.nic.in"
+   },
+   "rules": {},
+   "unverified": [
+    "application_window",
+    "min_age",
+    "max_age",
+    "name"
+   ],
+   "note": "The support now runs under NHDP and RMSS (Ministry of Textiles), with weavers enrolled under PMJJBY/PMSBY (PIB Dec 2025). Insurance amounts, ages and premium shares come from a 2019 Lok Sabha reply; PMJJBY/PMSBY premiums have been revised since, so the current split is unverified. No official source found for the 'Pehchaan card' requirement or the June renewal window. The NHDP guideline period was 2021-22 to 2025-26, and no source found says it was extended past March 2026.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2197519",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2244417",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1578522",
+    "https://myhandlooms.gov.in/Home/WeaverMudraLoan.aspx",
+    "https://myhandlooms.gov.in/Home/RMSS.aspx",
+    "https://myscheme.gov.in/schemes/nhdpccwms",
+    "https://eparlib.nic.in/bitstream/123456789/959272/1/AU3207.pdf",
+    "https://eparlib.sansad.in/bitstream/123456789/2996112/1/AU4366_xXeMiv.pdf",
+    "https://eparlib.sansad.in/bitstream/123456789/2988513/1/AU1210_wc1XWu.pdf",
+    "https://handlooms.nic.in/assets/img/Handloom%20Schemes/final%20book%208%20Nov%2021.pdf"
+   ]
+  },
+  "geo-ind": {
+   "status": "active",
+   "set": {
+    "eligibility_text": "An association of producers, or an organisation or authority that represents the producers of a product from a specific area, can apply. Once a GI is registered, individual producers can register as authorised users.",
+    "max_benefit": "Legal protection of the GI name for 10 years, renewable. Registered MSMEs can claim up to Rs 2 lakh back for GI registration under the MSME IPR scheme.",
+    "description": "If a product from your area has a special identity tied to the place, such as Darjeeling tea or Banarasi silk, a producers' association can register it as a Geographical Indication (GI) at the GI Registry in Chennai. Only registered producers can then use the name.",
+    "benefits": [
+     "Only registered producers and authorised users may use the GI name",
+     "Registration lasts 10 years and can be renewed",
+     "Registered MSMEs can get up to Rs 2 lakh back for GI registration under the MSME IPR scheme"
+    ],
+    "official_portal": "https://ipindia.gov.in/gi-filing-process-step-by-step"
+   },
+   "rules": {},
+   "unverified": [
+    "min_age",
+    "conditions"
+   ],
+   "note": "This is a registration under the GI Act 1999 (GI Registry, Chennai; CGPDTM under DPIIT), not a subsidy scheme. Fee amounts were not on the pages read. The condition 'Producer of a GI-tagged product' fits the authorised-user route; a new GI application must come from a producers' association.",
+   "sources": [
+    "https://ipindia.gov.in/gi-filing-process-step-by-step",
+    "https://www.ipindia.gov.in/pages/gi/learn/forms",
+    "https://www.dcmsme.gov.in/CLCS_TUS_Scheme/IPFC/Scheme_Guidelines.aspx"
+   ]
+  },
+  "trifed-sfurti": {
+   "status": "active",
+   "set": {
+    "name": "TRIFED Tribes India marketing support (PMJVM)",
+    "application_window": "Always open (TRIFED empanelment of tribal suppliers)",
+    "eligibility_text": "Tribal artisans, tribal self-help groups, and NGOs, cooperatives or organisations that work with tribal producers can be empanelled as TRIFED suppliers.",
+    "benefits": [
+     "TRIFED buys products from empanelled tribal suppliers",
+     "Products are sold in about 116 Tribes India outlets, on tribesindia.com, on ONDC and at Aadi Mahotsav fairs",
+     "Tribal SHGs can join Van Dhan Vikas Kendras, which get help with training, tools, packaging and branding"
+    ],
+    "official_portal": "https://trifed.tribal.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "max_benefit",
+    "min_age"
+   ],
+   "note": "The scheme_id and window text mix in SFURTI, which is an MSME/KVIC cluster scheme and not run by TRIFED. As of Apr 2026, 4,172 VDVKs had been sanctioned under PMJVM. No official 'pricing support' figure found. Applicants who are NGOs or cooperatives need not be ST themselves, but they must work with tribal producers.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2248357",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2205275"
+   ]
+  },
+  "design-clinic": {
+   "status": "active",
+   "set": {
+    "name": "MSME Design Scheme (MSME Champions / MSME Innovative)",
+    "description": "Manufacturing MSMEs can get the government to pay part of the cost of a professional design project worth up to Rs 40 lakh. It pays 75% for micro units and 60% for small and medium units. Student design projects with an MSME can get 75% of costs, up to Rs 1.5 lakh.",
+    "benefits": [
+     "Government pays 75% (micro) or 60% (small and medium) of a design project costing up to Rs 40 lakh",
+     "Student design projects get 75% of costs, up to Rs 1.5 lakh",
+     "Projects go through approved Implementing Agencies such as design institutes"
+    ],
+    "max_benefit": "75% (micro) or 60% (small/medium) of a design project up to Rs 40 lakh",
+    "eligibility_text": "Manufacturing MSMEs with Udyam Registration. Units should preferably have made a profit last year.",
+    "app_mode": "Online on the MSME Innovative portal, through an Implementing Agency",
+    "official_portal": "https://innovative.msme.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "application_window",
+    "conditions"
+   ],
+   "note": "The older 'Design Clinic' scheme (NID-run seminars) is now the Design Component of the MSME Innovative Scheme. The occupations list includes street_vendor and artisan, but the scheme is for manufacturing MSMEs. No official source confirms the '1 year in operation' rule or whether a call is open now.",
+   "sources": [
+    "https://dcmsme.gov.in/CLCS_TUS_Scheme/Design_Scheme/Scheme_Guidelines.aspx",
+    "https://www.myscheme.gov.in/schemes/ds"
+   ]
+  },
+  "msme-ipr": {
+   "status": "active",
+   "set": {
+    "benefits": [
+     "Get back up to Rs 1 lakh for an Indian patent and up to Rs 5 lakh for a foreign patent",
+     "Get back up to Rs 10,000 for a trademark and up to Rs 2 lakh for a GI registration",
+     "IP Facilitation Centres help with filing and with claiming the money back"
+    ],
+    "description": "Registered MSMEs can claim money back for registering intellectual property: up to Rs 1 lakh for an Indian patent, Rs 5 lakh for a foreign patent, Rs 10,000 for a trademark and Rs 2 lakh for a GI. Claims are made online under the MSME Innovative Scheme.",
+    "app_mode": "Online on the MSME Innovative / MyMSME portal",
+    "official_portal": "https://innovative.msme.gov.in",
+    "eligibility_text": "Existing MSMEs with Udyam Registration that have registered a patent, trademark, design or GI and have not claimed for it under another government scheme."
+   },
+   "rules": {},
+   "unverified": [
+    "conditions",
+    "min_age"
+   ],
+   "note": "This is the IPR component of the MSME Innovative Scheme (MSME Champions). The caps are confirmed, but no official source read says whether a claim needs the patent granted or only filed, so the condition 'have filed an application' is unverified. IPFCs can also get up to Rs 1 crore over 5 years to set up.",
+   "sources": [
+    "https://www.dcmsme.gov.in/CLCS_TUS_Scheme/IPFC/Scheme_Guidelines.aspx",
+    "https://www.myscheme.gov.in/schemes/ipr",
+    "https://www.dcmsme.gov.in/CLCS_TUS_Scheme/IPFC/Guideline%20SCIP%20MSME%20INNOVATIVE%20IPR%20SCheme%2019.12.2023.pdf"
+   ]
+  },
+  "stree-shakti": {
+   "status": "unconfirmed",
+   "why": "SBI's own pages no longer list Stree Shakti; its current women's business loan is SBI Asmita (details from news only).",
+   "sources": [
+    "https://www.sbi.co.in/web/business/sme/sme-loans/other-business-loans",
+    "https://sbi.co.in/web/business/sme/sme-loans/sme-loan-to-women-entrepreneur-sbi-asmita",
+    "https://www.outlookmoney.com/banking/sbi-launches-asmita-sme-loan-nari-shakti-debit-card-to-support-women-entrepreneurs"
+   ],
+   "unverified": []
+  },
+  "obc-finance": {
+   "status": "active",
+   "set": {
+    "max_benefit": "Up to Rs 25 lakh per person (NBCFDC funds up to 85% of the project cost)",
+    "eligibility_text": "You must belong to a caste on the OBC list of your state or the Centre, with a caste certificate, and your family income must be up to Rs 5 lakh a year.",
+    "description": "People from Other Backward Classes can get low-interest loans from NBCFDC for self-employment and small businesses. The rate is 7% for loans up to Rs 1.25 lakh and 8% for loans from Rs 1.25 lakh to Rs 25 lakh. Loans go through state channelising agencies or banks.",
+    "benefits": [
+     "Interest of 7% (up to Rs 1.25 lakh) or 8% (Rs 1.25 lakh to Rs 25 lakh)",
+     "Loans up to Rs 25 lakh, repaid over up to 4 or 7 years",
+     "1% a year rebate for paying on time, shared with the channel partner",
+     "Apply through the PM-SURAJ portal or your State Channelising Agency"
+    ],
+    "app_mode": "Online on the PM-SURAJ portal, or offline through the State Channelising Agency",
+    "official_portal": "https://nbcfdc.gov.in"
+   },
+   "rules": {
+    "inc": 500000
+   },
+   "unverified": [
+    "min_age",
+    "max_age"
+   ],
+   "note": "Income limit corrected to Rs 5 lakh and maximum loan to Rs 25 lakh (NBCFDC). Apply on PM-SURAJ or through the state agency.",
+   "sources": [
+    "https://nbcfdc.gov.in/nbcfdc/web/node/1200",
+    "https://nbcfdc.gov.in/nbcfdc/web/sites/default/files/2024-11/FAQ-NBCFDC.pdf"
+   ]
+  },
+  "animal-husbandry-infra": {
+   "status": "unconfirmed",
+   "why": "AHIDF was extended to 2025-26, and its parent fund only to 30 Sep 2026 pending approval for the next cycle; no official notice of continuation found.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2001053",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2152464",
+    "https://dahd.gov.in/sites/default/files/2026-08/RS265.pdf",
+    "https://www.dahd.gov.in/sites/default/files/2026-07/TemporaryExtensionofSchemes.pdf",
+    "https://dahd.gov.in/schemes/programmes/ahidf",
+    "https://ahidf.udyamimitra.in/"
+   ],
+   "unverified": []
+  },
+  "soil-health-card": {
+   "status": "active",
+   "set": {
+    "name": "Soil Health Card (Soil Health & Fertility component of RKVY)",
+    "benefits": [
+     "Soil test of your farm on 12 parameters (N, P, K, S, zinc, iron, copper, manganese, boron, pH, EC, organic carbon)",
+     "Fertiliser and soil amendment recommendations for your farm",
+     "Card can be downloaded from the SHC portal or via SMS link"
+    ],
+    "app_mode": "Samples collected by State Agriculture Dept; card downloadable on SHC portal / SMS link",
+    "official_portal": "https://soilhealth.dac.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "max_benefit",
+    "min_age",
+    "location",
+    "max_age"
+   ],
+   "note": "Running as a component of RKVY since 2022-23; samples generally taken after Rabi and Kharif harvests. Government cost norm is Rs 300 per card, but no official page read states 'free of cost' to farmers explicitly. Portal soilhealth.dac.gov.in confirmed by PIB but could not be fetched.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2104403",
+    "https://www.myscheme.gov.in/hi/schemes/rkvyshfshc"
+   ]
+  },
+  "e-nam": {
+   "status": "active",
+   "set": {
+    "description": "Farmers can sell produce through online trading on e-NAM, a network of 1,656 mandis in 23 states and 4 UTs. Sale money goes directly to the farmer's bank account.",
+    "benefits": [
+     "Transparent online trading",
+     "1,656 mandis in 23 states and 4 UTs (Mar 2026)",
+     "Payment straight to your bank account by NEFT, RTGS, net banking or UPI"
+    ],
+    "official_portal": "https://enam.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "eligibility_text",
+    "min_age",
+    "location",
+    "max_benefit"
+   ],
+   "note": "1.80 crore farmers, 2.73 lakh traders and 4,724 FPOs registered as of Mar 2026. PIB gives no formal eligibility rules, so the APMC/Aadhaar-linked account requirement is unverified. Record states_active \"22 states\" should read 23 states and 4 UTs.",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2251543"
+   ]
+  },
+  "fishermen-insurance": {
+   "status": "active",
+   "set": {
+    "name": "Group Accident Insurance Scheme (GAIS) for fishers under PMMSY",
+    "description": "Fishers aged 18-70 get free accident insurance: Rs 5 lakh for death or permanent total disability, up to Rs 2.5 lakh for partial disability and up to Rs 25,000 for hospital costs. The Centre and State pay the full premium.",
+    "max_benefit": "Rs 5 lakh (death or permanent total disability)",
+    "eligibility_text": "Fisher aged 18 to 70, identified and certified by the State/UT Fisheries Department.",
+    "benefits": [
+     "Rs 5 lakh for accidental death or permanent total disability",
+     "Up to Rs 2.5 lakh for permanent partial disability",
+     "Up to Rs 25,000 for accident hospitalisation",
+     "No premium paid by the fisher"
+    ],
+    "app_mode": "Through State/UT Fisheries Department (enrolment lists sent by the state)",
+    "official_portal": "https://nfdb.gov.in/welcome/GAIS",
+    "application_window": "Annual policy year (1 June to 31 May); enrolment via state"
+   },
+   "rules": {},
+   "unverified": [
+    "location",
+    "2026-27 policy year terms"
+   ],
+   "note": "PIB (11 Aug 2026) lists PMMSY as 2020-21 to 2026-27 and Budget 2026-27 gave it Rs 2,500 crore, so GAIS continues; LS reply of 2 Dec 2025 confirms the same cover amounts. Latest SOP read covers policy year 2024-25. Record wrongly attributed the cover to PM-MKSSY.",
+   "sources": [
+    "https://nfdb.gov.in/PDF/GAIS_SOP_From2024to2025.pdf",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2083152",
+    "https://eparlib.sansad.in/bitstream/123456789/3015832/1/AU289_EAiXtn.pdf",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2297706",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2298101",
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202646840201.pdf",
+    "https://ddnews.gov.in/en/centre-allocates-%E2%82%B92500-crore-for-fisheries-sector-under-pm-matsya-sampada-yojana-in-budget-2026-27/"
+   ]
+  },
+  "nabard-fpo-credit": {
+   "status": "active",
+   "set": {
+    "name": "Credit Guarantee Scheme for FPO Financing (under 10,000 FPOs scheme)",
+    "description": "Farmer Producer Organisations can get collateral-free loans from banks and other lenders, backed by a government credit guarantee. Loans up to Rs 2 crore per FPO are covered.",
+    "max_benefit": "Guarantee on loans up to Rs 2 crore per FPO (85% cover up to Rs 1 crore, 75% above; guarantee capped at Rs 1.5 crore)",
+    "eligibility_text": "FPO registered as a producer company or cooperative, with at least 300 farmer members (100 in NE and hilly areas). It must pass NABARD's lendability check. The loan must have no collateral or personal guarantee.",
+    "benefits": [
+     "Collateral-free term loan or working capital from banks, NBFCs, NCDC and others",
+     "Guarantee covers 85% of loans up to Rs 1 crore and 75% above that",
+     "Annual guarantee fee 0.75% to 0.85%"
+    ],
+    "app_mode": "Apply for the loan at an eligible lender; the lender seeks the guarantee from NABSanrakshan",
+    "official_portal": "https://nabard.org",
+    "application_window": "Open; 10,000 FPOs scheme runs till 2027-28"
+   },
+   "rules": {},
+   "unverified": [
+    "min_age",
+    "max_age",
+    "NABKISAN direct lending terms"
+   ],
+   "note": "The record's product (Rs 1 crore short-term window, 15-day turnaround) could not be found; replaced with the official FPO credit guarantee scheme. NABKISAN (NABARD subsidiary) also lends to FPOs but publishes no limits on the page read. Applicant is the FPO, not an individual farmer.",
+   "sources": [
+    "https://nabard.org/auth/writereaddata/File/credit-guarantee-scheme-document-for-fpo.pdf",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2106913",
+    "https://nabard.org/nabkisan.aspx"
+   ]
+  },
+  "mah-mavim": {
+   "status": "active",
+   "set": {
+    "name": "Mahila Arthik Vikas Mahamandal (MAVIM) women's SHG programmes",
+    "description": "Women in Maharashtra can join self-help groups run through MAVIM, the state women's development corporation. MAVIM links groups to bank loans, skills training, enterprise support and markets.",
+    "max_benefit": "Bank loans through SHG linkage (no fixed amount published)",
+    "benefits": [
+     "Help forming and running a women's self-help group",
+     "Linkage of the group to bank loans",
+     "Skills, enterprise and market linkage support"
+    ],
+    "official_portal": "https://mavimindia.org"
+   },
+   "rules": {},
+   "unverified": [
+    "eligibility_text",
+    "min_age",
+    "location",
+    "application_window"
+   ],
+   "note": "MAVIM is an ongoing state corporation, not a single loan scheme. Wikipedia (non-official) says it serves rural and urban women, so the rural-only filter is doubtful; Nav Tejaswini (IFAD-backed, approved Oct 2020) detail is from a news site.",
+   "sources": [
+    "https://mavimindia.org/who-we-are/about-mavim/",
+    "https://en.wikipedia.org/wiki/Maharashtra_Arthik_Vikas_Mahamandal",
+    "https://www.punekarnews.in/?p=72315"
+   ]
+  },
+  "mah-startup": {
+   "status": "active",
+   "set": {
+    "name": "Maharashtra Startup, Entrepreneurship and Innovation Policy 2025 (MSInS)",
+    "description": "Startups registered with Maharashtra can get patent cost refunds, stamp duty refunds on rented space, relaxed government tender rules, and a chance to win pilot work orders with state departments through MSInS.",
+    "max_benefit": "Pilot work orders up to Rs 25 lakh (Startup Week); patent refund up to Rs 2 lakh (India) or Rs 10 lakh (abroad)",
+    "benefits": [
+     "80% refund of patent costs, up to Rs 2 lakh (Indian) or Rs 10 lakh (international)",
+     "100% stamp duty and registration fee refund on rented space for 3 years, 50% for next 3",
+     "Exemption from prior experience, turnover, tender fee and EMD in state procurement"
+    ],
+    "eligibility_text": "Startup registered on the Maharashtra startup portal (MSInS).",
+    "official_portal": "https://msins.in"
+   },
+   "rules": {},
+   "unverified": [
+    "app_mode",
+    "application_window",
+    "min_age",
+    "location",
+    "CM Maha-Fund Rs 500 crore details"
+   ],
+   "note": "2025 policy (approved Aug 2025) includes a Rs 500 crore CM Maha-Fund for early-stage entrepreneurs per Drishti (education site, non-official); no official GR text read. Several individual benefits run as separate calls, so 'Always Open' is doubtful. msins.in needs JavaScript and could not be read.",
+   "sources": [
+    "https://www.startupindia.gov.in/content/sih/en/startup-scheme/state-startup-policies/Maharashtra-state-policy.html",
+    "https://www.startupindia.gov.in/srf/portal/SRF_2026_Result_page/Maharashtra_State_Report.pdf",
+    "https://msins.in"
+   ]
+  },
+  "mah-msme-cluster": {
+   "status": "active",
+   "set": {
+    "name": "Maharashtra State Industrial Cluster Development Programme (MSI-CDP)",
+    "description": "Groups of micro and small units in Maharashtra can get a state grant to set up a Common Facility Centre. The focus is industrially backward areas. The central MSE-CDP scheme also funds clusters.",
+    "max_benefit": "State: 70% of CFC cost, up to Rs 5 crore (80% for all-micro or majority women-owned clusters). Central MSE-CDP: 70% of CFC cost up to Rs 20 crore project",
+    "eligibility_text": "At least 10 micro or small units in the same or similar sector in one area of Maharashtra. Members form an SPV after approval and put in at least 10%. No single member can hold more than 10% of the SPV.",
+    "benefits": [
+     "State grant of 70-80% for a Common Facility Centre, up to Rs 5 crore",
+     "Soft interventions (training, studies) up to Rs 10 lakh project cost with 90% grant",
+     "Central MSE-CDP grant of 70-90% also available"
+    ],
+    "app_mode": "Through the District Industries Centre (General Manager)",
+    "official_portal": "https://maitri.maharashtra.gov.in/about-us/department-initiative/cluster-development-program/",
+    "application_window": "Proposals through DIC (no fixed call found)"
+   },
+   "rules": {},
+   "unverified": [
+    "min_age",
+    "location",
+    "current GR amendments after 2019"
+   ],
+   "note": "Amounts come from doingbusinessinmaharashtra.org (state-linked guide, not the GR itself) and mix MSI-CDP and MSE-CDP headings, so treat as provisional. PIB (23 Mar 2026) lists 50 MSE-CDP CFCs approved in Maharashtra, so the central route is active. min_age 18 in rules is inapplicable to a group scheme.",
+   "sources": [
+    "https://www.nitiforstates.gov.in/public-assets/Policy/policy_files/SSS27V000204.pdf",
+    "https://www.doingbusinessinmaharashtra.org/MSI-CDP.php",
+    "https://www.dcmsme.gov.in/mse-cdprog.htm",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2244000"
+   ]
+  },
+  "kar-msme-subsidy": {
+   "status": "active",
+   "set": {
+    "name": "Karnataka Industrial Policy 2025-30: MSME capital investment subsidy",
+    "description": "New or expanding manufacturing MSMEs in Karnataka get a capital subsidy of 10% to 35% of fixed asset value, depending on zone, size and category. Other help includes stamp duty and electricity tax exemption and a power subsidy.",
+    "max_benefit": "Micro: up to 35% of fixed assets (max Rs 35 lakh). Small: up to 30% (max Rs 2.25 crore). Medium: up to 25% (max Rs 10 crore). Extra 3-5% in backward taluks.",
+    "eligibility_text": "New manufacturing MSME in Karnataka, or expansion adding at least 25% to fixed assets. At least 70% of staff must be Kannadigas. Production must start within 3 years of approval. Apply within 12 months of starting production.",
+    "benefits": [
+     "Capital subsidy of 10-35% of fixed asset value (higher for SC/ST, women, minorities, disabled, ex-servicemen)",
+     "Stamp duty exemption and electricity tax exemption for 6-8 years in Zones 1 and 2",
+     "Power subsidy of Rs 1 per unit for 3 years for micro and small units"
+    ],
+    "app_mode": "Online via e-Udyami single window (Karnataka Udyog Mitra); MSME subsidy sanctioned by district committee",
+    "application_window": "Policy valid 8 Feb 2025 to 7 Feb 2030; claim within 12 months of commercial production",
+    "official_portal": "https://investkarnataka.co.in"
+   },
+   "rules": {},
+   "unverified": [
+    "min_age",
+    "location",
+    "official GO text",
+    "all facts (only news sources found)"
+   ],
+   "note": "Figures come from an ICAI committee summary of the policy (professional body, not the government); the official policy PDF on investkarnataka.co.in could not be fetched. Zone 3 (Bengaluru Rural only per the summary) gets lower rates.",
+   "sources": [
+    "https://startup.icai.org/wp-content/uploads/2026/06/Karnataka-State-MSME-Policy-2026.pdf"
+   ]
+  },
+  "kar-women-startup": {
+   "status": "duplicate",
+   "why": "This is the ELEVATE Shakti (women-led) track of Karnataka ELEVATE, already covered by kar-elevate.",
+   "sources": [
+    "https://www.startupgrantsindia.com/elevate-shakti-2026-startup-karnataka-grant"
+   ],
+   "unverified": []
+  },
+  "guj-startup": {
+   "status": "active",
+   "set": {
+    "name": "Gujarat Student Startup and Innovation Policy (SSIP 2.0)",
+    "description": "Students, alumni and dropouts up to 35 years old can get a grant for a proof of concept or prototype through their Gujarat school, college or university. College and higher-education innovators get up to Rs 2.5 lakh per project, plus IP filing support. School students (Class 9-12) get up to Rs 20,000.",
+    "max_benefit": "Up to Rs 2.5 lakh per proof of concept or prototype (Rs 20,000 for school students), plus IP support",
+    "benefits": [
+     "Grant of up to Rs 2.5 lakh per proof of concept or prototype for higher-education innovators",
+     "Up to Rs 20,000 per project for Class 9-12 students",
+     "Up to 100% of patent and IP filing costs"
+    ],
+    "eligibility_text": "Students, alumni or dropouts up to 35 years old, registered through a Gujarat institution that is an SSIP grantee. The idea must be an innovative product, process, service or scalable business.",
+    "app_mode": "Through your school, college or university (SSIP grantee institution); online registration",
+    "official_portal": "https://www.ssipgujarat.in",
+    "application_window": "Policy runs 11 Jan 2022 to 31 Mar 2027; apply through your institution"
+   },
+   "rules": {
+    "occ": [
+     "student"
+    ],
+    "age": [
+     0,
+     35
+    ]
+   },
+   "unverified": [
+    "min_age"
+   ],
+   "note": "This is SSIP 2.0 for student innovators (up to Rs 2.5 lakh per proof of concept, age limit 35), applied for through your institution; runs to 31 Mar 2027.",
+   "sources": [
+    "https://www.ssipgujarat.in/datafiles/SSIP%202.0%20GR.pdf",
+    "https://ic.gujarat.gov.in/assistance-to-start-ups-innovation.aspx",
+    "https://www.myscheme.gov.in/schemes/sfasiss"
+   ]
+  },
+  "guj-women-entrepreneur": {
+   "status": "active",
+   "set": {
+    "name": "Mahila Swavalamban Scheme (Gujarat Women Economic Development Corporation)",
+    "description": "Women in Gujarat aged 21 to 50 can get a bank loan of up to Rs 2 lakh with a state subsidy to start a small business. Family income must be under Rs 1.5 lakh a year in cities or Rs 1.2 lakh in villages. The scheme is run by the Gujarat Women Economic Development Corporation.",
+    "max_benefit": "Bank loan up to Rs 2 lakh with a state subsidy (subsidy amount not confirmed)",
+    "eligibility_text": "Woman aged 21 to 50 in Gujarat. Family income up to Rs 1.5 lakh a year (urban) or Rs 1.2 lakh a year (rural).",
+    "benefits": [
+     "Bank loan of up to Rs 2 lakh to start a business",
+     "State subsidy on the loan"
+    ]
+   },
+   "rules": {
+    "age": [
+     21,
+     50
+    ],
+    "inc": 150000
+   },
+   "unverified": [
+    "app_mode",
+    "official_portal",
+    "application_window",
+    "castes",
+    "location"
+   ],
+   "note": "Now Mahila Swavalamban Scheme (Gujarat Women Economic Development Corporation): loan up to Rs 2 lakh, age 21-50, income up to Rs 1.5 lakh urban / Rs 1.2 lakh rural.",
+   "sources": [
+    "https://www.myscheme.gov.in/schemes/mssg",
+    "https://wcd.gujarat.gov.in/posts?id=453",
+    "https://wcd.gujarat.gov.in/posts?id=409"
+   ]
+  },
+  "guj-gidc": {
+   "status": "active",
+   "set": {
+    "description": "Industries can apply online for plots or sheds in GIDC industrial estates in Gujarat. In regular estates plots go first-come first-served after a screening committee; in saturated estates they go by public auction. Prices are GIDC's published allotment rates for each estate.",
+    "max_benefit": "Developed industrial plot at GIDC's published estate rate; pay 30% or 50% down and the rest in quarterly instalments",
+    "eligibility_text": "Any industrial applicant with a project presentation can apply online. Udyam registration and Gujarat domicile are not stated as requirements.",
+    "benefits": [
+     "Plots and sheds in developed GIDC industrial estates",
+     "Out-of-turn priority, up to 15% of estate land, for adjoining units, land losers, SC/ST applicants, socially and physically backward applicants and ex-army personnel",
+     "Balance payable in instalments"
+    ],
+    "official_portal": "https://gidc.gujarat.gov.in",
+    "application_window": "Online, depending on plot availability; some estates only by auction"
+   },
+   "rules": {},
+   "unverified": [
+    "conditions"
+   ],
+   "note": "Apply at https://egov.gidcgujarat.org/gidc/frmgeneralterms.aspx (or the IFP portal); a printout must be sent by registered post to the Regional Manager within 30 days. This is plot allotment, not a subsidy, so street vendors and artisans in the occupation list are a poor fit. GIDC also runs a Women Industrial Park at Sanand (page not read).",
+   "sources": [
+    "https://gidc.gujarat.gov.in/Pages/Contents/allotment%20of%20properties",
+    "https://gidc.gujarat.gov.in/Pages/Contents/application-for-allotment"
+   ]
+  },
+  "tn-startup": {
+   "status": "active",
+   "set": {
+    "name": "TANSEED (StartupTN seed fund, Tamil Nadu)",
+    "description": "StartupTN gives early-stage Tamil Nadu startups up to Rs 10 lakh, or up to Rs 15 lakh for green-tech, rural-impact and women-led startups, under TANSEED. Since TANSEED 5.0 the money is given for a 3% equity stake, with a one-year accelerator. Applications open only in rounds.",
+    "max_benefit": "Up to Rs 15 lakh for green-tech, rural-impact and women-led startups; up to Rs 10 lakh for others (for 3% equity)",
+    "eligibility_text": "Startup registered in Tamil Nadu, registered with StartupTN and recognised by DPIIT, with an innovative product or service.",
+    "benefits": [
+     "Up to Rs 15 lakh for green-tech, rural-impact and women-led startups",
+     "Up to Rs 10 lakh for other startups",
+     "One-year accelerator programme",
+     "25% of the fund reserved for women-led and 10% for rural-impact startups"
+    ],
+    "official_portal": "https://startuptn.in",
+    "application_window": "Rounds only. TANSEED 8.0 ran 6-20 Dec 2025; no newer round found as of Dec 2026."
+   },
+   "rules": {
+    "occ": [
+     "biz_planning",
+     "biz_new",
+     "biz_existing"
+    ],
+    "req": [
+     "dpiit_startup",
+     "Startup based in Tamil Nadu"
+    ]
+   },
+   "unverified": [
+    "min_age",
+    "conditions"
+   ],
+   "note": "This is TANSEED (StartupTN): up to Rs 10-15 lakh for 3% equity. No round open now; the last round ran 6-20 Dec 2025.",
+   "sources": [
+    "https://kygcms.tn.gov.in/cms_migrated/document/press_release/pr260223_e_379.pdf"
+   ]
+  },
+  "up-agri-msme": {
+   "status": "active",
+   "set": {
+    "name": "Uttar Pradesh Food Processing Industry Policy 2023",
+    "description": "New food processing units in Uttar Pradesh can get a 35% subsidy on plant, machinery and technical civil work, up to Rs 5 crore. Expansion or modernisation gets 25-35%, up to Rs 1 crore. Farmers, SHGs and FPOs can get 50%, up to Rs 50 lakh, for small processing and storage units.",
+    "max_benefit": "35% capital subsidy up to Rs 5 crore for new units (25-35% up to Rs 1 crore for expansion)",
+    "benefits": [
+     "35% subsidy on plant, machinery and technical civil work, up to Rs 5 crore",
+     "25-35% for expansion or modernisation, up to Rs 1 crore",
+     "100% stamp duty exemption on land bought for the unit",
+     "50% grant up to Rs 50 lakh for farmers, SHGs and FPOs",
+     "Higher solar plant subsidy for women entrepreneurs"
+    ],
+    "eligibility_text": "New or expanding food processing unit in Uttar Pradesh. Farmers, SHGs and FPOs are eligible for the small-unit grant."
+   },
+   "rules": {},
+   "unverified": [
+    "app_mode",
+    "official_portal",
+    "application_window",
+    "min_age"
+   ],
+   "note": "The policy document link is labelled 2022-27, so the window is likely to 2027 but not confirmed. Pages read do not name the application portal; Nivesh Mitra is UP's single window but its use for this policy is unconfirmed.",
+   "sources": [
+    "https://invest.up.gov.in/policies/uttar-pradesh-food-processing-industry-policy-2023",
+    "https://invest.up.gov.in/wp-content/uploads/blogs/8-Blog-UPs-Food-Processing-Policy.pdf"
+   ]
+  },
+  "raj-msme-policy": {
+   "status": "active",
+   "set": {
+    "name": "Rajasthan MSME Policy 2024 with Rajasthan Investment Promotion Scheme (RIPS) 2024",
+    "description": "New MSMEs in Rajasthan can get a refund of most of the state GST they pay, interest subsidy on term loans (6% on loans up to Rs 5 crore under RIPS 2024, with 2% more for women, SC/ST, young and ODOP units), and electricity duty exemption for 7 years. Agro and food processing units can instead get a 50% capital subsidy up to Rs 1.5 crore.",
+    "max_benefit": "75% state GST reimbursement, interest subsidy up to 6% (8% for special categories) and 7-year electricity duty exemption; capital subsidy only for some sectors (50% up to Rs 1.5 crore for agro/food processing)",
+    "benefits": [
+     "75% reimbursement of state GST paid",
+     "Interest subsidy of 6% (loans up to Rs 5 crore), 4% (Rs 5-10 crore), 3% (Rs 10-50 crore) for 7 years",
+     "Extra 2%/1%/0.5% interest subsidy for women-owned, SC/ST-owned, ODOP and young (18-45) entrepreneurs' units",
+     "100% CGTMSE guarantee fee refund for 7 years on collateral-free loans under Rs 5 crore",
+     "100% electricity duty exemption for 7 years"
+    ],
+    "eligibility_text": "MSME in Rajasthan with Udyam registration, setting up or expanding a unit during the policy period (to 31 Mar 2029).",
+    "application_window": "Policy in force until 31 Mar 2029",
+    "official_portal": "https://swcs.rajasthan.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "app_mode",
+    "min_age"
+   ],
+   "note": "The RIPS 2024 copy read was partly garbled and the ICAI summary gives slightly different figures (e.g. SGST for 10 years, combined interest 8%), so exact rates should be checked against the gazette. 'Free land' and a general 25-35% capital subsidy were not found. RIPS covers services too, so 'manufacturing only' may be too narrow.",
+   "sources": [
+    "https://www.epch.in/sites/default/files/policies/RIPS-2024-Notified-on-8-10-2024.pdf",
+    "https://www.myscheme.gov.in/schemes/saisoarracgf",
+    "https://www.myscheme.gov.in/schemes/samsmemd",
+    "https://gram-rajasthan.in/en/policy-environment"
+   ]
+  },
+  "raj-women-entrepreneur": {
+   "status": "active",
+   "set": {
+    "name": "Indira Mahila Shakti Udyam Protsahan Yojana (Rajasthan women's enterprise scheme)",
+    "description": "Women aged 18 or over who live in Rajasthan can get a bank loan of up to Rs 50 lakh (Rs 1 crore for SHG clusters) to start or grow a business. The state pays a subsidy of 25% of the loan, or 30% for SC/ST, widowed, abandoned, disabled women and violence survivors, up to Rs 15 lakh. Loans up to Rs 10 lakh need no collateral.",
+    "max_benefit": "Subsidy of 25-30% of the loan, up to Rs 15 lakh, on loans up to Rs 50 lakh",
+    "eligibility_text": "Woman aged 18 or over, permanent resident of Rajasthan, or a registered women's SHG. Not for families that got a government self-employment benefit in the last 5 years or have a bank default.",
+    "benefits": [
+     "Bank loan up to Rs 50 lakh for individual women, Rs 1 crore for SHG clusters",
+     "Subsidy of 25% of the loan (30% for SC/ST, widowed, abandoned or disabled women), up to Rs 15 lakh",
+     "No collateral for loans up to Rs 10 lakh"
+    ],
+    "official_portal": "https://ssoapps.rajasthan.gov.in/imsupy/Introduction.aspx"
+   },
+   "rules": {
+    "occ": [
+     "biz_planning",
+     "biz_new",
+     "biz_existing"
+    ]
+   },
+   "unverified": [
+    "application_window",
+    "max_benefit"
+   ],
+   "note": "Re-pointed to Indira Mahila Shakti Udyam Protsahan Yojana, Rajasthan's women-only scheme (online form shows no closure). MLUPY is not women-only.",
+   "sources": [
+    "https://myscheme.gov.in/schemes/imspesy",
+    "https://ssoapps.rajasthan.gov.in/imsupy/Introduction.aspx",
+    "https://www.myscheme.gov.in/schemes/saisoarracgf",
+    "https://rasonly.com/current-affairs/vishwakarma-yuva-udyami-protsahan-yojana-approved-in-rajasthan",
+    "https://www.iifl.com/blogs/business-loan/rajasthan-msme-schemes"
+   ]
+  },
+  "raj-rural-agri": {
+   "status": "unconfirmed",
+   "why": "No official scheme by this name. Agro-processing support now sits under RIPS 2024, which is covered by raj-msme-policy.",
+   "sources": [
+    "https://www.epch.in/sites/default/files/policies/RIPS-2024-Notified-on-8-10-2024.pdf",
+    "https://gram-rajasthan.in/en/policy-environment",
+    "https://zeebiz.com/hindi/economy/agriculture/sarkari-yojana-farmers-to-get-75-percent-subsidy-on-agri-processing-unit-rajasthan-143387",
+    "https://r-taparia.odoo.com/blog/news-2/subsidies-for-agro-processing-industry-in-rajasthan-64"
+   ],
+   "unverified": []
+  },
+  "mp-msme-policy": {
+   "status": "active",
+   "set": {
+    "name": "Madhya Pradesh MSME Development Policy 2025 - Industrial Development Subsidy",
+    "description": "New MSMEs in Madhya Pradesh, and existing ones that expand or upgrade, can get an industrial development subsidy under the MP MSME Development Policy 2025. Units with plant and machinery up to Rs 10 crore get up to 40% of eligible investment, paid in 4 yearly instalments. Women, SC and ST owners and exporters get a little more. Bigger units get assistance worked out by a formula. Stamp duty and electricity duty help is only for some sectors.",
+    "max_benefit": "Up to 40% of eligible investment, more for women, SC, ST and export units",
+    "eligibility_text": "MSME unit in Madhya Pradesh with Udyam registration. New units must start commercial production on or after 24 Feb 2025. Existing units qualify only for expansion or technology upgrade. Manufacturing and some listed services are covered. Trading and some activities (such as liquor, tobacco, stone crushing) are excluded.",
+    "benefits": [
+     "Up to 40% of eligible investment as subsidy, paid in 4 yearly instalments (units up to Rs 10 crore plant and machinery)",
+     "Extra support for women, SC and ST owned units and for exporters",
+     "Help with quality certification, patents and export freight",
+     "Stamp duty and electricity duty relief only for some sectors such as apparel, footwear, furniture and toys"
+    ],
+    "official_portal": "https://mpmsme.gov.in"
+   },
+   "rules": {
+    "req": [
+     "New unit (production from 24 Feb 2025) or expansion of an existing unit",
+     "Manufacturing or listed service sector",
+     "udyam"
+    ]
+   },
+   "unverified": [
+    "app_mode",
+    "application_window",
+    "min_age",
+    "max_age",
+    "max_family_income",
+    "occupations"
+   ],
+   "note": "Now MP MSME Development Policy 2025 (up to 40% investment subsidy for units with plant and machinery up to Rs 10 crore). Figures from ICAI summary and news; MP sites still show the 2021 policy.",
+   "sources": [
+    "https://knnindia.co.in/news/newsdetails/msme/mp-msme-development-policy-2025-offers-finance-employment-incentives-freight-subsidies",
+    "https://theprint.in/india/mp-cabinet-clears-several-policies-for-msmes-startups-ahead-of-gis-2025/2500992",
+    "https://invest.mp.gov.in/policy-notifications-msme-development/",
+    "https://mpmsme.gov.in/website/policies"
+   ]
+  },
+  "sidbi-transform": {
+   "status": "unconfirmed",
+   "why": "SIDBI has no 'MSME Transformation Loan'; the 6% rate and Rs 50 crore limit match nothing SIDBI offers. Real products: SPEED, EXPRESS, UDAY.",
+   "sources": [
+    "https://www.sidbi.in/hi/machinery-loan",
+    "https://www.sidbi.in/en/business-loan",
+    "https://india.entrepreneur.com/business-news/sitharaman-unveils-new-sidbi-schemes-for-msme-financing"
+   ],
+   "unverified": []
+  },
+  "birac-sbiri": {
+   "status": "active",
+   "set": {
+    "description": "Biotech companies and LLPs can get a BIRAC grant for early-stage research, before proof of concept. Startups under 10 years old with no earlier BIRAC grant get up to Rs 50 lakh fully funded, plus up to 70% of costs above that. Other companies get up to 70% of project cost. There is no fixed ceiling on project cost.",
+    "max_benefit": "Startups: Rs 50 lakh plus 70% of costs above that. Other companies: up to 70% of project cost. No fixed upper limit.",
+    "eligibility_text": "Company registered under the Companies Act 2013 or LLP, at least 51% owned by Indian citizens. Needs its own lab or must be incubated. Can partner with universities or labs. Older companies can also apply. Startups (under 10 years) get better terms. DPIIT recognition is not required.",
+    "benefits": [
+     "Grant paid in 4 instalments tied to milestones",
+     "Startups: up to Rs 50 lakh fully funded, then 70% of extra costs",
+     "BIRAC takes a 5% royalty on yearly net sales, up to a cap linked to the grant"
+    ],
+    "application_window": "Two calls a year. Current call open 15 Dec 2026 to 31 Jan 2027, 5:30 pm.",
+    "official_portal": "https://birac.nic.in/cfp.php"
+   },
+   "rules": {
+    "req": [
+     "Biotech company or LLP registered in India",
+     "At least 51% Indian ownership"
+    ]
+   },
+   "unverified": [
+    "min_age",
+    "max_age",
+    "occupations"
+   ],
+   "note": "SBIRI is running, with a call open until 31 Jan 2027 (BIPP and PACE calls are open on the same dates). BIG (up to Rs 50 lakh, 18 months, startups incorporated in the last 5 years) is a separate scheme with calls on 1 Jan and 1 Jul; its last call closed 30 Nov 2025. Individuals, street vendors and artisans can't apply: applicants must be companies or LLPs.",
+   "sources": [
+    "https://birac.nic.in/cfp.php",
+    "https://www.birac.nic.in/webcontent/1745298212_SBIRI_scheme_guidelines_16_04_2025.pdf",
+    "https://birac.nic.in/big.php",
+    "https://birac.nic.in/cfp_view.php?id=32&scheme_type=5"
+   ]
+  },
+  "dst-nidhi": {
+   "status": "active",
+   "set": {
+    "description": "NIDHI is DST's umbrella programme for innovators and startups. You apply through a NIDHI-supported incubator, not to DST directly. PRAYAS gives a prototype grant of up to Rs 10 lakh. EIR gives a fellowship of Rs 10,000 to Rs 30,000 a month for up to 12 months. Seed Support gives incubated startups up to Rs 1 crore.",
+    "max_benefit": "PRAYAS up to Rs 10 lakh; EIR up to Rs 30,000 a month for 12 months; Seed Support up to Rs 1 crore",
+    "eligibility_text": "Students, innovators and startups with a technology idea. PRAYAS 2.0: individual or DPIIT-recognised startup up to 5 years old, turnover never above Rs 1 crore a year. Seed Support: DPIIT-recognised startup incubated at a NIDHI incubator for at least 3 months, at least 51% Indian promoters. EIR: graduates and innovators before they form a company.",
+    "benefits": [
+     "PRAYAS: prototype grant up to Rs 10 lakh, with incubator space and mentoring",
+     "EIR: Rs 10,000 to Rs 30,000 a month for up to 12 months",
+     "Seed Support: up to Rs 1 crore for incubated startups"
+    ],
+    "app_mode": "Apply to a NIDHI-PRAYAS centre, EIR centre or Seed Support incubator. Each runs its own call.",
+    "application_window": "Incubators run their own calls from time to time",
+    "official_portal": "https://nidhi.dst.gov.in"
+   },
+   "rules": {
+    "req": [
+     "Tech innovator or startup",
+     "Apply through a NIDHI incubator or centre"
+    ]
+   },
+   "unverified": [
+    "min_age",
+    "max_age",
+    "occupations"
+   ],
+   "note": "The PRAYAS amount differs between sources: the NIDHI page (updated May 2026) says Rs 10 lakh, while Startup India's Jun 2026 playbook says PRAYAS 2.0 gives up to Rs 20 lakh (Rs 40 lakh at advanced centres). Street vendors and artisans in the occupations list fit poorly.",
+   "sources": [
+    "https://nidhi.dst.gov.in/schemes-programmes/nidhiprayas/",
+    "https://nidhi.dst.gov.in/nidhieir/",
+    "https://nidhi.dst.gov.in/nidhissp/",
+    "https://www.startupindia.gov.in/content/dam/startupindia/homebanners/Startup-Schemes-Playbook-June-2026.pdf",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2205362&reg=1&lang=1"
+   ]
+  },
+  "abha-health-id": {
+   "status": "active",
+   "set": {
+    "description": "Anyone can create a free digital health ID (ABHA). It lets you link your health records from hospitals and labs, see them in one place, and share them with doctors only when you agree. The government (ABDM) does not store your medical records. They stay with the hospital or lab.",
+    "eligibility_text": "Any individual. Create it with Aadhaar (OTP) or a driving licence, online, on the ABHA app or at a health facility.",
+    "benefits": [
+     "Free unique health ID (ABHA number)",
+     "Link your prescriptions, lab reports and hospital records and view them in an app",
+     "Share records with doctors and hospitals only with your consent"
+    ],
+    "official_portal": "https://abha.abdm.gov.in"
+   },
+   "rules": {},
+   "unverified": [
+    "min_age",
+    "max_age"
+   ],
+   "note": "The ABDM and ABHA sites couldn't be fetched. The PIB pages read name Aadhaar and driving licence. Creating an ABHA with a mobile number alone, and the 14-digit format, were not confirmed in the pages read.",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2017129&reg=48&lang=2",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1847427&reg=48&lang=2"
+   ]
+  },
+  "divyangjan-adip": {
+   "status": "active",
+   "set": {
+    "description": "Persons with 40% or more disability can get aids and devices such as wheelchairs, tricycles, hearing aids and braille kits. They are free if family income is up to Rs 22,500 a month and the aid costs up to Rs 15,000. Half the cost is covered if income is Rs 22,501 to Rs 30,000 a month. Apply online, at an implementing agency such as ALIMCO, or at a camp.",
+    "max_benefit": "Full cost of an aid up to Rs 15,000 (income up to Rs 22,500 a month); 50% of cost for income Rs 22,501 to Rs 30,000 a month. Motorised tricycle or wheelchair up to Rs 50,000. Cochlear implant up to Rs 7 lakh for young children.",
+    "eligibility_text": "Indian citizen of any age with 40% or more disability, a UDID card or disability certificate, and Aadhaar. Monthly income from all sources up to Rs 30,000 (parents' income for children). No aid for the same purpose in the last 3 years (1 year for children).",
+    "benefits": [
+     "Free aid up to Rs 15,000 if income is up to Rs 22,500 a month; half cost if income is up to Rs 30,000 a month",
+     "Higher support for motorised tricycles (Rs 50,000) and cochlear implants (up to Rs 7 lakh)",
+     "Travel fare for you and one escort, up to Rs 250 each"
+    ],
+    "app_mode": "Online on the ADIP (ARJUN) portal, at an implementing agency (ALIMCO, national institutes, CRCs, DDRCs), at camps, or by post",
+    "official_portal": "https://adip.depwd.gov.in",
+    "application_window": "Open all year; camps are also held from time to time"
+   },
+   "rules": {
+    "inc": 360000,
+    "req": [
+     "disability",
+     "40% or more disability with a UDID card or certificate"
+    ]
+   },
+   "unverified": [
+    "min_age",
+    "max_age"
+   ],
+   "note": "Income limit corrected to Rs 30,000 a month (Rs 3.6 lakh a year); free aid up to Rs 22,500 a month income, half cost above that. Ministry page shows approval to Mar 2026, PIB (Sep 2026) shows it active.",
+   "sources": [
+    "https://adip.depwd.gov.in/files/ADIP_English.pdf",
+    "https://adip.depwd.gov.in/files/FAQ_English.pdf",
+    "https://depwd.gov.in/en/adip/",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2311440&reg=48&lang=1"
+   ]
+  },
+  "dgft-rodtep": {
+   "status": "active",
+   "set": {
+    "description": "Exporters get back a notified percentage of the FOB value of eligible exports as an electronic duty credit (e-scrip). This refunds taxes and duties built into the product. The e-scrip can be transferred and is used to pay basic customs duty. The scheme is extended to 31 Dec 2026.",
+    "eligibility_text": "Exporters of products listed in Appendix 4R or 4RE, including regular (DTA) units, Advance Authorisation holders, SEZ and EOU units. Some exports are excluded, such as products with a minimum export price or export duty, re-export of imported goods, and supplies to SEZs. Export money must be received within FEMA time limits.",
+    "benefits": [
+     "A notified percentage of FOB value refunded as duty credit (rates in Appendix 4R and 4RE)",
+     "E-scrips can be transferred and used to pay basic customs duty",
+     "Covers over 10,000 tariff lines"
+    ],
+    "app_mode": "Online: declare the claim in the shipping bill. After customs processes it, generate the e-scrip in your ICEGATE account.",
+    "application_window": "Open for exports up to 31 Dec 2026. Continuation after that not yet announced.",
+    "official_portal": "https://www.dgft.gov.in/CP/?opt=RoDTEP"
+   },
+   "rules": {},
+   "unverified": [
+    "max_benefit",
+    "min_age",
+    "max_age",
+    "occupations"
+   ],
+   "note": "Runs until 31 Dec 2026 with no extension announced yet; re-check in January 2027. Coverage over 10,000 tariff lines.",
+   "sources": [
+    "https://newsonair.gov.in/government-extends-rodtep-scheme-upto-31st-december-2026/",
+    "https://www.tribuneindia.com/news/business/govt-extends-export-tax-refund-scheme-till-december-31-keeps-rates-unchanged/",
+    "https://www.newsonair.gov.in/government-restores-rodtep-rates-caps-to-support-exporters-amid-west-asia-trade-disruptions",
+    "https://www.ey.com/en_in/technical/alerts-hub/2026/02/dgft-restricts-rodtep-benefits-to-50pc-of-notified-rates-and-value-caps-on-exported-products",
+    "https://www.dgft.gov.in/CP/?opt=RoDTEP",
+    "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1746688&reg=48&lang=2",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1881602&reg=48&lang=2",
+    "https://www.icegate.gov.in/guidelines/others/advisory-e-scrip-avail-export-incentive-schemes-rosctl-rodtep",
+    "https://content.dgft.gov.in/Website/Chapter_4_Revised_FTP_2026.pdf"
+   ]
+  }
+ }
+}

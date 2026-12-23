@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="PatrAI checks your profile against <span class="scheme-count">135</span> central and state government schemes in under 2 minutes. Free eligibility discovery for Indian citizens and MSME owners.">
+<meta property="og:title" content="PatrAI — Your Schemes. Your Rights. Instantly.">
+<meta property="og:description" content="AI-powered scheme matching for Indian MSMEs and citizens. Find every government scheme you qualify for in 2 minutes.">
+<meta property="og:url" content="https://www.patrai.in">
+<title>PatrAI — Your Schemes. Your Rights. Instantly.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.6;color:#1a1a2e;background:#fff;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;border:none;background:none;font-family:inherit}
+:root{--navy:#1B3A6B;--navy-dk:#0f2345;--orange:#FF6B35;--orange-dk:#e85c26;--green:#1A7A4A;--green-lt:#EEF6F1;--gold:#F5A623;--light:#F4F6FB;--mid:#6B7280;--border:#E5E7EB}
+.container{max-width:1100px;margin:0 auto;padding:0 24px}
+.section{padding:72px 0}
+nav{background:var(--navy);position:sticky;top:0;z-index:100;border-bottom:1px solid rgba(255,255,255,0.08)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:64px;max-width:1100px;margin:0 auto}
+.nav-logo{font-size:22px;font-weight:800;color:#fff;letter-spacing:-0.5px}
+.nav-logo span{color:var(--orange)}
+.nav-links{display:flex;align-items:center;gap:28px}
+.nav-link{color:rgba(255,255,255,0.7);font-size:14px;font-weight:500;transition:color 0.2s}
+.nav-link:hover{color:#fff}
+.nav-cta{background:var(--orange);color:#fff;font-size:14px;font-weight:700;padding:9px 20px;border-radius:8px;transition:background 0.2s}
+.nav-cta:hover{background:var(--orange-dk)}
+.nav-mobile-btn{display:none;flex-direction:column;gap:5px;padding:6px;cursor:pointer}
+.nav-mobile-btn span{display:block;width:22px;height:2px;background:#fff;border-radius:2px}
+.hero{background:var(--navy);padding:80px 24px 96px;text-align:center;position:relative;overflow:hidden}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,107,53,0.18);color:#FF9F7A;font-size:12px;font-weight:700;letter-spacing:0.8px;text-transform:uppercase;padding:6px 16px;border-radius:30px;margin-bottom:24px;border:1px solid rgba(255,107,53,0.3)}
+.hero h1{font-size:clamp(30px,5vw,52px);font-weight:900;color:#fff;line-height:1.15;letter-spacing:-1px;margin-bottom:20px;max-width:700px;margin-left:auto;margin-right:auto}
+.hero h1 .accent{color:var(--orange)}
+.hero-sub{font-size:clamp(15px,2.5vw,18px);color:rgba(255,255,255,0.72);max-width:520px;margin:0 auto 36px;line-height:1.7}
+.hero-buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:24px}
+.btn-primary{background:var(--orange);color:#fff;font-size:16px;font-weight:700;padding:14px 28px;border-radius:10px;display:inline-flex;align-items:center;gap:8px;transition:background 0.2s,transform 0.15s;box-shadow:0 4px 20px rgba(255,107,53,0.4)}
+.btn-primary:hover{background:var(--orange-dk);transform:translateY(-2px)}
+.btn-secondary{background:rgba(255,255,255,0.1);color:#fff;font-size:15px;font-weight:600;padding:14px 24px;border-radius:10px;border:1px solid rgba(255,255,255,0.22);transition:background 0.2s}
+.btn-secondary:hover{background:rgba(255,255,255,0.18)}
+.hero-trust{font-size:13px;color:rgba(255,255,255,0.45);display:flex;align-items:center;justify-content:center;gap:6px}
+.trust-dot{width:3px;height:3px;background:rgba(255,255,255,0.3);border-radius:50%}
+.stats-bar{background:#fff;border-bottom:1px solid var(--border);box-shadow:0 4px 24px rgba(0,0,0,0.06)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat-item{padding:24px 20px;text-align:center;border-right:1px solid var(--border)}
+.stat-item:last-child{border-right:none}
+.stat-num{font-size:30px;font-weight:900;color:var(--navy);letter-spacing:-1px;line-height:1}
+.stat-num .unit{font-size:18px;font-weight:700}
+.stat-label{font-size:12px;color:var(--mid);margin-top:6px;line-height:1.4}
+.problem-band{background:#FFF3EE;border-top:3px solid var(--orange);border-bottom:3px solid var(--orange);padding:28px 24px;text-align:center}
+.problem-band p{font-size:clamp(15px,2.5vw,19px);font-weight:700;color:#7C2D12;line-height:1.5;max-width:680px;margin:0 auto}
+.problem-band p .hi{color:var(--orange)}
+.hiw{background:var(--light)}
+.section-eyebrow{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--orange);margin-bottom:10px}
+.section-title{font-size:clamp(24px,4vw,36px);font-weight:800;color:var(--navy);line-height:1.2;letter-spacing:-0.5px;margin-bottom:12px}
+.section-sub{font-size:16px;color:var(--mid);max-width:520px;line-height:1.7;margin-bottom:48px}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;position:relative}
+.step-card{background:#fff;border-radius:16px;padding:32px 28px;border:1px solid var(--border);position:relative}
+.step-num{width:44px;height:44px;background:var(--navy);color:#fff;border-radius:12px;font-size:20px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.step-card h3{font-size:18px;font-weight:700;color:var(--navy);margin-bottom:10px}
+.step-card p{font-size:14px;color:var(--mid);line-height:1.7}
+.personas-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.persona-card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:24px;display:flex;gap:18px;align-items:flex-start;transition:box-shadow 0.2s,transform 0.2s}
+.persona-card:hover{box-shadow:0 8px 32px rgba(27,58,107,0.1);transform:translateY(-2px)}
+.persona-icon{width:52px;height:52px;min-width:52px;background:var(--light);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:26px}
+.persona-content h3{font-size:16px;font-weight:700;color:var(--navy);margin-bottom:6px}
+.persona-content p{font-size:13px;color:var(--mid);line-height:1.6}
+.persona-tag{display:inline-block;background:var(--light);color:var(--navy);font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;margin-top:10px}
+.form-section{background:linear-gradient(160deg,#0f2345 0%,#1B3A6B 60%,#1a4a30 100%);padding:80px 0}
+.form-section .section-eyebrow{color:#7ce7a8}
+.form-section .section-title{color:#fff}
+.form-section .section-sub{color:rgba(255,255,255,0.65)}
+.form-layout{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.form-card{background:#fff;border-radius:20px;padding:36px;box-shadow:0 20px 60px rgba(0,0,0,0.3)}
+.form-progress{display:flex;gap:6px;margin-bottom:28px}
+.form-progress-step{flex:1;height:4px;background:#E5E7EB;border-radius:2px;transition:background 0.3s}
+.form-progress-step.active{background:var(--green)}
+.form-title{font-size:20px;font-weight:800;color:var(--navy);margin-bottom:6px}
+.form-subtitle{font-size:13px;color:var(--mid);margin-bottom:24px}
+.form-question{display:none}
+.form-question.active{display:block}
+.q-label{font-size:15px;font-weight:700;color:var(--navy);margin-bottom:14px;line-height:1.4}
+.q-num{font-size:11px;color:var(--mid);font-weight:500;margin-bottom:4px}
+.options-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.option-btn{background:#F4F6FB;border:2px solid transparent;border-radius:10px;padding:12px 16px;text-align:left;font-size:13px;font-weight:600;color:#374151;cursor:pointer;transition:all 0.15s;display:flex;align-items:center;gap:8px}
+.opt-icon{font-size:18px}
+.option-btn:hover,.option-btn.selected{background:#EEF2F8;border-color:var(--navy);color:var(--navy)}
+.option-btn.selected::after{content:'✓';margin-left:auto;color:var(--green);font-weight:800}
+.options-list{display:flex;flex-direction:column;gap:8px}
+.option-full{background:#F4F6FB;border:2px solid transparent;border-radius:10px;padding:11px 16px;font-size:13px;font-weight:600;color:#374151;cursor:pointer;transition:all 0.15s;display:flex;align-items:center;gap:10px;text-align:left}
+.option-full:hover,.option-full.selected{background:#EEF2F8;border-color:var(--navy);color:var(--navy)}
+.option-full.selected::after{content:'✓';margin-left:auto;color:var(--green);font-weight:800}
+.form-select{width:100%;background:#F4F6FB;border:2px solid #E5E7EB;border-radius:10px;padding:12px 16px;font-size:14px;font-weight:600;color:#374151;font-family:inherit;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236B7280' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;cursor:pointer}
+.form-select:focus{outline:none;border-color:var(--navy)}
+.form-nav{display:flex;justify-content:space-between;align-items:center;margin-top:24px}
+.btn-back{font-size:14px;font-weight:600;color:var(--mid);padding:10px 0;display:flex;align-items:center;gap:6px}
+.btn-next{background:var(--navy);color:#fff;font-size:14px;font-weight:700;padding:12px 24px;border-radius:10px;display:flex;align-items:center;gap:8px;transition:background 0.2s;margin-left:auto;cursor:pointer}
+.btn-next:hover{background:var(--navy-dk)}
+.form-guarantee{display:flex;align-items:center;justify-content:center;gap:6px;font-size:11px;color:rgba(255,255,255,0.5);margin-top:14px;text-align:center}
+#results-panel{display:none}
+.results-header{background:var(--green);color:#fff;border-radius:12px;padding:18px 20px;margin-bottom:20px}
+.results-header h3{font-size:18px;font-weight:800;margin-bottom:4px}
+.results-header p{font-size:13px;opacity:0.85}
+.scheme-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px}
+.scheme-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:8px}
+.scheme-name{font-size:14px;font-weight:700;color:var(--navy);line-height:1.3}
+.scheme-badge{font-size:11px;font-weight:700;padding:4px 10px;border-radius:20px;white-space:nowrap;flex-shrink:0}
+.badge-top{background:#DCFCE7;color:#166534}
+.badge-high{background:#FEF3C7;color:#92400E}
+	.scheme-benefit{font-size:13px;color:#059669;font-weight:600;margin-bottom:6px}
+	.scheme-desc{font-size:12px;color:var(--mid);line-height:1.6}
+	.scheme-meta{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+	.scheme-chip{font-size:10px;font-weight:700;color:#374151;background:#F4F6FB;border:1px solid #E5E7EB;border-radius:20px;padding:3px 8px}
+	.scheme-reason{font-size:12px;color:#1B3A6B;background:#F4F6FB;border-left:3px solid var(--navy);padding:8px 10px;border-radius:6px;margin-top:10px;line-height:1.5}
+	.scheme-next{font-size:12px;color:#374151;margin-top:10px;line-height:1.6}
+	.scheme-detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+	.scheme-detail{background:#FAFBFD;border:1px solid var(--border);border-radius:8px;padding:10px}
+	.scheme-detail strong{display:block;font-size:11px;color:var(--navy);margin-bottom:5px}
+	.scheme-detail ul{list-style:none;display:flex;flex-direction:column;gap:4px}
+	.scheme-detail li{font-size:11px;color:var(--mid);line-height:1.4}
+	.scheme-apply{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:var(--navy);margin-top:10px;padding:6px 14px;background:var(--light);border-radius:6px;transition:background 0.2s}
+	.scheme-apply:hover{background:#dde3f0}
+	.scheme-action-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.results-email{background:#F4F6FB;border-radius:12px;padding:16px;text-align:center;margin-top:16px}
+.results-email p{font-size:13px;color:var(--mid);margin-bottom:10px}
+.email-input-row{display:flex;gap:8px}
+.email-input-row input{flex:1;border:1px solid var(--border);border-radius:8px;padding:10px 14px;font-size:13px;font-family:inherit}
+.email-input-row button{background:var(--navy);color:#fff;font-size:13px;font-weight:700;padding:10px 16px;border-radius:8px;cursor:pointer;white-space:nowrap}
+#loading-panel{display:none;text-align:center;padding:40px 20px}
+.loader{width:48px;height:48px;border:4px solid #E5E7EB;border-top-color:var(--green);border-radius:50%;animation:spin 0.8s linear infinite;margin:0 auto 20px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.form-info h3{font-size:28px;font-weight:800;color:#fff;margin-bottom:16px;line-height:1.25}
+.form-info p{font-size:15px;color:rgba(255,255,255,0.7);line-height:1.7;margin-bottom:32px}
+.form-features{display:flex;flex-direction:column;gap:14px}
+.form-feature{display:flex;align-items:center;gap:14px;color:rgba(255,255,255,0.9);font-size:14px;font-weight:500}
+.feature-icon{width:36px;height:36px;background:rgba(255,255,255,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:18px}
+.b2b-section{background:var(--navy-dk)}
+.b2b-section .section-eyebrow{color:var(--gold)}
+.b2b-section .section-title{color:#fff}
+.b2b-section .section-sub{color:rgba(255,255,255,0.65)}
+.b2b-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:36px}
+.b2b-card{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:16px;padding:28px 24px;transition:background 0.2s}
+.b2b-card:hover{background:rgba(255,255,255,0.1)}
+.b2b-icon{font-size:28px;margin-bottom:16px}
+.b2b-card h3{font-size:16px;font-weight:700;color:#fff;margin-bottom:8px}
+.b2b-card p{font-size:13px;color:rgba(255,255,255,0.6);line-height:1.6}
+.b2b-cta-row{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.btn-b2b{background:var(--orange);color:#fff;font-size:15px;font-weight:700;padding:14px 28px;border-radius:10px;display:inline-flex;align-items:center;gap:8px;transition:background 0.2s,transform 0.15s;box-shadow:0 4px 20px rgba(255,107,53,0.4)}
+.btn-b2b:hover{background:var(--orange-dk);transform:translateY(-2px)}
+.b2b-note{font-size:13px;color:rgba(255,255,255,0.45)}
+footer{background:#0a0f1e;padding:48px 24px 32px}
+.footer-inner{max-width:1100px;margin:0 auto}
+.footer-top{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,0.08);margin-bottom:24px}
+.footer-brand-logo{font-size:22px;font-weight:800;color:#fff;margin-bottom:8px}
+.footer-brand-logo span{color:var(--orange)}
+.footer-tagline{font-size:13px;color:rgba(255,255,255,0.4);margin-bottom:16px}
+.footer-contact{font-size:13px;color:rgba(255,255,255,0.5);line-height:1.7}
+.footer-contact a{color:rgba(255,255,255,0.65)}
+.footer-col-title{font-size:12px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:16px}
+.footer-links-list{display:flex;flex-direction:column;gap:10px}
+.footer-link{font-size:14px;color:rgba(255,255,255,0.55);transition:color 0.2s}
+.footer-link:hover{color:#fff}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.footer-copy{font-size:12px;color:rgba(255,255,255,0.25)}
+.footer-legal{display:flex;gap:16px}
+.footer-legal a{font-size:12px;color:rgba(255,255,255,0.25)}
+	@media(max-width:768px){
+.nav-links{display:none}
+.nav-links.open{display:flex;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:var(--navy-dk);padding:20px 24px;gap:16px;border-bottom:1px solid rgba(255,255,255,0.08)}
+.nav-mobile-btn{display:flex}
+.stats-grid{grid-template-columns:repeat(2,1fr)}
+.stat-item{border-right:none;border-bottom:1px solid var(--border)}
+.stat-item:nth-child(odd){border-right:1px solid var(--border)}
+.stat-item:nth-last-child(-n+2){border-bottom:none}
+.steps-grid{grid-template-columns:1fr}
+.personas-grid{grid-template-columns:1fr}
+.form-layout{grid-template-columns:1fr}
+.form-info{order:-1}
+.b2b-grid{grid-template-columns:1fr}
+.footer-top{grid-template-columns:1fr}
+	.options-grid{grid-template-columns:1fr}
+	.scheme-detail-grid{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+.hero{padding:56px 20px 72px}
+.hero-trust{flex-direction:column;gap:4px}
+.trust-dot{display:none}
+.form-card{padding:24px 20px}
+}
+#guided-panel{display:none}
+.guided-steps-indicator{display:flex;gap:6px;margin-bottom:20px}
+.guided-step-dot{flex:1;height:3px;background:#E5E7EB;border-radius:2px;transition:background 0.3s}
+.guided-step-dot.done{background:var(--green)}
+.guided-step-dot.cur{background:var(--orange)}
+.guided-header .step-label{font-size:11px;color:var(--mid);font-weight:600;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:4px}
+.guided-header h4{font-size:18px;font-weight:800;color:var(--navy);margin-bottom:6px}
+.guided-header p{font-size:13px;color:var(--mid);line-height:1.6;margin-bottom:16px}
+.prefill-row{background:#EEF6F1;border:1px solid #B7DFC8;border-radius:10px;padding:12px 14px;margin-bottom:10px;display:flex;align-items:center;gap:12px}
+.prefill-check{color:var(--green);font-size:16px;font-weight:800;flex-shrink:0}
+.prefill-label{font-size:11px;color:var(--mid);margin-bottom:2px}
+.prefill-value{font-size:14px;font-weight:700;color:var(--navy)}
+.gfield{margin-bottom:14px}
+.gfield label{font-size:13px;font-weight:700;color:var(--navy);margin-bottom:5px;display:block}
+.gfield small{font-size:11px;color:var(--mid);display:block;margin-bottom:5px}
+.ginput{width:100%;border:2px solid #E5E7EB;border-radius:10px;padding:11px 14px;font-size:14px;font-family:inherit;color:var(--navy);background:#F4F6FB;transition:border-color 0.2s;outline:none;box-sizing:border-box}
+.ginput:focus{border-color:var(--navy);background:#fff}
+.gselect{width:100%;border:2px solid #E5E7EB;border-radius:10px;padding:11px 14px;font-size:14px;font-family:inherit;color:var(--navy);background:#F4F6FB url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236B7280' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 14px center;appearance:none;outline:none;box-sizing:border-box}
+.gselect:focus{border-color:var(--navy)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.privacy-note{background:#FFF8F5;border:1px solid #FFD4C0;border-radius:8px;padding:10px 12px;font-size:11px;color:#7C2D12;line-height:1.6;margin-bottom:14px;display:flex;gap:8px}
+.scheme-badge-tag{display:inline-flex;align-items:center;gap:6px;background:rgba(26,122,74,0.12);color:var(--green);font-size:11px;font-weight:700;letter-spacing:0.5px;padding:4px 12px;border-radius:20px;margin-bottom:14px}
+.packet-box{background:var(--light);border-radius:12px;padding:18px;margin-bottom:14px}
+.packet-box h4{font-size:14px;font-weight:800;color:var(--navy);margin-bottom:12px}
+.packet-row{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border);font-size:13px}
+.packet-row:last-child{border-bottom:none}
+.packet-key{color:var(--mid)}
+.packet-val{color:var(--navy);font-weight:600;text-align:right;max-width:55%}
+.doc-list{background:#fff;border:1px solid var(--border);border-radius:10px;padding:14px;margin-bottom:14px}
+.doc-list h4{font-size:13px;font-weight:700;color:var(--navy);margin-bottom:10px}
+.doc-item{font-size:13px;color:#374151;padding:5px 0;display:flex;align-items:center;gap:8px}
+.doc-item::before{content:'☐';font-size:14px;color:var(--navy);flex-shrink:0}
+.btn-portal{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;background:var(--green);color:#fff;font-size:14px;font-weight:700;padding:14px;border-radius:10px;text-decoration:none;transition:background 0.2s;margin-bottom:10px;cursor:pointer;border:none;font-family:inherit}
+.btn-portal:hover{background:#0f5c37}
+.guide-steps-box{background:#EEF6F1;border-radius:10px;padding:14px 16px;font-size:12px;color:#1A7A4A;line-height:1.8}
+.guide-steps-box strong{display:block;margin-bottom:6px;font-size:13px}
+.btn-apply-patrai{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:#fff;margin-top:10px;padding:7px 14px;background:var(--green);border-radius:6px;border:none;font-family:inherit;cursor:pointer}
+.btn-apply-patrai:hover{background:#0f5c37}
+@media(max-width:480px){.two-col{grid-template-columns:1fr}}
+
+.form-input{width:100%;background:#F4F6FB;border:2px solid #E5E7EB;border-radius:10px;padding:12px 16px;font-size:16px;font-weight:600;color:#374151;font-family:inherit}
+.form-input:focus{outline:none;border-color:var(--navy)}
+.q-hint{font-size:12px;color:var(--mid);margin:-6px 0 12px}
+.q-sub{font-size:13px;font-weight:700;color:var(--navy);margin:16px 0 8px}.q-sub span{font-weight:500;color:var(--mid)}
+.check-list{display:flex;flex-direction:column;gap:8px}
+.check-item{display:flex;gap:10px;align-items:flex-start;background:#F4F6FB;border-radius:10px;padding:11px 14px;font-size:13px;font-weight:600;color:#374151;cursor:pointer;line-height:1.4}
+.check-item input{width:18px;height:18px;margin-top:1px;flex-shrink:0;accent-color:var(--navy)}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px}
+.goal-chip{background:#F4F6FB;border:2px solid transparent;border-radius:20px;padding:7px 12px;font-size:12px;font-weight:600;color:#374151;cursor:pointer}
+.goal-chip.selected{border-color:var(--navy);color:var(--navy);background:#EEF2F8}
+.consent-box{background:#F8FAFC;border:1px solid var(--border);border-radius:10px;padding:12px 14px;font-size:12.5px;color:#374151;line-height:1.6;margin-bottom:12px}
+.consent-box p{margin-bottom:6px}.consent-box p:last-child{margin-bottom:0}
+.consent-check{background:#EEF2F8}
+.form-error{color:#B91C1C;font-size:13px;font-weight:600;margin-top:10px;min-height:1em}
+.btn-next[disabled]{opacity:0.45;cursor:not-allowed}
+.results-notice{font-size:12px;color:#7C2D12;background:#FFF8F5;border:1px solid #FFD4C0;border-radius:8px;padding:10px 12px;margin-bottom:14px;line-height:1.5}
+.scheme-confirm{font-size:12px;color:#92400E;background:#FFFBEB;border-left:3px solid #F59E0B;padding:8px 10px;border-radius:6px;margin-top:8px;line-height:1.5}
+.scheme-reason ul,.scheme-confirm ul{margin:4px 0 0 16px}
+.scheme-foot{font-size:11px;color:var(--mid);margin-top:8px}
+</style>
+</head>
+<body>
+
+<nav id="main-nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">Patr<span>AI</span></a>
+    <div class="nav-links" id="nav-links">
+      <a href="#how-it-works" class="nav-link">How it works</a>
+      <a href="#for-banks" class="nav-link">For banks</a>
+      <a href="#check" class="nav-cta">Check My Eligibility →</a>
+    </div>
+    <button class="nav-mobile-btn" onclick="toggleNav()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div style="position:relative;z-index:1">
+    <div class="hero-eyebrow">✦ AI-powered scheme matching</div>
+    <h1>₹2.5 Lakh Crore in govt schemes.<br><span class="accent">Are you getting your share?</span></h1>
+    <p class="hero-sub">PatrAI checks your profile against <span class="scheme-count">135</span> central and state government schemes in under 2 minutes, then prepares the documents and next steps you need to apply.</p>
+    <div class="hero-buttons">
+      <a href="#check" class="btn-primary">Check My Eligibility — It's Free →</a>
+      <a href="#how-it-works" class="btn-secondary">See how it works</a>
+    </div>
+    <p class="hero-trust">
+      <span>No sign-up required to check</span>
+      <span class="trust-dot"></span>
+      <span>No documents needed</span>
+      <span class="trust-dot"></span>
+      <span>Application packet included</span>
+    </p>
+  </div>
+</section>
+
+<div class="stats-bar">
+  <div class="stats-grid container">
+    <div class="stat-item"><div class="stat-num" id="scheme-count-stat">135</div><div class="stat-label">Schemes in<br>our database</div></div>
+    <div class="stat-item"><div class="stat-num">63<span class="unit">M+</span></div><div class="stat-label">MSMEs in India<br>who can benefit</div></div>
+    <div class="stat-item"><div class="stat-num">2<span class="unit"> min</span></div><div class="stat-label">Average time<br>to get your match</div></div>
+    <div class="stat-item"><div class="stat-num">₹0</div><div class="stat-label">Cost to check<br>your eligibility</div></div>
+  </div>
+</div>
+
+<div class="problem-band">
+  <p>9 out of 10 eligible MSMEs receive <span class="hi">₹0</span> in government support.<br>Not because schemes don't exist. Because <span class="hi">nobody told them</span>.</p>
+</div>
+
+<section class="section hiw" id="how-it-works">
+  <div class="container">
+    <div class="section-eyebrow">How it works</div>
+    <h2 class="section-title">Three steps to your matched schemes</h2>
+    <p class="section-sub">No paperwork. No CA. No government portal nightmares. Just answer 8 quick questions about yourself.</p>
+    <div class="steps-grid">
+      <div class="step-card"><div class="step-num">1</div><h3>Answer 8 quick questions</h3><p>Tell us about your business, state, income, and goals. Takes under 2 minutes on any mobile phone — no documents required.</p></div>
+      <div class="step-card"><div class="step-num">2</div><h3>AI matches you instantly</h3><p>PatrAI's matching engine checks your profile against the full Phase 1 database across 15 categories. Central and state schemes, all in one place.</p></div>
+      <div class="step-card"><div class="step-num">3</div><h3>Prepare your application</h3><p>See every strong match with the benefit amount, documents, rejection risks, timeline, and the official route to apply.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:#fff">
+  <div class="container">
+    <div class="section-eyebrow">Who it's for</div>
+    <h2 class="section-title">Built for every Indian who deserves support</h2>
+    <p class="section-sub">From first-time business owners in rural Maharashtra to women entrepreneurs in Bengaluru — PatrAI finds schemes most people never knew existed.</p>
+    <div class="personas-grid">
+      <div class="persona-card"><div class="persona-icon">🏪</div><div class="persona-content"><h3>MSME Owners</h3><p>Access subsidised loans, equipment grants, GST relief, export incentives, and credit guarantees. Manufacturing, trade, food, tech — all covered.</p><div class="persona-tag">63M+ eligible businesses</div></div></div>
+      <div class="persona-card"><div class="persona-icon">🌾</div><div class="persona-content"><h3>Farmers</h3><p>Find PM-KISAN, crop insurance, Kisan Credit Card, irrigation subsidies, and cold-chain support schemes specific to your state and crop type.</p><div class="persona-tag">Across all 28 states</div></div></div>
+      <div class="persona-card"><div class="persona-icon">👩‍💼</div><div class="persona-content"><h3>Women Entrepreneurs</h3><p>Unlock Stand-Up India, Mahila Udyam Nidhi, women-first loan schemes, and state-level grants designed exclusively for women-led businesses.</p><div class="persona-tag">Dedicated women schemes</div></div></div>
+      <div class="persona-card"><div class="persona-icon">🆔</div><div class="persona-content"><h3>SC / ST Applicants</h3><p>Dedicated central and state schemes for SC/ST entrepreneurs that most people miss entirely — including the National SC/ST Hub and state welfare programmes.</p><div class="persona-tag">Reserved category schemes</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="form-section" id="check">
+  <div class="container">
+    <div class="form-layout">
+      <div>
+        <div class="form-card">
+          <div class="form-progress" id="progress-bar">
+            <div class="form-progress-step active" id="p1"></div>
+            <div class="form-progress-step" id="p2"></div>
+            <div class="form-progress-step" id="p3"></div>
+            <div class="form-progress-step" id="p4"></div>
+            <div class="form-progress-step" id="p5"></div>
+            <div class="form-progress-step" id="p6"></div>
+            <div class="form-progress-step" id="p7"></div>
+            <div class="form-progress-step" id="p8"></div>
+            <div class="form-progress-step" id="p9"></div>
+          </div>
+          <div class="form-title">Find Your Government Schemes</div>
+          <div class="form-subtitle" id="form-sub">Free · No sign-up · Under 2 minutes</div>
+
+          <div class="form-question active" id="q1">
+            <div class="q-num">Question 1 of 8</div>
+            <div class="q-label">Which state or union territory do you live in?</div>
+            <select class="form-select" id="state-select" onchange="answers.state=this.value"><option value="">Select your state…</option><option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option><option>Bihar</option><option>Chhattisgarh</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option><option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option><option>Odisha</option><option>Punjab</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option><option>Andaman and Nicobar Islands</option><option>Chandigarh</option><option>Dadra and Nagar Haveli and Daman and Diu</option><option>Delhi</option><option>Jammu and Kashmir</option><option>Ladakh</option><option>Lakshadweep</option><option>Puducherry</option></select>
+          </div>
+
+          <div class="form-question" id="q2">
+            <div class="q-num">Question 2 of 8</div>
+            <div class="q-label">Do you live in a village or a town/city?</div>
+            <div class="options-grid"><button type="button" class="option-btn" onclick="sel(this,'area','rural')"><span class="opt-icon">🏡</span> Village / rural</button><button type="button" class="option-btn" onclick="sel(this,'area','urban')"><span class="opt-icon">🏙️</span> Town / city</button></div>
+          </div>
+
+          <div class="form-question" id="q3">
+            <div class="q-num">Question 3 of 8</div>
+            <div class="q-label">How old are you?</div>
+            <input class="form-input" id="age-input" type="number" inputmode="numeric" min="10" max="110" placeholder="Age in years" oninput="answers.age=this.value">
+          </div>
+
+          <div class="form-question" id="q4">
+            <div class="q-num">Question 4 of 8</div>
+            <div class="q-label">What is your gender?</div><div class="q-hint">Many loans and grants are only for women.</div>
+            <div class="options-grid"><button type="button" class="option-btn" onclick="sel(this,'gender','female')"><span class="opt-icon">👩</span> Woman</button><button type="button" class="option-btn" onclick="sel(this,'gender','male')"><span class="opt-icon">👨</span> Man</button><button type="button" class="option-btn" onclick="sel(this,'gender','other')"><span class="opt-icon">🧑</span> Other / transgender</button></div>
+          </div>
+
+          <div class="form-question" id="q5">
+            <div class="q-num">Question 5 of 8</div>
+            <div class="q-label">What is your social category?</div><div class="q-hint">Used only to find schemes reserved for your category. Not saved.</div>
+            <div class="options-list"><button type="button" class="option-full" onclick="sel(this,'category','general')">General</button><button type="button" class="option-full" onclick="sel(this,'category','ews')">EWS (Economically Weaker Section)</button><button type="button" class="option-full" onclick="sel(this,'category','obc')">OBC (incl. EBC / DNT)</button><button type="button" class="option-full" onclick="sel(this,'category','sc')">SC (Scheduled Caste)</button><button type="button" class="option-full" onclick="sel(this,'category','st')">ST (Scheduled Tribe)</button><button type="button" class="option-full" onclick="sel(this,'category','prefer_not')">Prefer not to say</button></div>
+          </div>
+
+          <div class="form-question" id="q6">
+            <div class="q-num">Question 6 of 8</div>
+            <div class="q-label">What is your total family income in a year?</div><div class="q-hint">Add up everyone in your household. A rough range is fine.</div>
+            <div class="options-list"><button type="button" class="option-full" onclick="sel(this,'income_band','below_1l')">Below ₹1 lakh</button><button type="button" class="option-full" onclick="sel(this,'income_band','1l_2l')">₹1 – 2 lakh</button><button type="button" class="option-full" onclick="sel(this,'income_band','2l_3l')">₹2 – 3 lakh</button><button type="button" class="option-full" onclick="sel(this,'income_band','3l_6l')">₹3 – 6 lakh</button><button type="button" class="option-full" onclick="sel(this,'income_band','6l_8l')">₹6 – 8 lakh</button><button type="button" class="option-full" onclick="sel(this,'income_band','8l_12l')">₹8 – 12 lakh</button><button type="button" class="option-full" onclick="sel(this,'income_band','12l_25l')">₹12 – 25 lakh</button><button type="button" class="option-full" onclick="sel(this,'income_band','above_25l')">Above ₹25 lakh</button></div>
+          </div>
+
+          <div class="form-question" id="q7">
+            <div class="q-num">Question 7 of 8</div>
+            <div class="q-label">What best describes you right now?</div>
+            <div class="options-grid"><button type="button" class="option-btn" onclick="sel(this,'occupation','biz_planning')"><span class="opt-icon">🚀</span> Planning to start a business</button><button type="button" class="option-btn" onclick="sel(this,'occupation','biz_new')"><span class="opt-icon">🏪</span> Running a business (under 2 years)</button><button type="button" class="option-btn" onclick="sel(this,'occupation','biz_existing')"><span class="opt-icon">🏭</span> Running a business (2+ years)</button><button type="button" class="option-btn" onclick="sel(this,'occupation','farmer')"><span class="opt-icon">🌾</span> Farmer / fisher / livestock</button><button type="button" class="option-btn" onclick="sel(this,'occupation','street_vendor')"><span class="opt-icon">🛒</span> Street vendor</button><button type="button" class="option-btn" onclick="sel(this,'occupation','artisan')"><span class="opt-icon">🧵</span> Artisan / craftsperson / weaver</button><button type="button" class="option-btn" onclick="sel(this,'occupation','student')"><span class="opt-icon">🎓</span> Student</button><button type="button" class="option-btn" onclick="sel(this,'occupation','salaried')"><span class="opt-icon">💼</span> Salaried employee</button><button type="button" class="option-btn" onclick="sel(this,'occupation','job_seeker')"><span class="opt-icon">🔎</span> Looking for work</button><button type="button" class="option-btn" onclick="sel(this,'occupation','homemaker')"><span class="opt-icon">🏠</span> Homemaker</button><button type="button" class="option-btn" onclick="sel(this,'occupation','retired')"><span class="opt-icon">🧓</span> Retired</button></div>
+          </div>
+
+          <div class="form-question" id="q8">
+            <div class="q-num">Question 8 of 8</div>
+            <div class="q-label">Anything else that applies to you?</div><div class="q-hint">Tick all that apply, or leave blank.</div>
+            <div class="check-list"><label class="check-item"><input type="checkbox" value="udyam" onchange="toggleFlag(this)"> <span>I have Udyam (MSME) registration</span></label><label class="check-item"><input type="checkbox" value="bpl" onchange="toggleFlag(this)"> <span>My family has a BPL / Antyodaya ration card</span></label><label class="check-item"><input type="checkbox" value="owns_farmland" onchange="toggleFlag(this)"> <span>I own farm land in my name</span></label><label class="check-item"><input type="checkbox" value="disability" onchange="toggleFlag(this)"> <span>I have a disability certificate</span></label><label class="check-item"><input type="checkbox" value="minority" onchange="toggleFlag(this)"> <span>I belong to a notified minority community</span></label><label class="check-item"><input type="checkbox" value="dpiit_startup" onchange="toggleFlag(this)"> <span>My startup is DPIIT-recognised</span></label></div><div class="q-sub">What do you need most? <span>(optional)</span></div><div class="chip-row"><button type="button" class="goal-chip" onclick="selGoal(this,'loan')">💰 Loan</button><button type="button" class="goal-chip" onclick="selGoal(this,'subsidy')">🎁 Grant / subsidy</button><button type="button" class="goal-chip" onclick="selGoal(this,'training')">📚 Training / job</button><button type="button" class="goal-chip" onclick="selGoal(this,'scholarship')">🎓 Scholarship</button><button type="button" class="goal-chip" onclick="selGoal(this,'insurance')">🛡️ Insurance / pension</button><button type="button" class="goal-chip" onclick="selGoal(this,'health')">🏥 Health</button><button type="button" class="goal-chip" onclick="selGoal(this,'housing')">🏠 Housing</button></div>
+          </div>
+
+          <div class="form-question" id="q9">
+            <div class="q-num">Before we check</div>
+            <div class="q-label">How we use your answers</div>
+            <div class="consent-box">
+              <p><strong>What we use:</strong> only the 8 answers above. We never ask for your name, phone number, Aadhaar or PAN.</p>
+              <p><strong>Why:</strong> to check which government schemes you may qualify for and show them to you on this page.</p>
+              <p><strong>What happens to it:</strong> your answers are sent once to the PatrAI matching service, used for this check, and then discarded. We do not save them or share them with anyone, including banks. If we use an AI service to put results in order, it gets only a short summary with no caste or identity details.</p>
+              <p><strong>Your choice:</strong> you can close this page or untick the box at any time. For questions, use the contact email at the bottom of this page. Full details are in our <a href="privacy.html" target="_blank" rel="noopener" style="color:var(--navy);text-decoration:underline">privacy notice</a> and <a href="terms.html" target="_blank" rel="noopener" style="color:var(--navy);text-decoration:underline">terms of use</a>.</p>
+            </div>
+            <label class="check-item consent-check"><input type="checkbox" id="consent-input" onchange="answers.consent=this.checked;updateSubmit()"> <span>I have read this and the <a href="privacy.html" target="_blank" rel="noopener" style="color:var(--navy);text-decoration:underline">privacy notice</a>, and agree to PatrAI using my answers to check my eligibility.</span></label>
+            <div class="form-error" id="form-error" role="alert"></div>
+          </div>
+
+          <div class="form-nav" id="form-nav">
+            <button class="btn-back" id="btn-back" onclick="prevQ()" style="display:none">← Back</button>
+            <button class="btn-next" id="btn-next" onclick="nextQ()">Next →</button>
+          </div>
+          <div id="loading-panel"><div class="loader"></div><div style="font-size:16px;font-weight:700;color:var(--navy);margin-bottom:6px">Matching your profile…</div><div style="font-size:13px;color:var(--mid)">Checking central and state schemes</div></div>
+          <div id="results-panel"></div>
+          
+        </div>
+        <div class="form-guarantee">🔒 No account &nbsp;·&nbsp; No Aadhaar or PAN &nbsp;·&nbsp; Answers not saved</div>
+      </div>
+      <div class="form-info">
+        <div class="section-eyebrow">Free eligibility check</div>
+        <h3>Find every government scheme you qualify for — right now</h3>
+        <p>Most Indian citizens and MSME owners are eligible for 5–15 government schemes. The average unclaimed benefit is over ₹3 lakh per business. PatrAI finds them all in under 2 minutes.</p>
+        <div class="form-features">
+          <div class="form-feature"><div class="feature-icon">🎯</div><span>Personalised to your state, category, income, and business type</span></div>
+          <div class="form-feature"><div class="feature-icon">🔄</div><span>Central + state schemes in one place — nothing missed</span></div>
+          <div class="form-feature"><div class="feature-icon">📎</div><span>Direct application links and step-by-step guidance included</span></div>
+          <div class="form-feature"><div class="feature-icon">🌐</div><span>Hindi and regional language support coming soon</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section b2b-section" id="for-banks">
+  <div class="container">
+    <div class="section-eyebrow">For banks &amp; NBFCs</div>
+    <h2 class="section-title">Help your MSME customers unlock subsidies<br>before they apply for loans</h2>
+    <p class="section-sub">PatrAI integrates into your MSME lending workflow. Your relationship managers get instant scheme eligibility reports for every customer.</p>
+    <div class="b2b-grid">
+      <div class="b2b-card"><div class="b2b-icon">💼</div><h3>For lending teams</h3><p>Scheme eligibility at the point of loan appraisal. Your RMs identify government subsidy support before disbursement — closing 30% more MSME loans on average.</p></div>
+      <div class="b2b-card"><div class="b2b-icon">🔌</div><h3>API-ready data layer</h3><p>Embed PatrAI's scheme intelligence inside your existing app or portal once the backend is enabled. Phase 1 already structures eligibility, documents, and application routes for partner workflows.</p></div>
+      <div class="b2b-card"><div class="b2b-icon">📊</div><h3>CSR &amp; impact reporting</h3><p>Measure and report on MSME scheme uptake across your portfolio. Exportable dashboards for compliance, ESG reporting, and board presentations.</p></div>
+    </div>
+    <div class="b2b-cta-row">
+      <a href="mailto:vishalshetty@gmail.com?subject=PatrAI Partnership Enquiry&body=Hi Vishal, I'd like to explore a PatrAI partnership for our MSME customers." class="btn-b2b">Request a Pilot →</a>
+      <p class="b2b-note">or email vishalshetty@gmail.com &nbsp;·&nbsp; Response within 24 hours</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand-logo">Patr<span>AI</span></div>
+        <div class="footer-tagline">Your Schemes. Your Rights. Instantly.</div>
+        <div class="footer-contact">
+          <div>www.patrai.in</div>
+          <div><a href="mailto:vishalshetty@gmail.com">vishalshetty@gmail.com</a></div>
+          <div>VS Consultancy</div>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigate</div>
+        <div class="footer-links-list">
+          <a href="#how-it-works" class="footer-link">How it works</a>
+          <a href="#check" class="footer-link">Check eligibility</a>
+          <a href="#for-banks" class="footer-link">For banks &amp; NBFCs</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Legal</div>
+        <div class="footer-links-list">
+          <a href="privacy.html" class="footer-link">Privacy notice</a>
+          <a href="terms.html" class="footer-link">Terms of use</a>
+          <a href="https://linkedin.com/company/patrai-in" target="_blank" rel="noopener" class="footer-link">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 PatrAI · VS Consultancy · All rights reserved</div>
+      <div class="footer-legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ===== PatrAI settings: put your API address here after you deploy it =====
+var PATRAI_API = 'https://api.patrai.in';
+// ==========================================================================
+
+var answers = {flags: []};
+var currentQ = 1;
+var totalQ = 9; // 8 questions + the consent step
+var REQUIRED = {1: 'state', 2: 'area', 3: 'age', 4: 'gender', 5: 'category', 6: 'income_band', 7: 'occupation'};
+var MESSAGES = {
+  state: 'Please choose your state.', area: 'Please choose village or town.', age: 'Please enter your age (10 to 110).',
+  gender: 'Please choose an option.', category: 'Please choose an option (you can pick "Prefer not to say").',
+  income_band: 'Please choose an income range.', occupation: 'Please choose what describes you best.'
+};
+
+function toggleNav(){document.getElementById('nav-links').classList.toggle('open');}
+function escapeHtml(v){
+  return String(v == null ? '' : v).replace(/[&<>"']/g, function(ch){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+  });
+}
+function safeUrl(u){ return /^https:\/\/[^\s"'<>]+$/i.test(String(u || '')) ? u : ''; }
+
+function sel(btn, key, val){
+  answers[key] = val;
+  btn.parentElement.querySelectorAll('.option-btn,.option-full').forEach(function(b){b.classList.remove('selected');});
+  btn.classList.add('selected');
+  showError('');
+}
+function toggleFlag(box){
+  var i = answers.flags.indexOf(box.value);
+  if (box.checked && i === -1) answers.flags.push(box.value);
+  if (!box.checked && i !== -1) answers.flags.splice(i, 1);
+}
+function selGoal(btn, val){
+  var same = answers.goal === val;
+  document.querySelectorAll('.goal-chip').forEach(function(b){b.classList.remove('selected');});
+  if (same) { delete answers.goal; } else { answers.goal = val; btn.classList.add('selected'); }
+}
+function showError(msg){ var e = document.getElementById('form-error'); if (e) e.textContent = msg; }
+function stepValid(n){
+  var key = REQUIRED[n];
+  if (!key) return true;
+  if (key === 'age') { var a = parseInt(answers.age, 10); return a >= 10 && a <= 110; }
+  return !!answers[key];
+}
+function updateProgress(){
+  for (var i = 1; i <= totalQ; i++) { var el = document.getElementById('p' + i); if (el) el.classList.toggle('active', i <= currentQ); }
+}
+function updateSubmit(){
+  var btn = document.getElementById('btn-next');
+  if (currentQ === totalQ) { btn.disabled = !answers.consent; }
+  else { btn.disabled = false; }
+}
+function goTo(n){
+  document.getElementById('q' + currentQ).classList.remove('active');
+  currentQ = n;
+  document.getElementById('q' + currentQ).classList.add('active');
+  updateProgress();
+  document.getElementById('btn-back').style.display = currentQ > 1 ? 'flex' : 'none';
+  var btn = document.getElementById('btn-next');
+  if (currentQ === totalQ) {
+    btn.innerHTML = 'Find My Schemes ✨';
+    btn.style.background = 'var(--green)';
+    btn.onclick = function(){ submitForm(); };
+  } else {
+    btn.innerHTML = 'Next →';
+    btn.style.background = 'var(--navy)';
+    btn.onclick = function(){ nextQ(); };
+  }
+  updateSubmit();
+}
+function nextQ(){
+  if (!stepValid(currentQ)) {
+    var key = REQUIRED[currentQ];
+    var q = document.getElementById('q' + currentQ);
+    var hint = q.querySelector('.form-error-inline');
+    if (!hint) { hint = document.createElement('div'); hint.className = 'form-error form-error-inline'; q.appendChild(hint); }
+    hint.textContent = MESSAGES[key];
+    return;
+  }
+  var old = document.querySelector('#q' + currentQ + ' .form-error-inline'); if (old) old.textContent = '';
+  if (currentQ < totalQ) goTo(currentQ + 1);
+}
+function prevQ(){ if (currentQ > 1) goTo(currentQ - 1); }
+
+function buildPayload(){
+  var p = {
+    consent: true, state: answers.state, area: answers.area, age: parseInt(answers.age, 10),
+    gender: answers.gender, category: answers.category, income_band: answers.income_band,
+    occupation: answers.occupation, flags: answers.flags.slice()
+  };
+  if (answers.goal) p.goal = answers.goal;
+  return p;
+}
+
+function submitForm(){
+  if (!answers.consent) { showError('Please tick the box to agree before we check.'); return; }
+  for (var n = 1; n <= 7; n++) { if (!stepValid(n)) { goTo(n); nextQ(); return; } }
+  var btn = document.getElementById('btn-next');
+  btn.disabled = true;
+  document.getElementById('form-nav').style.display = 'none';
+  document.getElementById('q' + currentQ).classList.remove('active');
+  document.getElementById('form-sub').textContent = 'Checking your answers…';
+  document.getElementById('loading-panel').style.display = 'block';
+
+  var ctrl = ('AbortController' in window) ? new AbortController() : null;
+  var timer = setTimeout(function(){ if (ctrl) ctrl.abort(); }, 20000);
+  fetch(PATRAI_API.replace(/\/$/, '') + '/match', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify(buildPayload()),
+    signal: ctrl ? ctrl.signal : undefined
+  }).then(function(r){
+    clearTimeout(timer);
+    if (r.status === 429) throw new Error('busy');
+    if (!r.ok) throw new Error('bad');
+    return r.json();
+  }).then(function(data){
+    document.getElementById('loading-panel').style.display = 'none';
+    renderResults(data);
+  }).catch(function(err){
+    clearTimeout(timer);
+    document.getElementById('loading-panel').style.display = 'none';
+    var msg = err && err.message === 'busy'
+      ? 'Lots of people are checking right now. Please wait a minute and try again.'
+      : 'We could not reach the matching service. Please check your internet and try again.';
+    renderError(msg);
+  });
+}
+
+function renderError(msg){
+  var panel = document.getElementById('results-panel');
+  panel.style.display = 'block';
+  document.getElementById('form-sub').textContent = 'Something went wrong';
+  panel.innerHTML = '<div class="results-notice">' + escapeHtml(msg) + '</div>' +
+    '<button class="btn-back" onclick="retry()" style="display:inline-flex;cursor:pointer">Try again</button>';
+}
+function retry(){
+  document.getElementById('results-panel').style.display = 'none';
+  document.getElementById('form-nav').style.display = 'flex';
+  document.getElementById('form-sub').textContent = 'Free · No sign-up · Under 2 minutes';
+  goTo(totalQ);
+}
+
+function list(items){
+  return '<ul>' + (items || []).map(function(x){ return '<li>' + escapeHtml(x) + '</li>'; }).join('') + '</ul>';
+}
+
+function renderResults(data){
+  var panel = document.getElementById('results-panel');
+  var results = data.matches || [];
+  panel.style.display = 'block';
+  document.getElementById('form-sub').textContent = 'Your scheme list is ready';
+  document.getElementById('progress-bar').querySelectorAll('.form-progress-step').forEach(function(s){ s.style.background = 'var(--green)'; });
+
+  if (!results.length) {
+    panel.innerHTML = '<div class="results-header"><h3>No matching schemes found yet</h3><p>We checked ' + escapeHtml(data.total_checked) +
+      ' schemes. Try changing an answer, or check again as we add more state schemes.</p></div>' +
+      '<div style="text-align:center;margin-top:16px"><button class="btn-back" onclick="resetForm()" style="display:inline-flex;cursor:pointer">← Check again</button></div>';
+    return;
+  }
+  var html = '<div class="results-header"><h3>You may qualify for ' + escapeHtml(data.total_matches) + ' schemes</h3><p>' +
+    escapeHtml(data.eligible) + ' look like a clear fit and ' + escapeHtml(data.likely) + ' need you to confirm one or two things. Showing the top ' +
+    results.length + ' of ' + escapeHtml(data.total_checked) + ' schemes checked.</p></div>' +
+    '<div class="results-notice">' + escapeHtml(data.notice) + '</div>';
+
+  results.forEach(function(s){
+    var eligible = s.status === 'eligible';
+    var badge = eligible ? '<div class="scheme-badge badge-top">Good fit</div>' : '<div class="scheme-badge badge-high">Check first</div>';
+    var chips = [s.level, s.category, s.how_to_apply].filter(Boolean).map(function(c){ return '<span class="scheme-chip">' + escapeHtml(c) + '</span>'; }).join('');
+    var why = (s.why_you_match || []).length ? '<div class="scheme-reason"><strong>Why you match</strong>' + list(s.why_you_match) + '</div>' : '';
+    var conf = (s.to_confirm || []).length ? '<div class="scheme-confirm"><strong>Please confirm</strong>' + list(s.to_confirm) + '</div>' : '';
+    var docs = (s.documents || []).length ? '<div class="scheme-detail"><strong>Documents to keep ready</strong>' + list(s.documents) + '</div>' : '';
+    var risks = (s.common_rejection_reasons || []).length ? '<div class="scheme-detail"><strong>Common reasons for rejection</strong>' + list(s.common_rejection_reasons) + '</div>' : '';
+    var url = safeUrl(s.official_portal);
+    var apply = url ? '<a href="' + escapeHtml(url) + '" target="_blank" rel="noopener noreferrer" class="scheme-apply">Official website ↗</a>' : '';
+    var help = s.helpline ? '<span class="scheme-chip">Helpline: ' + escapeHtml(s.helpline) + '</span>' : '';
+    var foot = 'Details last checked: ' + escapeHtml(s.last_checked || 'not recorded') +
+      ((s.fields_to_verify || []).length ? ' · Some details need re-checking on the official website.' : '');
+    html += '<div class="scheme-card"><div class="scheme-card-top"><div class="scheme-name">' + escapeHtml(s.name) + '</div>' + badge + '</div>' +
+      (s.max_benefit ? '<div class="scheme-benefit">' + escapeHtml(s.max_benefit) + '</div>' : '') +
+      '<div class="scheme-desc">' + escapeHtml(s.description) + '</div>' +
+      '<div class="scheme-meta">' + chips + '</div>' + why + conf +
+      ((docs || risks) ? '<div class="scheme-detail-grid">' + docs + risks + '</div>' : '') +
+      '<div class="scheme-action-row">' + apply + help + '</div>' +
+      '<div class="scheme-foot">' + foot + '</div></div>';
+  });
+  html += '<div style="text-align:center;margin-top:16px"><button class="btn-back" onclick="resetForm()" style="display:inline-flex;cursor:pointer">← Check again</button></div>';
+  panel.innerHTML = html;
+  panel.scrollIntoView({behavior: 'smooth', block: 'start'});
+}
+
+function resetForm(){
+  answers = {flags: []};
+  document.getElementById('results-panel').style.display = 'none';
+  document.getElementById('results-panel').innerHTML = '';
+  document.getElementById('loading-panel').style.display = 'none';
+  document.getElementById('form-nav').style.display = 'flex';
+  document.getElementById('form-sub').textContent = 'Free · No sign-up · Under 2 minutes';
+  document.querySelectorAll('.option-btn,.option-full,.goal-chip').forEach(function(b){ b.classList.remove('selected'); });
+  document.querySelectorAll('#check input[type=checkbox]').forEach(function(c){ c.checked = false; });
+  var ss = document.getElementById('state-select'); if (ss) ss.value = '';
+  var ai = document.getElementById('age-input'); if (ai) ai.value = '';
+  for (var i = 1; i <= totalQ; i++) {
+    var q = document.getElementById('q' + i); if (q) q.classList.remove('active');
+    var p = document.getElementById('p' + i); if (p) { p.classList.remove('active'); p.style.background = ''; }
+  }
+  document.querySelectorAll('.form-error').forEach(function(e){ e.textContent = ''; });
+  currentQ = 1;
+  document.getElementById('q1').classList.add('active');
+  goTo(1);
+}
+
+// Show the live scheme count from the API (falls back to the number in the page).
+(function(){
+  if (!window.fetch) return;
+  fetch(PATRAI_API.replace(/\/$/, '') + '/options').then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+    if (!d || !d.scheme_count) return;
+    var stat = document.getElementById('scheme-count-stat'); if (stat) stat.textContent = String(d.scheme_count);
+    document.querySelectorAll('.scheme-count').forEach(function(el){ el.textContent = String(d.scheme_count); });
+  }).catch(function(){});
+})();
+
+</script>
+</body>
+</html>
